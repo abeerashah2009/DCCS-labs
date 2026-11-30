@@ -1,0 +1,29 @@
+===== PHYSICAL VOLUMES =====
+  PV            VG      Fmt  Attr PSize    PFree
+  /dev/loop11p1 vg_data lvm2 a--  1020.00m      0
+  /dev/loop12   vg_data lvm2 a--  1020.00m 640.00m
+
+===== VOLUME GROUP =====
+  VG      #PV #LV #SN Attr   VSize VFree
+  vg_data   2   3   0 wz--n- 1.99g 640.00m
+
+===== LOGICAL VOLUMES =====
+  LV        VG      Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_app    vg_data -wi-ao---- 800.00m
+  lv_backup vg_data -wi-ao---- 300.00m
+  lv_logs   vg_data -wi-ao---- 300.00m
+
+===== FILESYSTEMS =====
+Filesystem                    Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_data-lv_app    ext4  740M  201M  507M  29% /srv/app
+/dev/mapper/vg_data-lv_logs   xfs   236M   20M  217M   9% /srv/applogs
+/dev/mapper/vg_data-lv_backup ext4  265M   24K  244M   1% /srv/backup
+
+===== FSTAB =====
+# Linux Deep Dive lab logical volumes
+UUID=bc5247ea-8bcf-4d51-aca6-21d438048387	/srv/app	ext4	defaults,noatime,nofail,x-systemd.requires=attach-lab-disks.service	0	2
+UUID=e4c51bb5-1807-4b06-969c-57e8ad90f6ce	/srv/applogs	xfs	defaults,noatime,nofail,x-systemd.requires=attach-lab-disks.service	0	0
+UUID=d3dbafb5-f621-42e8-9dd0-9a1462d2da31	/srv/backup	ext4	defaults,noatime,nofail,x-systemd.requires=attach-lab-disks.service	0	2
+
+===== LOOP SERVICE =====
+enabled

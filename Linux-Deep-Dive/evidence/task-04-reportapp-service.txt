@@ -1,0 +1,98 @@
+TASK 4 - REPORTAPP SYSTEMD SERVICE, TROUBLESHOOTING AND STRACE
+Captured: 2026-11-30T04:03:08+00:00
+
+===== SERVICE STATUS =====
+● reportapp.service - ReportApp internal reporting API
+     Loaded: loaded (/etc/systemd/system/reportapp.service; enabled; preset: enabled)
+    Drop-In: /etc/systemd/system/reportapp.service.d
+             └─10-resources.conf
+     Active: active (running) since Mon 2026-11-30 03:54:03 UTC; 9min ago
+       Docs: file:/opt/reportapp/app.py
+   Main PID: 46627 (python3)
+      Tasks: 3 (limit: 64)
+     Memory: 9.8M (max: 200.0M available: 190.1M peak: 10.3M)
+        CPU: 250ms
+     CGroup: /system.slice/reportapp.service
+             ├─46627 /bin/bash /usr/bin/python3 /opt/reportapp/app.py
+             ├─46673 /usr/bin/python3.12.real /opt/reportapp/app.py
+             └─46674 tee /tmp/tmp.43fxZ3GKtb
+
+Nov 30 03:54:03 ip-172-31-10-5 systemd[1]: Started reportapp.service - ReportApp internal reporting API.
+Nov 30 03:54:04 ip-172-31-10-5 python3[46674]: reportapp listening on 0.0.0.0:8080, data_dir=/srv/app/reportapp
+
+===== SERVICE UNIT =====
+[Unit]
+Description=ReportApp internal reporting API
+Documentation=file:/opt/reportapp/app.py
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/srv/app /srv/applogs
+StartLimitIntervalSec=30
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=reportapp
+Group=reportapp
+EnvironmentFile=/etc/default/reportapp
+ExecStart=/usr/bin/python3 /opt/reportapp/app.py
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ReadWritePaths=/srv/applogs/reportapp
+
+[Install]
+WantedBy=multi-user.target
+
+===== RESOURCE DROP-IN =====
+[Service]
+MemoryMax=200M
+CPUQuota=50%
+TasksMax=64
+
+===== RESOURCE LIMITS =====
+CPUQuotaPerSecUSec=500ms
+MemoryMax=209715200
+TasksMax=64
+
+===== REPORTAPP HEALTH =====
+{"status": "ok", "host": "ip-172-31-10-5"}
+
+===== REPORT SUMMARY =====
+Northwind ReportApp: 3 report(s), 114 bytes in /srv/app/reportapp
+
+===== STRACE CONFIGURATION SEARCH =====
+47769 openat(AT_FDCWD, "/etc/reportapp/summary.json", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+47769 openat(AT_FDCWD, "/home/ubuntu/.config/reportapp/summary.json", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+
+===== INITIAL FAILURE AND RECOVERY JOURNAL =====
+Nov 30 03:43:44 ip-172-31-10-5 systemd[1]: Started reportapp.service - Northwind ReportApp API.
+Nov 30 03:44:07 ip-172-31-10-5 python3[25778]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp-access.log'
+Nov 30 03:44:30 ip-172-31-10-5 systemd[1]: Started reportapp.service - Northwind ReportApp API.
+Nov 30 03:52:55 ip-172-31-10-5 systemd[1]: Started reportapp.service - ReportApp internal reporting API.
+Nov 30 03:52:55 ip-172-31-10-5 python3[44052]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp/access.log'
+Nov 30 03:52:55 ip-172-31-10-5 python3[44052]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp/access.log'
+Nov 30 03:52:55 ip-172-31-10-5 systemd[1]: reportapp.service: Failed with result 'exit-code'.
+Nov 30 03:52:57 ip-172-31-10-5 systemd[1]: Started reportapp.service - ReportApp internal reporting API.
+Nov 30 03:52:57 ip-172-31-10-5 python3[44140]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp/access.log'
+Nov 30 03:52:57 ip-172-31-10-5 python3[44140]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp/access.log'
+Nov 30 03:52:57 ip-172-31-10-5 systemd[1]: reportapp.service: Failed with result 'exit-code'.
+Nov 30 03:53:00 ip-172-31-10-5 systemd[1]: Started reportapp.service - ReportApp internal reporting API.
+Nov 30 03:53:00 ip-172-31-10-5 python3[44236]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp/access.log'
+Nov 30 03:53:00 ip-172-31-10-5 python3[44236]: PermissionError: [Errno 13] Permission denied: '/srv/applogs/reportapp/access.log'
+Nov 30 03:53:00 ip-172-31-10-5 systemd[1]: reportapp.service: Failed with result 'exit-code'.
+Nov 30 03:53:02 ip-172-31-10-5 systemd[1]: reportapp.service: Failed with result 'exit-code'.
+Nov 30 03:53:02 ip-172-31-10-5 systemd[1]: Failed to start reportapp.service - ReportApp internal reporting API.
+Nov 30 03:53:36 ip-172-31-10-5 systemd[1]: Started reportapp.service - ReportApp internal reporting API.
+Nov 30 03:54:03 ip-172-31-10-5 systemd[1]: Started reportapp.service - ReportApp internal reporting API.
+
+===== APPLICATION FILE VALIDATION =====
+[Errno 13] Permission denied: '/opt/reportapp/__pycache__/app.cpython-312.pyc.134393976893200'
+===== SAFE APPLICATION SYNTAX VALIDATION =====
+Python AST syntax validation: PASS

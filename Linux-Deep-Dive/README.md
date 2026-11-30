@@ -1,0 +1,168 @@
+# Linux Deep Dive — Northwind Analytics Server
+
+## Project Overview
+
+This project demonstrates Linux system administration, storage management, service deployment, troubleshooting, network configuration, and SSH security on an Ubuntu Server.
+
+The scenario is based on Northwind Analytics, where an administrator prepares a server to host an internal reporting application called **ReportApp**.
+
+All administration and configuration work was performed through the Linux terminal.
+
+## Environment
+
+- Operating System: Ubuntu 24.04.5 LTS
+- Architecture: AWS EC2 Linux server
+- Shell: Bash
+- Application Runtime: Python 3
+- Service Manager: systemd
+- Storage Management: LVM
+- Firewall: UFW
+- Network Security: OpenSSH
+
+## Tasks Completed
+
+### Task 1 — Users and Groups
+
+Created and configured the following users:
+
+- `alice`
+- `bob`
+- `carol`
+- `dave`
+
+Created the following groups:
+
+- `analysts`
+- `devops`
+- `auditors`
+
+Configured user group memberships and password-aging policies.
+
+Additional configuration:
+- Configured Alice's password-aging policy.
+- Required Bob to change his password at next login.
+- Configured Carol's account expiry and tested account locking and unlocking.
+- Created a restricted sudoers rule for the DevOps group to manage ReportApp.
+
+### Task 2 — Linux Permissions and ACLs
+
+Configured shared project directories:
+
+- `/srv/projects/reports`
+- `/srv/projects/dropbox`
+
+Implemented:
+- Directory ownership and group permissions.
+- Setgid permission on shared directories.
+- Sticky bit on the dropbox directory.
+- Access Control Lists (ACLs) for analysts and auditors.
+- Default ACLs for inherited permissions.
+- ACL backup using `getfacl`.
+
+### Task 3 — Storage Management and LVM
+
+Created simulated disk images and configured loop devices.
+
+Implemented:
+- Physical volumes (PVs).
+- Volume group: `vg_data`.
+- Logical volumes:
+  - `lv_app` — 800 MB
+  - `lv_logs` — 300 MB
+  - `lv_backup` — 300 MB
+- Filesystems using ext4 and XFS.
+- Persistent mounts through `/etc/fstab`.
+- Expanded the application logical volume.
+- Configured a systemd service to attach lab disks and activate the volume group during boot.
+
+Mount points:
+
+- `/srv/app`
+- `/srv/applogs`
+- `/srv/backup`
+
+### Task 4 — ReportApp Deployment and Troubleshooting
+
+Deployed ReportApp as a systemd-managed Python application.
+
+Implemented:
+- Application configuration under `/etc/reportapp/`.
+- Dedicated `reportapp` system account.
+- Application data and log directories.
+- systemd service configuration.
+- Service troubleshooting using journal logs.
+- File permission troubleshooting.
+- Resource limits through a systemd drop-in configuration.
+- Service sandboxing and security settings.
+- Troubleshooting a silent helper-tool failure using `strace`.
+- Report summary helper and JSON configuration.
+
+Configured resource limits:
+- Memory: 200 MB
+- CPU quota: 50%
+- Maximum tasks: 64
+
+Verified the application health endpoint and report summary output.
+
+### Task 5 — Network, SSH Hardening and Firewall
+
+Configured and tested network access controls.
+
+Implemented:
+- Network interface and routing inspection.
+- SSH server hardening.
+- SSH public-key authentication.
+- SSH login banner.
+- UFW firewall configuration.
+- Default incoming traffic deny policy.
+- OpenSSH access rule.
+- Restricted ReportApp access to the simulated office LAN.
+- Network namespace testing.
+- Firewall logging and rule verification.
+
+ReportApp was tested from the simulated office client network.
+
+## Evidence and Supporting Files
+
+The `evidence/` directory contains task verification records:
+
+| File | Description |
+|---|---|
+| `task-01-users-groups.txt` | User and group configuration |
+| `task-02-permissions-acl.txt` | Permissions and ACL verification |
+| `task-03-storage.txt` | Storage and LVM configuration |
+| `task-04-reportapp-service.txt` | Application service and troubleshooting |
+| `task-05-network-ssh-firewall.txt` | Network, SSH and firewall verification |
+| `projects-acl-backup.txt` | ACL backup |
+
+The `lab/loop-devices.txt` file preserves the loop-device references used during storage configuration.
+
+## Validation
+
+The project included verification using Linux administration tools such as:
+
+- `getent`
+- `id`
+- `chage`
+- `visudo`
+- `stat`
+- `getfacl`
+- `findmnt`
+- `lsblk`
+- `pvs`
+- `vgs`
+- `lvs`
+- `systemctl`
+- `journalctl`
+- `strace`
+- `ss`
+- `ssh`
+- `ufw`
+- `nft`
+- `curl`
+
+## Project Scope
+
+This project focuses on practical Linux system administration through terminal-based configuration, troubleshooting, security hardening, and service management.
+
+No passwords, private keys, or other credentials are included in this repository.

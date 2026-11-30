@@ -1,0 +1,80 @@
+TASK 5 - NETWORK INSPECTION, SSH HARDENING AND HOST FIREWALL
+Captured: 2026-11-30T04:01:40+00:00
+
+===== NETWORK =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+ens5             UP             172.31.10.5/24 fe80::8ff:cdff:fe09:4b73/64
+docker0          DOWN           172.17.0.1/16
+veth-host@if4    UP             192.168.77.1/24 fe80::9019:97ff:fe12:6ebb/64
+default via 172.31.10.1 dev ens5 proto dhcp src 172.31.10.5 metric 100
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown
+172.31.10.0/24 dev ens5 proto kernel scope link src 172.31.10.5 metric 100
+192.168.77.0/24 dev veth-host proto kernel scope link src 192.168.77.1
+
+===== SSH EFFECTIVE SETTINGS =====
+port 22
+logingracetime 30
+maxauthtries 3
+clientaliveinterval 300
+clientalivecountmax 2
+permitrootlogin no
+x11forwarding no
+allowagentforwarding no
+banner /etc/ssh/reportapp-banner.txt
+active
+
+===== SSH KEY LOGIN TEST =====
+******************************************************************
+  Northwind Analytics - authorised users only.
+  Disconnect now if you are not an authorised user.
+******************************************************************
+SSH-OK as ubuntu
+
+===== UFW STATUS =====
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp (OpenSSH)           ALLOW IN    Anywhere
+8080/tcp                   ALLOW IN    192.168.77.0/24            # reportapp office LAN
+22/tcp (OpenSSH (v6))      ALLOW IN    Anywhere (v6)
+
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] OpenSSH                    ALLOW IN    Anywhere
+[ 2] 8080/tcp                   ALLOW IN    192.168.77.0/24            # reportapp office LAN
+[ 3] OpenSSH (v6)               ALLOW IN    Anywhere (v6)
+
+
+===== OFFICE CLIENT NETWORK =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+veth-client@if5  UP             192.168.77.10/24 fe80::acd4:1eff:feec:99a/64
+
+===== OFFICE CLIENT SSH TEST =====
+Connection to 192.168.77.1 22 port [tcp/ssh] succeeded!
+
+===== OFFICE CLIENT REPORTAPP TEST =====
+{"status": "ok", "host": "ip-172-31-10-5"}
+
+===== LOCAL REPORTAPP TEST =====
+{"status": "ok", "host": "ip-172-31-10-5"}
+
+===== NFTABLES PORT 8080 RULE =====
+# Warning: table ip nat is managed by iptables-nft, do not touch!
+# Warning: table ip filter is managed by iptables-nft, do not touch!
+# Warning: table ip6 nat is managed by iptables-nft, do not touch!
+# Warning: table ip6 filter is managed by iptables-nft, do not touch!
+		ip saddr 192.168.77.0/24 tcp dport 8080 counter packets 2 bytes 120 accept
+
+===== UFW BLOCK LOG FOR PORT 8080 =====
+2026-11-30T03:59:19.523313+00:00 ip-172-31-10-5 kernel: [UFW BLOCK] IN=veth-host OUT= MAC=ee:65:2f:0f:54:2c:ae:d4:1e:ec:09:9a:08:00 SRC=192.168.77.10 DST=192.168.77.1 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=61095 DF PROTO=TCP SPT=59306 DPT=8080 WINDOW=64240 RES=0x00 SYN URGP=0
+
+===== FINAL TASK 5 CHECKS =====
+Status: active
+8080/tcp                   ALLOW       192.168.77.0/24            # reportapp office LAN
+SSH configuration validation: PASS

@@ -1,0 +1,70 @@
+# file: /srv/projects
+# owner: root
+# group: root
+user::rwx
+group::r-x
+other::r-x
+
+# file: /srv/projects/dropbox
+# owner: root
+# group: devops
+# flags: -st
+user::rwx
+group::rwx
+group:analysts:rwx
+group:auditors:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:group:analysts:rwx
+default:group:auditors:r-x
+default:mask::rwx
+default:other::---
+
+# file: /srv/projects/dropbox/bob-upload.txt
+# owner: bob
+# group: devops
+user::rw-
+group::rwx	#effective:rw-
+group:analysts:rwx	#effective:rw-
+group:auditors:r-x	#effective:r--
+mask::rw-
+other::---
+
+# file: /srv/projects/reports
+# owner: root
+# group: devops
+# flags: -s-
+user::rwx
+group::rwx
+group:analysts:rwx
+group:auditors:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:group:analysts:rwx
+default:group:auditors:r-x
+default:mask::rwx
+default:other::---
+
+# file: /srv/projects/reports/bob-report.txt
+# owner: bob
+# group: devops
+user::rw-
+group::rwx	#effective:rw-
+group:analysts:rwx	#effective:rw-
+group:auditors:r-x	#effective:r--
+mask::rw-
+other::---
+
+# file: /srv/projects/reports/inherited.txt
+# owner: bob
+# group: devops
+user::rw-
+group::rwx	#effective:rw-
+group:analysts:rwx	#effective:rw-
+group:auditors:r-x	#effective:r--
+mask::rw-
+other::---

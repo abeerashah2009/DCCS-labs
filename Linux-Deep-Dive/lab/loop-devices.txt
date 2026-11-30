@@ -1,0 +1,2 @@
+LOOP1=/dev/loop11
+LOOP2=/dev/loop12
