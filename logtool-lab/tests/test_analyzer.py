@@ -29,7 +29,9 @@ def test_status_classes_sorted(analyzer: LogAnalyzer) -> None:
         ("status", [("200", 1), ("401", 1)]),
     ],
 )
-def test_top(analyzer: LogAnalyzer, field: str, expected: list[tuple[str, int]]) -> None:
+def test_top(
+    analyzer: LogAnalyzer, field: str, expected: list[tuple[str, int]]
+) -> None:
     assert analyzer.top(field, 2) == expected
 
 

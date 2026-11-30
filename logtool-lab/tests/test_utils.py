@@ -22,8 +22,9 @@ def test_open_log_plain_and_gzip(tmp_path: Path) -> None:
 
 
 def test_open_log_missing_file(tmp_path: Path) -> None:
-    with pytest.raises(FileNotFoundError, match="log file not found"), open_log(
-        tmp_path / "nope.log"
+    with (
+        pytest.raises(FileNotFoundError, match="log file not found"),
+        open_log(tmp_path / "nope.log"),
     ):
         pass
 

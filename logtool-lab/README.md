@@ -258,3 +258,52 @@ This project demonstrates practical experience with:
 ---
 
 *Developed as a hands-on Python engineering project focused on building a structured, reusable, and memory-efficient command-line application.*
+## Task 7 — Automated Testing and Coverage
+
+- Added pytest fixtures and parametrised tests.
+- Tested models, parsing, analysis, reporting, utilities, and CLI behaviour.
+- Added an 85% minimum coverage requirement.
+- Final result: 64 tests passed with 98.95% coverage.
+
+## Task 8 — Code Quality, Profiling, and Optimisation
+
+- Applied Ruff linting and Black formatting.
+- Passed strict mypy type checking.
+- Profiled the application using cProfile.
+- Identified timestamp parsing as a performance bottleneck.
+- Implemented a fixed-width parser with cached timezone objects.
+- Verified identical results for 19,980 timestamps.
+- Improved timestamp parsing from 10.1 µs to 2.39 µs (approximately 4.2x faster).
+- Added a full-pipeline benchmark script.
+- Measured 106,041 records per second on a 200,000-line log.
+- Built and verified the version 0.1.0 wheel package.
+
+## Performance and Benchmarking
+
+Run the benchmark:
+
+```bash
+python scripts/bench.py data/big.log
+```
+
+Run profiling:
+
+```bash
+python -m cProfile -o profile.out -m logtool summary data/big.log
+```
+
+## Release Package
+
+Release version: `0.1.0`
+
+Wheel package: `logtool-0.1.0-py3-none-any.whl`
+
+## Final Quality Checks
+
+| Check | Result |
+|---|---:|
+| Ruff | Passed |
+| Black | Passed |
+| Mypy | No issues in 9 source files |
+| Tests | 64 passed |
+| Coverage | 98.95% |

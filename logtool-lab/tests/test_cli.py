@@ -22,7 +22,9 @@ def test_summary_json(log_file: Path, capsys: pytest.CaptureFixture[str]) -> Non
     assert data["status_classes"]["4xx"] == 2
 
 
-def test_summary_text_output(log_file: Path, capsys: pytest.CaptureFixture[str]) -> None:
+def test_summary_text_output(
+    log_file: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
     assert main(["summary", str(log_file)]) == 0
     out = capsys.readouterr().out
     assert "records".ljust(18) + " 5" in out
@@ -35,20 +37,26 @@ def test_top_by_path(log_file: Path, capsys: pytest.CaptureFixture[str]) -> None
     assert data == {"top_path": [["/index.html", 2]]}
 
 
-def test_errors_with_min_status(log_file: Path, capsys: pytest.CaptureFixture[str]) -> None:
+def test_errors_with_min_status(
+    log_file: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
     code, data = run_json(capsys, ["errors", str(log_file), "--min-status", "500"])
     assert code == 0
     assert data["error_records"] == 1
     assert data["by_status"] == {"500": 1}
 
 
-def test_threshold_exit_code(log_file: Path, capsys: pytest.CaptureFixture[str]) -> None:
+def test_threshold_exit_code(
+    log_file: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
     assert main(["summary", str(log_file), "--fail-on-error-rate", "0.5"]) == 3
     assert "exceeds threshold 50.00%" in capsys.readouterr().err
     assert main(["summary", str(log_file), "--fail-on-error-rate", "0.9"]) == 0
 
 
-def test_missing_file_returns_1(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+def test_missing_file_returns_1(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
     assert main(["summary", str(tmp_path / "missing.log")]) == 1
     assert "log file not found" in capsys.readouterr().err
 
@@ -62,7 +70,9 @@ def test_missing_file_returns_1(tmp_path: Path, capsys: pytest.CaptureFixture[st
         [],
     ],
 )
-def test_bad_arguments_exit_2(argv: list[str], capsys: pytest.CaptureFixture[str]) -> None:
+def test_bad_arguments_exit_2(
+    argv: list[str], capsys: pytest.CaptureFixture[str]
+) -> None:
     with pytest.raises(SystemExit) as excinfo:
         main(argv)
     assert excinfo.value.code == 2

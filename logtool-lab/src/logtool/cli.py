@@ -132,7 +132,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         level=level, format="%(levelname)s %(name)s: %(message)s", stream=sys.stderr
     )
     try:
-        return args.func(args)
+        handler: Handler = args.func
+        return handler(args)
     except FileNotFoundError as exc:
         print(f"logtool: error: {exc}", file=sys.stderr)
         return EXIT_IO_ERROR

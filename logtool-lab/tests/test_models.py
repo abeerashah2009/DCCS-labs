@@ -1,5 +1,5 @@
 from dataclasses import FrozenInstanceError
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import pytest
 
@@ -15,7 +15,7 @@ VALID = (
 def test_from_line_parses_all_fields() -> None:
     record = LogRecord.from_line(VALID)
     assert record.ip == "10.0.0.1"
-    assert record.timestamp == datetime(2024, 10, 10, 13, 55, 36, tzinfo=timezone.utc)
+    assert record.timestamp == datetime(2024, 10, 10, 13, 55, 36, tzinfo=UTC)
     assert (record.method, record.path) == ("GET", "/index.html")
     assert (record.status, record.size) == (200, 2326)
     assert record.agent == "curl/7.81.0"
@@ -72,4 +72,4 @@ def test_str_and_frozen() -> None:
 
 def test_parse_timestamp_handles_offsets() -> None:
     ts = parse_timestamp("10/Oct/2024:15:55:36 +0200")
-    assert ts == datetime(2024, 10, 10, 13, 55, 36, tzinfo=timezone.utc)
+    assert ts == datetime(2024, 10, 10, 13, 55, 36, tzinfo=UTC)
