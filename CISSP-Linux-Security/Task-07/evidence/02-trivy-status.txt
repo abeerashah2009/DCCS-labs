@@ -1,0 +1,10 @@
+Trivy image scanner version: 0.76.2
+Target image: bkimminich/juice-shop:v15.3.0
+
+Status: Scan not completed.
+The Trivy vulnerability database download was attempted using
+ghcr.io/aquasecurity/trivy-db:2 but stalled during artifact download.
+The download was interrupted. No verified vulnerability scan report
+or Critical vulnerability count is available.
+
+This item remains pending; no clean scan result is claimed.

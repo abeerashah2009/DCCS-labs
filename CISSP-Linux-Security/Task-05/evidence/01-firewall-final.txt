@@ -1,0 +1,29 @@
+CISSP Linux Security - Task 5
+Host Firewall - Default Deny
+Mon Nov 30 10:39:44 UTC 2026
+
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                   # SSH management
+3000/tcp                   ALLOW IN    Anywhere                   # Juice Shop app (Task 7)
+22/tcp (v6)                ALLOW IN    Anywhere (v6)              # SSH management
+3000/tcp (v6)              ALLOW IN    Anywhere (v6)              # Juice Shop app (Task 7)
+
+
+table ip filter {
+	chain ufw-user-input {
+		tcp dport 22 counter packets 0 bytes 0 accept
+		tcp dport 3000 counter packets 0 bytes 0 accept
+	}
+}
+
+LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=3667,fd=3),("systemd",pid=1,fd=469))
+LISTEN 0      4096            [::]:22           [::]:*    users:(("sshd",pid=3667,fd=4),("systemd",pid=1,fd=471))
+
+Port 8888 test listener:
+Stopped

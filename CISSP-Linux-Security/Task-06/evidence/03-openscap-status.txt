@@ -1,0 +1,6 @@
+OpenSCAP assessment status: NOT RUN
+The ComplianceAsCode v0.1.72 release archive was approximately 195 MB.
+The download repeatedly timed out after 300 seconds with 0 bytes received.
+The Ubuntu 22.04 SCAP datastream was not downloaded.
+No OpenSCAP compliance results are claimed.
+The assessment remains pending.

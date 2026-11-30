@@ -1,0 +1,9 @@
+External interface scan results
+Host IP: 172.31.10.205
+
+22/tcp: open
+3000/tcp: closed
+8888/tcp: open (unexpected; default-deny proof inconclusive)
+
+UFW default incoming policy: deny
+UFW allowed inbound ports: 22/tcp, 3000/tcp

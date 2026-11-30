@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project demonstrates practical Linux security administration through four hands-on tasks.
+This project demonstrates practical Linux security administration through seven hands-on tasks.
 
-The main focus is access control, authentication security, applied cryptography, and host audit logging.
+The focus includes access control, authentication security, applied cryptography, host auditing, firewall configuration, security auditing, and vulnerability assessment.
 
 ## Environment
 
@@ -14,6 +14,10 @@ The main focus is access control, authentication security, applied cryptography,
 - GnuPG: 2.4.4
 - Python: 3.12.3
 - Auditd: 3.1.2
+- Trivy: 0.76.2
+- OpenSCAP: 1.3.9
+- Lynis: Installed and executed
+- Docker: Used for container security testing
 
 ---
 
@@ -158,11 +162,118 @@ Configured watches for:
 
 ---
 
+## Task 5 — Host Firewall Configuration with UFW
+
+### Objectives
+
+- Configure host firewall rules.
+- Apply default incoming and outgoing policies.
+- Allow required application and administration ports.
+- Verify firewall status and rules.
+
+### Implementation
+
+- Configured default incoming traffic policy as deny.
+- Configured default outgoing traffic policy as allow.
+- Allowed SSH traffic on TCP port 22.
+- Allowed Juice Shop traffic on TCP port 3000.
+- Enabled UFW logging.
+- Enabled the UFW firewall.
+
+### Verification
+
+- Verified that UFW was active.
+- Inspected firewall rules and default policies.
+- Examined the underlying nftables rules.
+
+**Testing limitation:** An external Nmap test unexpectedly reported a temporary port 8888 listener as open. The attempted external deny verification was inconclusive. No claim is made that this test proved port 8888 was filtered.
+
+**Evidence:** `Task-05/evidence/`
+
+---
+
+## Task 6 — Linux Security Auditing with Lynis and OpenSCAP
+
+### Objectives
+
+- Perform a Linux security audit.
+- Review system hardening recommendations.
+- Prepare OpenSCAP security assessment tooling.
+
+### Lynis Audit
+
+- Installed and executed Lynis.
+- Recorded a hardening index of 60.
+- Reviewed security recommendations, including:
+  - System updates.
+  - Additional security packages.
+  - Fail2ban.
+  - GRUB password protection.
+  - Service hardening.
+  - Core dump restrictions.
+  - Password policy improvements.
+  - Umask configuration.
+
+### OpenSCAP
+
+- Installed OpenSCAP version 1.3.9.
+- Identified an available Ubuntu 22.04 security datastream, while the target system runs Ubuntu 24.04.5.
+
+**Testing limitation:** The required SCAP Security Guide release download repeatedly timed out. A compatible assessment datastream was not obtained, and an OpenSCAP compliance scan was not completed. No compliance result is claimed.
+
+**Evidence:** `Task-06/evidence/`
+
+---
+
+## Task 7 — Container Image Security and OWASP ZAP
+
+### Objectives
+
+- Prepare a container image for vulnerability scanning.
+- Deploy OWASP Juice Shop for web security testing.
+- Perform an OWASP ZAP baseline scan.
+- Preserve scan reports and document incomplete checks.
+
+### Juice Shop Deployment
+
+- Pulled `bkimminich/juice-shop:v15.3.0`.
+- Started the Juice Shop Docker container.
+- Published application port 3000.
+- Verified the application returned HTTP 200.
+
+### OWASP ZAP Baseline Scan
+
+- Pulled the OWASP ZAP stable Docker image.
+- Ran a baseline scan against the local Juice Shop application.
+- Generated HTML and JSON reports.
+
+**ZAP scan summary:**
+
+- PASS: 59
+- FAIL: 0
+- WARN: 9
+- INFO: 0
+
+The scan reported warnings involving security headers, content security policy, JavaScript functions, and other web application observations. These findings should be reviewed and addressed before production use.
+
+### Trivy Image Scan
+
+- Installed Trivy version 0.76.2.
+- Pulled the Juice Shop image successfully.
+
+**Testing limitation:** Trivy vulnerability database downloads from the configured repositories stalled and were interrupted. The image vulnerability scan and Critical vulnerability count were therefore not completed. No clean vulnerability scan result is claimed.
+
+**Evidence:** `Task-07/evidence/`
+
+---
+
 ## Security Notes
 
 - All application credentials used in demonstrations are dummy lab data.
 - Private cryptographic keys and plaintext secret files must never be uploaded.
 - The internal CA and certificates are for lab use only.
+- Juice Shop is an intentionally vulnerable training application, not a production service.
+- Security scan warnings and incomplete assessments must be reviewed before claiming compliance.
 - Production security changes require careful testing.
 
 ---
@@ -185,3 +296,12 @@ Configured watches for:
 - auditd
 - ausearch
 - aureport
+- UFW Firewall
+- nftables
+- Lynis Security Auditing
+- OpenSCAP Tooling
+- Docker
+- Container Security Testing
+- Trivy
+- OWASP ZAP
+- Web Application Security Assessment

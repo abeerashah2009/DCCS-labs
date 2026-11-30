@@ -1,0 +1,9 @@
+Juice Shop image: bkimminich/juice-shop:v15.3.0
+Image ID: sha256:f0751a37405756c0690d872592b6d9243ba788c23589c9feea05106d831d92e3
+Repo Digests: ["bkimminich/juice-shop@sha256:f0751a37405756c0690d872592b6d9243ba788c23589c9feea05106d831d92e3"]
+
+Container: /juiceshop
+Status: running
+Ports: {"3000/tcp":[{"HostIp":"0.0.0.0","HostPort":"3000"},{"HostIp":"::","HostPort":"3000"}]}
+
+HTTP response: HTTP 200
