@@ -1,0 +1,56 @@
+TASK 6: LOG ANALYSIS WITH TEXT TOOLS AND LOG ROTATION
+
+1. SAMPLE ACCESS LOG
+- Generated deterministic sample access log.
+- Total entries: 3050
+- First timestamp: 10/Mar/2025:00:00:00
+- Last timestamp: 10/Mar/2025:23:21:11
+
+2. LOG ANALYSIS
+- HTTP 200: 2450
+- HTTP 404: 350
+- HTTP 500: 150
+- HTTP 201: 100
+- Top client: 10.20.1.15 (1200 requests)
+- 5xx errors: 150, occurring in the 14:00 hour.
+- 404 requests included /admin, /wp-login.php and /.env.
+- Suspicious requests identified: 350.
+- Total response bytes: 899150.
+
+3. ANONYMISATION
+- Created an anonymised copy of the sample log.
+- IPv4 last octets were replaced with 0.
+- Anonymised log retained all 3050 lines.
+- Original sample log was preserved.
+
+4. TRAFFIC REPORT SCRIPT
+- Created reportapp-traffic-report.
+- Bash syntax validation passed.
+- Sample report: 3050 requests.
+- Sample report total bytes: 899150.
+- Sample report 5xx error rate: 4.92%.
+- Unreadable/missing log path correctly returns exit status 2.
+
+5. LIVE REPORT TEST
+- Report script executed as the reportapp service account.
+- Live test output included HTTP 200 and HTTP 404 requests.
+- A test snapshot reported 33 requests and 1437 bytes.
+
+6. SSH JOURNAL CORRELATION
+- Successful SSH entries were extracted from the ssh journal.
+- Observed entries: ubuntu from 127.0.0.1 and 39.58.154.9.
+
+7. LOG ROTATION
+- Configured daily rotation, 7 retained rotations, maxsize 50M,
+  compression, delaycompress, and copytruncate.
+- Configured logrotate to operate as reportapp:reportapp.
+- Verified the ReportApp Python process had an open descriptor
+  pointing to /srv/applogs/reportapp/access.log.
+- File inode remained 134 across rotation.
+- After rotation, the current access.log contained 3 lines.
+- Rotated access.log.1 and compressed access.log.2.gz were present.
+- Logrotate debug check reported that the log did not need
+  another rotation; no configuration error was shown.
+- ReportApp service was active during final verification.
+
+END OF TASK 6 EVIDENCE

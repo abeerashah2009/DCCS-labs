@@ -166,3 +166,37 @@ The project included verification using Linux administration tools such as:
 This project focuses on practical Linux system administration through terminal-based configuration, troubleshooting, security hardening, and service management.
 
 No passwords, private keys, or other credentials are included in this repository.
+
+## Task 6: Log Analysis and Log Rotation
+
+This task covers access-log generation, analysis, anonymisation, reporting,
+SSH journal correlation, and log rotation.
+
+### Work completed
+
+- Generated a deterministic sample access log containing 3,050 entries.
+- Analysed HTTP status codes, client IP addresses, error patterns,
+  suspicious requests, user agents, and response bytes using text tools.
+- Created an anonymised copy of the sample log.
+- Developed a reusable `reportapp-traffic-report` Bash script.
+- Correlated successful SSH authentication entries with the SSH journal.
+- Configured logrotate with daily rotation, seven retained rotations,
+  compression, and `copytruncate`.
+- Verified that the ReportApp process continued writing through its
+  open log descriptor after rotation.
+
+### Supporting scripts
+
+| File | Purpose |
+|---|---|
+| `scripts/gen_access_log.py` | Generates deterministic sample access logs |
+| `scripts/reportapp-traffic-report` | Summarises access-log traffic |
+
+### Evidence
+
+`evidence/task-06-log-analysis-rotation.txt` contains the task results
+and verification details.
+
+The sample report processed 3,050 requests and reported a 4.92% 5xx
+error rate. The Bash script passed syntax validation, and the ReportApp
+service remained active during final log-rotation verification.
