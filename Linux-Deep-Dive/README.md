@@ -236,3 +236,38 @@ restoration, checksum, systemd, and cron verification results.
 The backup service completed successfully. Five archives were
 retained and verified, the restored files matched their sources,
 and both scheduling mechanisms were verified active.
+
+## Task 8: Performance Troubleshooting and Incident Response
+
+This task covers Linux performance monitoring, CPU incident response,
+deleted-but-open file diagnosis, and storage I/O observation.
+
+### Work completed
+
+- Enabled sysstat history collection and verified its systemd timers.
+- Used `sar`, `uptime`, `vmstat`, `top`, and `ps` to investigate
+  CPU pressure.
+- Reproduced a runaway CPU-bound process using transient systemd units.
+- Investigated process ownership and execution using `systemctl`
+  and `strace`.
+- Applied process priority containment with `renice` and measured
+  process activity using `pidstat`.
+- Resolved the CPU incident using `SIGTERM` and verified all
+  indexer processes had stopped.
+- Reproduced a filesystem usage mismatch caused by a deleted-but-open
+  400 MiB file.
+- Used `lsof` to identify the open file descriptor and reclaimed
+  filesystem space with `truncate` through `/proc`.
+- Used `iostat` to observe direct-write I/O activity on the backup LV.
+- Removed the temporary I/O test file and verified final filesystem
+  usage.
+
+### Evidence
+
+`evidence/task-08-performance-troubleshooting.txt` contains the
+incident investigation, resolution, I/O observations, and final
+verification results.
+
+All final Task 8 checks passed: no runaway indexers, the exporter
+service was inactive, no deleted-but-open files remained under
+`/srv/app`, and sysstat was enabled.

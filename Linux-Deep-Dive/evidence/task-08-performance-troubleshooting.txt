@@ -1,0 +1,80 @@
+TASK 8: PERFORMANCE TROUBLESHOOTING AND INCIDENT RESPONSE
+=========================================================
+
+Step 8.1 - Sysstat history collection
+-------------------------------------
+- Enabled sysstat in /etc/default/sysstat.
+- Confirmed ENABLED="true".
+- Enabled and started the sysstat service.
+- Verified sysstat-collect.timer and sysstat-summary.timer.
+- Confirmed live CPU sampling with sar -u 1 3.
+
+Step 8.2 and 8.3 - Incident A: CPU-bound processes
+--------------------------------------------------
+- Created /usr/local/bin/report-indexer to simulate a runaway
+  CPU-bound process.
+- Started three copies as the bob user on a two-vCPU system.
+- Used uptime, vmstat, top, and ps to identify CPU pressure.
+- Observed a saturated CPU with approximately zero idle time.
+- Confirmed the processes were owned by transient systemd units.
+- Used strace to investigate a process; no system calls were
+  observed during the short trace, consistent with a tight loop.
+
+Step 8.4 - Process priority containment
+---------------------------------------
+- Changed the priority of the first indexer using renice.
+- Verified its nice value was 19.
+- Used pidstat and sar to observe CPU scheduling and usage.
+
+Step 8.5 - Incident A resolution
+--------------------------------
+- Checked SIGTERM and SIGKILL signal numbers.
+- Sent SIGTERM to the first indexer.
+- Sent SIGTERM to the remaining indexers.
+- Confirmed no report-indexer processes remained.
+- Confirmed no indexer transient units remained.
+
+Step 8.6 - Incident B: deleted-but-open file
+--------------------------------------------
+- Recorded the initial filesystem usage with df and du.
+- Started the report-exporter transient systemd unit.
+- Reproduced a 400 MiB deleted-but-open file.
+- Observed /srv/app usage increase from approximately 201 MiB
+  to 601 MiB in df, while du continued to report approximately
+  201 MiB.
+- Used lsof +L1 to identify the deleted file and its open
+  file descriptor:
+    PID: 158152
+    User: reportapp
+    File descriptor: 3
+    File size: 419430400 bytes
+- Confirmed the process belonged to report-exporter.service.
+- Truncated /proc/158152/fd/3 to reclaim the allocated space
+  without first terminating the process.
+- Confirmed filesystem usage returned to approximately 201 MiB.
+- Stopped report-exporter.service.
+- Confirmed no deleted-but-open files remained under /srv/app.
+
+Step 8.7 - I/O pressure observation
+-----------------------------------
+- Mapped vg_data-lv_backup to its device-mapper device.
+- Ran a 150 MiB direct-I/O write using dd.
+- Monitored device activity using iostat -dxm 1 4.
+- Observed approximately 150 MB/s write throughput on dm-2
+  during the active sample.
+- Removed the temporary I/O test file after the test.
+- Confirmed /srv/backup returned to approximately 84 KiB used.
+
+Final verification
+------------------
+- No report-indexer processes remained.
+- report-exporter.service was inactive.
+- No deleted-but-open files remained under /srv/app.
+- Sysstat remained enabled.
+- /srv/app: 201 MiB used, 29%.
+- /srv/backup: 84 KiB used, 1%.
+
+Result
+------
+Task 8 steps 8.1 through 8.7 completed.
+All final Task 8 verification checks passed.
