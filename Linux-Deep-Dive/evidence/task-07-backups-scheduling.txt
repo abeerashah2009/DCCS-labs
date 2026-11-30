@@ -1,0 +1,95 @@
+Task 7 - Automating Backups and Reports with systemd Timers and cron
+====================================================================
+
+1. Backup Script
+----------------
+Created /usr/local/sbin/reportapp-backup.
+
+The script:
+- Checks that /srv/backup is a mounted filesystem before writing.
+- Validates source directories and the rsync dependency.
+- Mirrors /srv/app/reportapp using rsync -a --delete.
+- Creates timestamped compressed archives containing:
+  - srv/app/reportapp
+  - etc/reportapp
+- Verifies archive readability with tar -tzf.
+- Generates SHA-256 checksum files.
+- Retains the newest five archives and removes older archive/checksum pairs.
+- Logs progress with the [reportapp-backup] prefix.
+
+2. Backup Verification
+----------------------
+- Backup volume: /dev/mapper/vg_data-lv_backup
+- Mount point: /srv/backup
+- Backup script completed successfully.
+- Six additional backup runs tested retention.
+- Exactly five archives remained.
+- All five retained archive checksums verified successfully.
+- Archive contents were inspected.
+- Restored data matched /srv/app/reportapp.
+- Restored configuration matched /etc/reportapp.
+- Mirror comparison completed successfully.
+
+3. systemd Service and Timer
+----------------------------
+Service: reportapp-backup.service
+- Type=oneshot
+- RequiresMountsFor=/srv/app /srv/backup
+- Executes /usr/local/sbin/reportapp-backup
+- Uses Nice=10 and IOSchedulingClass=idle.
+- Applies ProtectSystem=strict, ReadWritePaths=/srv/backup,
+  ProtectHome=yes, and PrivateTmp=yes.
+
+Timer: reportapp-backup.timer
+- OnCalendar=*-*-* 02:30:00
+- RandomizedDelaySec=10min
+- Persistent=true
+- Enabled and active.
+
+Verification:
+- systemd-analyze verify completed without errors.
+- Manual service execution returned Result=success.
+- ExecMainStatus=0.
+- Journal recorded successful backup completion.
+- The oneshot service returned to inactive after completion,
+  which is normal for this service type.
+
+4. Traffic Report with cron
+---------------------------
+Created /etc/cron.d/reportapp-report.
+
+Final schedule:
+*/15 * * * * reportapp /usr/local/bin/reportapp-traffic-report >> /srv/applogs/reportapp/traffic-report.txt 2>&1
+
+Testing:
+- Temporarily configured the job to run every minute.
+- Confirmed successful executions at 04:40 and 04:41 UTC.
+- Cron journal confirmed execution as reportapp.
+- Traffic report output was appended successfully.
+- Output file ownership was reportapp.
+- Final schedule changed to every 15 minutes.
+- Cron service remained active.
+
+5. Personal Disk Usage Schedule
+-------------------------------
+Added to the ubuntu user's personal crontab:
+
+@hourly df -h /srv/app /srv/applogs /srv/backup >> $HOME/lab/df-history.log 2>&1
+
+The command was tested manually and wrote disk usage information
+to the specified history file.
+
+6. Final Verification
+---------------------
+- Five backup archives retained.
+- All five SHA-256 checksums passed.
+- Backup mirror comparison passed.
+- Traffic report ran successfully as reportapp.
+- Disk usage history command passed.
+- Backup service result: success.
+- Backup timer: enabled and active.
+- Cron service: active.
+- System traffic report schedule: every 15 minutes.
+- Personal disk usage schedule: hourly.
+
+Task 7 verification completed.

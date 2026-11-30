@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# reportapp-backup - mirror + archive ReportApp data with retention
+set -euo pipefail
+
+SRC_DATA="/srv/app/reportapp"
+SRC_CONF="/etc/reportapp"
+DEST="/srv/backup"
+MIRROR="$DEST/mirror"
+ARCHIVE_DIR="$DEST/archive"
+KEEP="${KEEP:-5}"
+STAMP="$(date +%Y%m%d-%H%M%S)"
+ARCHIVE="$ARCHIVE_DIR/reportapp-$STAMP.tar.gz"
+
+log() {
+    echo "[reportapp-backup] $*"
+}
+
+# Validate retention setting
+if [[ ! "$KEEP" =~ ^[1-9][0-9]*$ ]]; then
+    log "ERROR: KEEP must be a positive integer"
+    exit 1
+fi
+
+# Never write to the root filesystem if the backup disk is absent
+if ! mountpoint -q "$DEST"; then
+    log "ERROR: $DEST is not a mounted filesystem - refusing to back up"
+    exit 1
+fi
+
+# Validate source directories and required command
+if [[ ! -d "$SRC_DATA" || ! -d "$SRC_CONF" ]]; then
+    log "ERROR: source data or configuration directory is missing"
+    exit 1
+fi
+
+if ! command -v rsync >/dev/null 2>&1; then
+    log "ERROR: rsync is not installed"
+    exit 1
+fi
+
+mkdir -p "$MIRROR" "$ARCHIVE_DIR"
+
+log "rsync mirror -> $MIRROR"
+rsync -a --delete "$SRC_DATA/" "$MIRROR/"
+
+log "creating $ARCHIVE"
+tar -czf "$ARCHIVE" -C / \
+    "${SRC_DATA#/}" \
+    "${SRC_CONF#/}"
+
+log "verifying archive"
+tar -tzf "$ARCHIVE" > /dev/null
+
+log "writing checksum"
+sha256sum "$ARCHIVE" > "$ARCHIVE.sha256"
+
+log "applying retention (keep $KEEP)"
+
+# Archive names contain sortable timestamps: newest names sort first.
+shopt -s nullglob
+archives=("$ARCHIVE_DIR"/reportapp-*.tar.gz)
+shopt -u nullglob
+
+if (( ${#archives[@]} > KEEP )); then
+    mapfile -t archives < <(
+        printf '%s\n' "${archives[@]}" | sort -r
+    )
+
+    for ((i=KEEP; i<${#archives[@]}; i++)); do
+        old="${archives[$i]}"
+        rm -f -- "$old" "$old.sha256"
+        log "removed $old"
+    done
+fi
+
+log "done: $(du -h "$ARCHIVE" | cut -f1) $ARCHIVE"

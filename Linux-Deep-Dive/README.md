@@ -133,6 +133,8 @@ The `evidence/` directory contains task verification records:
 | `task-03-storage.txt` | Storage and LVM configuration |
 | `task-04-reportapp-service.txt` | Application service and troubleshooting |
 | `task-05-network-ssh-firewall.txt` | Network, SSH and firewall verification |
+| `task-06-log-analysis-rotation.txt` | Log analysis and rotation verification |
+| `task-07-backups-scheduling.txt` | Backup, restoration and scheduling verification |
 | `projects-acl-backup.txt` | ACL backup |
 
 The `lab/loop-devices.txt` file preserves the loop-device references used during storage configuration.
@@ -200,3 +202,37 @@ and verification details.
 The sample report processed 3,050 requests and reported a 4.92% 5xx
 error rate. The Bash script passed syntax validation, and the ReportApp
 service remained active during final log-rotation verification.
+
+## Task 7: Automated Backups and Scheduled Reports
+
+This task covers automated ReportApp backups, archive verification,
+retention management, systemd timers, and cron scheduling.
+
+### Work completed
+
+- Created a Bash backup script with a mounted-filesystem safety check.
+- Mirrored ReportApp data using `rsync -a --delete`.
+- Created timestamped compressed archives of application data
+  and configuration.
+- Verified archive integrity and generated SHA-256 checksums.
+- Implemented retention of the five newest archives.
+- Tested archive restoration against the original data and configuration.
+- Configured a hardened oneshot systemd backup service.
+- Configured a persistent nightly systemd timer with randomized delay.
+- Scheduled traffic reports every 15 minutes using `/etc/cron.d`.
+- Scheduled hourly disk-usage history using the ubuntu user's crontab.
+
+### Supporting script
+
+| File | Purpose |
+|---|---|
+| `scripts/reportapp-backup` | Mirrors, archives, verifies, and retains ReportApp backups |
+
+### Evidence
+
+`evidence/task-07-backups-scheduling.txt` contains backup,
+restoration, checksum, systemd, and cron verification results.
+
+The backup service completed successfully. Five archives were
+retained and verified, the restored files matched their sources,
+and both scheduling mechanisms were verified active.
