@@ -1,0 +1,13 @@
+Task 3: Applied Cryptography - Final Verification
+
+Symmetric encryption round trip: PASS
+
+app.crt: OK
+
+gpg: Signature made Mon Nov 30 10:23:54 2026 UTC
+gpg:                using RSA key 80A8A5EF4962CD82E2B9A59381DC1EBE4102A527
+gpg: Good signature from "Northwind Release Signing <release@northwind.local>" [ultimate]
+
+600 ca.key
+600 app.key
+700 gnupg-home

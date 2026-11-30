@@ -1,0 +1,6 @@
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/sudoers -p wa -k privilege
+-w /etc/sudoers.d -p wa -k privilege
+-w /var/log/appdemo -p wa -k appdata
+-w /usr/bin/passwd -p x -k passwd_exec

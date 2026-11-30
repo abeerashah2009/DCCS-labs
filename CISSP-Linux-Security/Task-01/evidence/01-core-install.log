@@ -1,0 +1,10 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package libopenscap8 is not available, but is referred to by another package.
+This may mean that the package is missing, has been obsoleted, or
+is only available from another source
+However the following packages replace it:
+  openscap-common libopenscap25t64
+
+E: Package 'libopenscap8' has no installation candidate

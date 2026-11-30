@@ -1,0 +1,12 @@
+Task 3.1: AES-256-CBC with PBKDF2
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+
+-rw------- 1 ubuntu ubuntu 47 Nov 30 10:22 app-secrets.dec
+-rw------- 1 ubuntu ubuntu 64 Nov 30 10:22 app-secrets.enc
+-rw------- 1 ubuntu ubuntu 47 Nov 30 10:20 app-secrets.env
+app-secrets.enc: openssl enc'd data with salted password
+
+Encryption/decryption round trip: PASS
+Cipher: AES-256-CBC
+Key derivation: PBKDF2
+Iterations: 100000

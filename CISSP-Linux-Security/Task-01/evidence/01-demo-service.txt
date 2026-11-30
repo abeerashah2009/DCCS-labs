@@ -1,0 +1,25 @@
+===== SERVICE STATUS =====
+active
+enabled
+
+===== SERVICE CONFIGURATION =====
+# /etc/systemd/system/nginx-demo.service
+[Unit]
+Description=CISSP Local Demo Web Service
+After=network.target
+
+[Service]
+Type=simple
+User=svc_app
+Group=svc_app
+WorkingDirectory=/var/www/appdemo
+ExecStart=/usr/bin/python3 -m http.server 8088 --bind 127.0.0.1 --directory /var/www/appdemo
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
+
+===== LOCAL HTTP TEST =====
+CISSP Linux Security - Local Demo Service

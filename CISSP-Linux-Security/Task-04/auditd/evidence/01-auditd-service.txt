@@ -1,0 +1,17 @@
+active
+enabled
+● auditd.service - Security Auditing Service
+     Loaded: loaded (/usr/lib/systemd/system/auditd.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-11-30 09:59:45 UTC; 25min ago
+       Docs: man:auditd(8)
+             https://github.com/linux-audit/audit-documentation
+   Main PID: 15907 (auditd)
+      Tasks: 2 (limit: 3328)
+     Memory: 3.7M (peak: 3.9M)
+        CPU: 641ms
+     CGroup: /system.slice/auditd.service
+             └─15907 /sbin/auditd
+
+Nov 30 09:59:45 ip-172-31-10-205 augenrules[15921]: enabled 1
+Nov 30 09:59:45 ip-172-31-10-205 augenrules[15921]: failure 1
+Nov 30 09:59:45 ip-172-31-10-205 augenrules[15921]: pid 15907

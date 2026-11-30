@@ -1,0 +1,58 @@
+CISSP Linux Security - Task 1
+Evidence: Access Control and Least Privilege
+Mon Nov 30 10:04:05 UTC 2026
+
+===== USERS AND GROUP =====
+uid=994(svc_app) gid=983(svc_app) groups=983(svc_app)
+uid=1001(opr_jane) gid=1002(opr_jane) groups=1002(opr_jane),1001(appops)
+appops:x:1001:opr_jane
+
+===== SUDOERS CONFIGURATION =====
+/etc/sudoers: parsed OK
+/etc/sudoers.d/90-appops: parsed OK
+/etc/sudoers.d/90-cloud-init-users: parsed OK
+/etc/sudoers.d/README: parsed OK
+# Operators may restart or check the nginx-demo service only.
+Cmnd_Alias APP_RESTART = /usr/bin/systemctl restart nginx-demo.service, /usr/bin/systemctl status nginx-demo.service
+%appops ALL=(root) NOPASSWD: APP_RESTART
+
+===== DIRECTORY ACL =====
+getfacl: Removing leading '/' from absolute path names
+# file: var/log/appdemo
+# owner: root
+# group: root
+user::rwx
+group::r-x
+group:appops:--x
+mask::r-x
+other::---
+
+
+===== LOG FILE ACL =====
+getfacl: Removing leading '/' from absolute path names
+# file: var/log/appdemo/app.log
+# owner: root
+# group: root
+user::rw-
+group::r--
+group:appops:r--
+mask::r--
+other::---
+
+
+===== OPERATOR SUDO PERMISSIONS =====
+Matching Defaults entries for opr_jane on ip-172-31-10-205:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty
+
+User opr_jane may run the following commands on ip-172-31-10-205:
+    (root) NOPASSWD: /usr/bin/systemctl restart nginx-demo.service, /usr/bin/systemctl status nginx-demo.service
+
+===== SERVICE STATUS =====
+active
+enabled
+
+===== LOG READ TEST =====
+2026-11-30 10:00:00 INFO Application service started
+
+===== GENERAL ROOT ACCESS TEST =====
+PASS: General root access denied

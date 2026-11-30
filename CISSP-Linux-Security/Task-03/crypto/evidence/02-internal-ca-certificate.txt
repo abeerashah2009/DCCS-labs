@@ -1,0 +1,16 @@
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+
+app.crt: OK
+
+subject=C = GB, O = Northwind Finance, CN = app.internal.local
+issuer=C = GB, O = Northwind Finance, CN = Northwind Internal CA
+notBefore=Nov 30 10:23:26 2026 GMT
+notAfter=Nov 30 10:23:26 2027 GMT
+
+X509v3 Subject Alternative Name:
+    DNS:app.internal.local, DNS:localhost, IP Address:127.0.0.1
+
+-rw------- 1 ubuntu ubuntu 1712 Nov 30 10:23 app.crt
+-rw------- 1 ubuntu ubuntu 1704 Nov 30 10:23 app.key
+-rw------- 1 ubuntu ubuntu 1972 Nov 30 10:23 ca.crt
+-rw------- 1 ubuntu ubuntu 3272 Nov 30 10:23 ca.key

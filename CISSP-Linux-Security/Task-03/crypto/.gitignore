@@ -1,0 +1,15 @@
+# Plaintext demo secrets
+app-secrets.env
+app-secrets.dec
+
+# Private cryptographic keys
+app.key
+ca.key
+
+# Private GPG keyring and local key-generation configuration
+gnupg-home/
+gpg-batch
+
+# Local certificate request and CA serial file
+app.csr
+ca.srl

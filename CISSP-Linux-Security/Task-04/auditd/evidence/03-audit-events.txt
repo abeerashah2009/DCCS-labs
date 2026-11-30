@@ -1,0 +1,69 @@
+Task 4.3: Audit Event Generation and Search
+Test account: audit_test_20261130102620
+
+----
+time->Mon Nov 30 10:25:43 2026
+type=PROCTITLE msg=audit(1796034343.330:11232): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=SYSCALL msg=audit(1796034343.330:11232): arch=c000003e syscall=44 success=yes exit=1076 a0=3 a1=7ffdd8837a90 a2=434 a3=0 items=0 ppid=68060 pid=68074 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(1796034343.330:11232): auid=1000 ses=3 subj=unconfined op=add_rule key="identity" list=4 res=1
+----
+time->Mon Nov 30 10:25:43 2026
+type=PROCTITLE msg=audit(1796034343.331:11233): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=PATH msg=audit(1796034343.331:11233): item=0 name="/etc/" inode=42 dev=103:02 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796034343.331:11233): cwd="/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd"
+type=SOCKADDR msg=audit(1796034343.331:11233): saddr=100000000000000000000000
+type=SYSCALL msg=audit(1796034343.331:11233): arch=c000003e syscall=44 success=yes exit=1076 a0=3 a1=7ffdd8837a90 a2=434 a3=0 items=1 ppid=68060 pid=68074 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(1796034343.331:11233): auid=1000 ses=3 subj=unconfined op=add_rule key="identity" list=4 res=1
+----
+time->Mon Nov 30 10:26:20 2026
+type=PROCTITLE msg=audit(1796034380.541:11498): proctitle=75736572616464002D2D6E6F2D6372656174652D686F6D65002D2D7368656C6C002F7573722F7362696E2F6E6F6C6F67696E0061756469745F746573745F3230323631313330313032363230
+type=PATH msg=audit(1796034380.541:11498): item=0 name="/etc/passwd" inode=9245 dev=103:02 mode=0100644 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796034380.541:11498): cwd="/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd"
+type=SYSCALL msg=audit(1796034380.541:11498): arch=c000003e syscall=257 success=yes exit=5 a0=ffffff9c a1=5fa1bb0ec040 a2=20902 a3=0 items=1 ppid=69446 pid=69447 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined key="identity"
+----
+time->Mon Nov 30 10:26:20 2026
+type=PROCTITLE msg=audit(1796034380.550:11499): proctitle=75736572616464002D2D6E6F2D6372656174652D686F6D65002D2D7368656C6C002F7573722F7362696E2F6E6F6C6F67696E0061756469745F746573745F3230323631313330313032363230
+type=PATH msg=audit(1796034380.550:11499): item=0 name="/etc/shadow" inode=517 dev=103:02 mode=0100640 ouid=0 ogid=42 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796034380.550:11499): cwd="/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd"
+type=SYSCALL msg=audit(1796034380.550:11499): arch=c000003e syscall=257 success=yes exit=10 a0=ffffff9c a1=5fa1bb0ebbe0 a2=20902 a3=0 items=1 ppid=69446 pid=69447 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined key="identity"
+----
+time->Mon Nov 30 10:26:20 2026
+type=PROCTITLE msg=audit(1796034380.556:11502): proctitle=75736572616464002D2D6E6F2D6372656174652D686F6D65002D2D7368656C6C002F7573722F7362696E2F6E6F6C6F67696E0061756469745F746573745F3230323631313330313032363230
+type=PATH msg=audit(1796034380.556:11502): item=4 name="/etc/passwd" inode=22857 dev=103:02 mode=0100644 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.556:11502): item=3 name="/etc/passwd" inode=9245 dev=103:02 mode=0100644 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.556:11502): item=2 name="/etc/passwd+" inode=22857 dev=103:02 mode=0100644 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.556:11502): item=1 name="/etc/" inode=42 dev=103:02 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.556:11502): item=0 name="/etc/" inode=42 dev=103:02 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796034380.556:11502): cwd="/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd"
+type=SYSCALL msg=audit(1796034380.556:11502): arch=c000003e syscall=82 success=yes exit=0 a0=7ffccc6fbee0 a1=5fa1bb0ec040 a2=7ffccc6fbe50 a3=100 items=5 ppid=69446 pid=69447 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined key="identity"
+----
+time->Mon Nov 30 10:26:20 2026
+type=PROCTITLE msg=audit(1796034380.561:11503): proctitle=75736572616464002D2D6E6F2D6372656174652D686F6D65002D2D7368656C6C002F7573722F7362696E2F6E6F6C6F67696E0061756469745F746573745F3230323631313330313032363230
+type=PATH msg=audit(1796034380.561:11503): item=4 name="/etc/shadow" inode=9245 dev=103:02 mode=0100640 ouid=0 ogid=42 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.561:11503): item=3 name="/etc/shadow" inode=517 dev=103:02 mode=0100640 ouid=0 ogid=42 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.561:11503): item=2 name="/etc/shadow+" inode=9245 dev=103:02 mode=0100640 ouid=0 ogid=42 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.561:11503): item=1 name="/etc/" inode=42 dev=103:02 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796034380.561:11503): item=0 name="/etc/" inode=42 dev=103:02 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796034380.561:11503): cwd="/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd"
+type=SYSCALL msg=audit(1796034380.561:11503): arch=c000003e syscall=82 success=yes exit=0 a0=7ffccc6fbee0 a1=5fa1bb0ebbe0 a2=7ffccc6fbe50 a3=100 items=5 ppid=69446 pid=69447 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined key="identity"
+
+
+Summary Report
+======================
+Range of time in logs: 11/30/26 09:59:45.171 - 11/30/26 10:26:22.757
+Selected time for report: 11/30/26 09:59:45 - 11/30/26 10:26:22.757
+Number of changes in configuration: 12
+Number of changes to accounts, groups, or roles: 23
+Number of logins: 0
+Number of failed logins: 0
+Number of authentications: 3
+Number of failed authentications: 0
+Number of users: 3
+Number of terminals: 8
+Number of host names: 2
+Number of executables: 11
+Number of commands: 5
+Number of files: 8
+Number of AVC's: 14
+Number of MAC events: 0
+Number of failed syscalls: 14

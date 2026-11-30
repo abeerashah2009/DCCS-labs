@@ -1,0 +1,23 @@
+===== PAM FAILLOCK CONFIGURATION =====
+17:auth    required                        pam_faillock.so preauth
+20:auth    [default=die]                   pam_faillock.so authfail
+21:auth    sufficient                      pam_faillock.so authsucc
+
+===== PASSWORD QUALITY POLICY =====
+minlen = 12
+dcredit = -1
+ucredit = -1
+lcredit = -1
+ocredit = -1
+minclass = 4
+maxrepeat = 3
+retry = 3
+
+===== FAILLOCK POLICY =====
+deny = 4
+unlock_time = 600
+fail_interval = 900
+
+===== OPERATOR FAILLOCK STATUS =====
+opr_jane:
+When                Type  Source                                           Valid

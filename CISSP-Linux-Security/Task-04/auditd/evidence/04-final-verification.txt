@@ -1,0 +1,110 @@
+Task 4.3: Audit Event Generation and Search
+Test account: audit_test_20261130102620
+Test account was created and then removed.
+
+===== IDENTITY AUDIT EVENTS =====
+----
+type=PROCTITLE msg=audit(11/30/26 10:25:43.330:11232) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules
+type=SYSCALL msg=audit(11/30/26 10:25:43.330:11232) : arch=x86_64 syscall=sendto success=yes exit=1076 a0=0x3 a1=0x7ffdd8837a90 a2=0x434 a3=0x0 items=0 ppid=68060 pid=68074 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(11/30/26 10:25:43.330:11232) : auid=ubuntu ses=3 subj=unconfined op=add_rule key=identity list=exit res=yes
+----
+type=PROCTITLE msg=audit(11/30/26 10:25:43.331:11233) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules
+type=PATH msg=audit(11/30/26 10:25:43.331:11233) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:25:43.331:11233) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SOCKADDR msg=audit(11/30/26 10:25:43.331:11233) : saddr={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 }
+type=SYSCALL msg=audit(11/30/26 10:25:43.331:11233) : arch=x86_64 syscall=sendto success=yes exit=1076 a0=0x3 a1=0x7ffdd8837a90 a2=0x434 a3=0x0 items=1 ppid=68060 pid=68074 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(11/30/26 10:25:43.331:11233) : auid=ubuntu ses=3 subj=unconfined op=add_rule key=identity list=exit res=yes
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:20.541:11498) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:20.541:11498) : item=0 name=/etc/passwd inode=9245 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:20.541:11498) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:20.541:11498) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x5fa1bb0ec040 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=69446 pid=69447 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:20.550:11499) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:20.550:11499) : item=0 name=/etc/shadow inode=517 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:20.550:11499) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:20.550:11499) : arch=x86_64 syscall=openat success=yes exit=10 a0=AT_FDCWD a1=0x5fa1bb0ebbe0 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=69446 pid=69447 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:20.556:11502) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:20.556:11502) : item=4 name=/etc/passwd inode=22857 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.556:11502) : item=3 name=/etc/passwd inode=9245 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.556:11502) : item=2 name=/etc/passwd+ inode=22857 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.556:11502) : item=1 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.556:11502) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:20.556:11502) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:20.556:11502) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffccc6fbee0 a1=0x5fa1bb0ec040 a2=0x7ffccc6fbe50 a3=0x100 items=5 ppid=69446 pid=69447 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:20.561:11503) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:20.561:11503) : item=4 name=/etc/shadow inode=9245 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.561:11503) : item=3 name=/etc/shadow inode=517 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.561:11503) : item=2 name=/etc/shadow+ inode=9245 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.561:11503) : item=1 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:20.561:11503) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:20.561:11503) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:20.561:11503) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffccc6fbee0 a1=0x5fa1bb0ebbe0 a2=0x7ffccc6fbe50 a3=0x100 items=5 ppid=69446 pid=69447 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:22.838:11558) : proctitle=userdel audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:22.838:11558) : item=0 name=/etc/passwd inode=22857 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:22.838:11558) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:22.838:11558) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x56f6e782d8c0 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=69530 pid=69531 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:22.842:11559) : proctitle=userdel audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:22.842:11559) : item=0 name=/etc/shadow inode=9245 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:22.842:11559) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:22.842:11559) : arch=x86_64 syscall=openat success=yes exit=6 a0=AT_FDCWD a1=0x56f6e782e180 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=69530 pid=69531 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:22.866:11563) : proctitle=userdel audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:22.866:11563) : item=4 name=/etc/passwd inode=22773 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.866:11563) : item=3 name=/etc/passwd inode=22857 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.866:11563) : item=2 name=/etc/passwd+ inode=22773 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.866:11563) : item=1 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.866:11563) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:22.866:11563) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:22.866:11563) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7fffa29e1610 a1=0x56f6e782d8c0 a2=0x7fffa29e1580 a3=0x100 items=5 ppid=69530 pid=69531 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(11/30/26 10:26:22.874:11564) : proctitle=userdel audit_test_20261130102620
+type=PATH msg=audit(11/30/26 10:26:22.874:11564) : item=4 name=/etc/shadow inode=4398 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.874:11564) : item=3 name=/etc/shadow inode=9245 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.874:11564) : item=2 name=/etc/shadow+ inode=4398 dev=103:02 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.874:11564) : item=1 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(11/30/26 10:26:22.874:11564) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(11/30/26 10:26:22.874:11564) : cwd=/home/ubuntu/DCCS-labs/CISSP-Linux-Security/Task-04/auditd
+type=SYSCALL msg=audit(11/30/26 10:26:22.874:11564) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7fffa29e1610 a1=0x56f6e782e180 a2=0x7fffa29e1580 a3=0x100 items=5 ppid=69530 pid=69531 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=3 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=identity
+
+===== ACTIVE AUDIT RULES =====
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/sudoers -p wa -k privilege
+-w /etc/sudoers.d -p wa -k privilege
+-w /var/log/appdemo -p wa -k appdata
+-w /usr/bin/passwd -p x -k passwd_exec
+
+===== AUDIT SUMMARY =====
+
+Summary Report
+======================
+Range of time in logs: 11/30/26 09:59:45.171 - 11/30/26 10:28:06.906
+Selected time for report: 11/30/26 09:59:45 - 11/30/26 10:28:06.906
+Number of changes in configuration: 12
+Number of changes to accounts, groups, or roles: 26
+Number of logins: 0
+Number of failed logins: 0
+Number of authentications: 3
+Number of failed authentications: 0
+Number of users: 3
+Number of terminals: 8
+Number of host names: 2
+Number of executables: 12
+Number of commands: 6
+Number of files: 8
+Number of AVC's: 14
+Number of MAC events: 0
+Number of failed syscalls: 14
+Number of anomaly events: 0
+Number of responses to anomaly events: 0
+Number of crypto events: 0
+Number of integrity events: 0
+Number of virt events: 0
+Number of keys: 4
+Number of process IDs: 2018
+Number of events: 12146

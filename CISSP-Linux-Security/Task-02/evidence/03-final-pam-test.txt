@@ -1,0 +1,44 @@
+TASK 2: PAM PASSWORD POLICY AND ACCOUNT LOCKOUT
+Date: Mon Nov 30 10:18:58 UTC 2026
+
+===== PASSWORD QUALITY POLICY =====
+minlen = 12
+dcredit = -1
+ucredit = -1
+lcredit = -1
+ocredit = -1
+minclass = 4
+maxrepeat = 3
+retry = 3
+
+===== FAILLOCK POLICY =====
+deny = 4
+unlock_time = 600
+fail_interval = 900
+
+===== PAM AUTHENTICATION STACK =====
+17:auth    required                        pam_faillock.so preauth
+18:auth	[success=2 default=ignore]	pam_unix.so nullok
+19:auth	[success=1 default=ignore]	pam_sss.so use_first_pass
+20:auth    [default=die]                   pam_faillock.so authfail
+21:auth    sufficient                      pam_faillock.so authsucc
+23:auth	requisite			pam_deny.so
+27:auth	required			pam_permit.so
+
+===== OPERATOR PASSWORD STATUS =====
+opr_jane P 2026-11-30 0 99999 7 -1
+
+===== OPERATOR AUTHENTICATION TEST =====
+Password:
+pamtester: successfully authenticated
+
+===== FAILLOCK COUNTER =====
+opr_jane:
+When                Type  Source                                           Valid
+
+===== PASSWORD QUALITY TEST RESULT =====
+Weak password rejected after three retries.
+Strong password update completed successfully.
+
+===== LOCKOUT TEST LIMITATION =====
+Lockout policy configured; four-failure lockout test not performed.
