@@ -1,0 +1,25 @@
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.212:19041) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules
+type=SYSCALL msg=audit(12/01/26 04:25:02.212:19041) : arch=x86_64 syscall=sendto success=yes exit=1076 a0=0x3 a1=0x7ffc308b7d00 a2=0x434 a3=0x0 items=0 ppid=170126 pid=170140 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=7 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(12/01/26 04:25:02.212:19041) : auid=ubuntu ses=7 subj=unconfined op=add_rule key=identity list=exit res=yes
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.213:19042) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules
+type=PATH msg=audit(12/01/26 04:25:02.213:19042) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:02.213:19042) : cwd=/home/ubuntu/DCCS-labs
+type=SOCKADDR msg=audit(12/01/26 04:25:02.213:19042) : saddr={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 }
+type=SYSCALL msg=audit(12/01/26 04:25:02.213:19042) : arch=x86_64 syscall=sendto success=yes exit=1076 a0=0x3 a1=0x7ffc308b7d00 a2=0x434 a3=0x0 items=1 ppid=170126 pid=170140 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=7 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(12/01/26 04:25:02.213:19042) : auid=ubuntu ses=7 subj=unconfined op=add_rule key=identity list=exit res=yes
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.155:19244) : proctitle=tee -a /etc/passwd
+type=PATH msg=audit(12/01/26 04:25:25.155:19244) : item=0 name=/etc/passwd inode=20857 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.155:19244) : cwd=/home/ubuntu/DCCS-labs
+type=SYSCALL msg=audit(12/01/26 04:25:25.155:19244) : arch=x86_64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=0x7fff5ad417af a2=O_WRONLY|O_CREAT|O_APPEND a3=0x1b6 items=1 ppid=170872 pid=170873 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=7 comm=tee exe=/usr/bin/tee subj=unconfined key=identity
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.176:19252) : proctitle=sed -i /# audit test/d /etc/passwd
+type=PATH msg=audit(12/01/26 04:25:25.176:19252) : item=4 name=/etc/passwd inode=20880 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.176:19252) : item=3 name=/etc/passwd inode=20857 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.176:19252) : item=2 name=/etc/sedZNiJSv inode=20880 dev=103:02 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.176:19252) : item=1 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.176:19252) : item=0 name=/etc/ inode=42 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.176:19252) : cwd=/home/ubuntu/DCCS-labs
+type=SYSCALL msg=audit(12/01/26 04:25:25.176:19252) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x57eed9d8fdc0 a1=0x7ffedc5c379f a2=0x57eba735626f a3=0x57eed9d8ffc0 items=5 ppid=170875 pid=170876 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=7 comm=sed exe=/usr/bin/sed subj=unconfined key=identity

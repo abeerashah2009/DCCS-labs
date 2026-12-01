@@ -1,0 +1,8 @@
+# Watch sensitive credential files for writes/attribute changes
+-w /etc/passwd  -p wa -k identity
+-w /etc/shadow  -p wa -k identity
+-w /etc/sudoers -p wa -k priv_escalation
+# Watch the protected app data directory for reads and writes
+-w /srv/webapp/data -p rwa -k webapp_data
+# Record every use of sudo
+-a always,exit -F arch=b64 -S execve -F path=/usr/bin/sudo -k sudo_exec

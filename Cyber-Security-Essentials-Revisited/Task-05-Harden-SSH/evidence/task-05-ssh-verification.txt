@@ -1,0 +1,29 @@
+Task 05: Act on an Audit Finding - Harden SSH
+
+SSH syntax validation:
+PASS
+
+Effective SSH settings:
+logingracetime 30
+maxauthtries 3
+clientaliveinterval 300
+clientalivecountmax 0
+permitrootlogin no
+x11forwarding no
+permitemptypasswords no
+
+SSH service:
+active
+
+Lynis SSH-7408 suggestion comparison:
+Before: 9
+After: 6
+Resolved: 3
+
+Remaining SSH-7408 suggestions:
+suggestion[]=SSH-7408|Consider hardening SSH configuration|AllowTcpForwarding (set YES to NO)|-|
+suggestion[]=SSH-7408|Consider hardening SSH configuration|LogLevel (set INFO to VERBOSE)|-|
+suggestion[]=SSH-7408|Consider hardening SSH configuration|MaxSessions (set 10 to 2)|-|
+suggestion[]=SSH-7408|Consider hardening SSH configuration|Port (set 22 to )|-|
+suggestion[]=SSH-7408|Consider hardening SSH configuration|TCPKeepAlive (set YES to NO)|-|
+suggestion[]=SSH-7408|Consider hardening SSH configuration|AllowAgentForwarding (set YES to NO)|-|

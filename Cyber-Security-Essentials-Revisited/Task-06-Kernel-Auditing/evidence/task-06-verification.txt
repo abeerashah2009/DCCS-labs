@@ -1,0 +1,19 @@
+Task 06: Kernel Auditing with auditd and journalctl
+
+Auditd service: active
+Identity SYSCALL events: 4
+Webapp data SYSCALL events: 2
+Sudo execution SYSCALL events: 98
+Privilege escalation rule: active
+
+Audit status:
+enabled 1
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+
+All five requested audit rules were loaded and verified.
+Journal audit transport returned no entries during this test.
+ausearch successfully returned the generated audit events.

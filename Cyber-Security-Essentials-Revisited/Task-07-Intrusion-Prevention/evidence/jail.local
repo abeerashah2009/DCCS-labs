@@ -1,0 +1,10 @@
+[DEFAULT]
+# Never ban loopback addresses
+ignoreip = 127.0.0.1/8 ::1
+bantime  = 10m
+findtime = 2m
+maxretry = 3
+backend  = systemd
+
+[sshd]
+enabled = true

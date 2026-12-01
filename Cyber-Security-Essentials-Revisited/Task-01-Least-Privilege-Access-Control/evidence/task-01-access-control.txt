@@ -1,0 +1,59 @@
+===== TASK 1: LEAST-PRIVILEGE ACCESS CONTROL =====
+Evidence saved in evidence/task-01-access-control.txt
+===== TASK 1 FINAL VERIFICATION =====
+
+===== ACCOUNTS =====
+webapp:x:983:
+appsvc:x:994:983::/home/appsvc:/usr/sbin/nologin
+auditor:x:1001:1001::/home/auditor:/bin/bash
+uid=1001(auditor) gid=1001(auditor) groups=1001(auditor)
+
+===== FILE OWNERSHIP AND PERMISSIONS =====
+appsvc:webapp 750 /srv/webapp
+appsvc:webapp 750 /srv/webapp/data
+appsvc:webapp 640 /srv/webapp/data/records.csv
+
+===== FILE ACL =====
+# file: srv/webapp/data/records.csv
+# owner: appsvc
+# group: webapp
+user::rw-
+user:auditor:r--
+group::r--
+mask::r--
+other::---
+
+
+===== DIRECTORY DEFAULT ACL =====
+# file: srv/webapp/data
+# owner: appsvc
+# group: webapp
+user::rwx
+user:auditor:r-x
+group::r-x
+mask::r-x
+other::---
+default:user::rwx
+default:user:auditor:r-x
+default:group::r-x
+default:mask::r-x
+default:other::---
+
+
+===== AUDITOR READ TEST =====
+secret business data v1
+
+===== AUDITOR WRITE TEST =====
+bash: line 1: /srv/webapp/data/records.csv: Permission denied
+PASS: write denied
+
+===== NOBODY ACCESS TEST =====
+cat: /srv/webapp/data/records.csv: Permission denied
+PASS: access denied
+
+===== UMASK CONFIGURATION =====
+umask 027
+644 /etc/profile.d/99-secure-umask.sh
+
+===== FINAL FILE CONTENT =====
+secret business data v1

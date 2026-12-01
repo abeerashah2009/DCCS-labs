@@ -1,0 +1,644 @@
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.213:19045) : proctitle=/sbin/auditctl -R /etc/audit/audit.rules
+type=PATH msg=audit(12/01/26 04:25:02.213:19045) : item=0 name=/usr/bin/ inode=1751 dev=103:02 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:02.213:19045) : cwd=/home/ubuntu/DCCS-labs
+type=SOCKADDR msg=audit(12/01/26 04:25:02.213:19045) : saddr={ saddr_fam=netlink nlnk-fam=16 nlnk-pid=0 }
+type=SYSCALL msg=audit(12/01/26 04:25:02.213:19045) : arch=x86_64 syscall=sendto success=yes exit=1080 a0=0x3 a1=0x7ffc308b7d00 a2=0x438 a3=0x0 items=1 ppid=170126 pid=170140 auid=ubuntu uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts2 ses=7 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(12/01/26 04:25:02.213:19045) : auid=ubuntu ses=7 subj=unconfined op=add_rule key=sudo_exec list=exit res=yes
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.218:19049) : proctitle=sudo auditctl -l
+type=PATH msg=audit(12/01/26 04:25:02.218:19049) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:02.218:19049) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:02.218:19049) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:02.218:19049) : argc=3 a0=sudo a1=auditctl a2=-l
+type=SYSCALL msg=audit(12/01/26 04:25:02.218:19049) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890252e3e90 a1=0x589025259230 a2=0x5890253cc060 a3=0x5890253a2b10 items=2 ppid=5633 pid=170148 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.235:19056) : proctitle=sudo systemctl is-active auditd
+type=PATH msg=audit(12/01/26 04:25:02.235:19056) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:02.235:19056) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:02.235:19056) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:02.235:19056) : argc=4 a0=sudo a1=systemctl a2=is-active a3=auditd
+type=SYSCALL msg=audit(12/01/26 04:25:02.235:19056) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253b69d0 a1=0x589025328b00 a2=0x5890253cc060 a3=0x589025328b00 items=2 ppid=5633 pid=170152 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.613:19063) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority scrot -q 30 /var/lib/omni-tracker/screenshots/screenshot_17960
+type=PATH msg=audit(12/01/26 04:25:02.613:19063) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:02.613:19063) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:02.613:19063) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:02.613:19063) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=scrot a7=-q a8=30 a9=/var/lib/omni-tracker/screenshots/screenshot_1796099102.jpg
+type=SYSCALL msg=audit(12/01/26 04:25:02.613:19063) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5b2409871c50 a1=0x5b2409874640 a2=0x5b240986b1c0 a3=0x5b2409876520 items=2 ppid=1966 pid=170223 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:02.814:19070) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:02.814:19070) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:02.814:19070) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:02.814:19070) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:02.814:19070) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:02.814:19070) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b02c70 items=2 ppid=170260 pid=170261 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:04.762:19077) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:04.762:19077) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:04.762:19077) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:04.762:19077) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:04.762:19077) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:04.762:19077) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95c00 items=2 ppid=170356 pid=170357 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:04.781:19084) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:04.781:19084) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:04.781:19084) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:04.781:19084) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:04.781:19084) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:04.781:19084) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95c00 items=2 ppid=170359 pid=170360 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:05.951:19091) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:05.951:19091) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:05.951:19091) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:05.951:19091) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:05.951:19091) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:05.951:19091) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259afd3c0 items=2 ppid=170368 pid=170369 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:07.836:19098) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:07.836:19098) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:07.836:19098) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:07.836:19098) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:07.836:19098) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:07.836:19098) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca33b0 items=2 ppid=170411 pid=170412 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:07.854:19105) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:07.854:19105) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:07.854:19105) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:07.854:19105) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:07.854:19105) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:07.854:19105) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca33b0 items=2 ppid=170414 pid=170415 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:08.992:19112) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:08.992:19112) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:08.992:19112) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:08.992:19112) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:08.992:19112) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:08.992:19112) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b03f90 items=2 ppid=170423 pid=170424 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:10.908:19119) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:10.908:19119) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:10.908:19119) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:10.908:19119) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:10.908:19119) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:10.908:19119) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc99680 items=2 ppid=170469 pid=170470 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:10.925:19126) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:10.925:19126) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:10.925:19126) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:10.925:19126) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:10.925:19126) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:10.925:19126) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc99680 items=2 ppid=170472 pid=170473 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:12.032:19133) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:12.032:19133) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:12.032:19133) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:12.032:19133) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:12.032:19133) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:12.032:19133) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b01190 items=2 ppid=170481 pid=170482 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:13.978:19140) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:13.978:19140) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:13.978:19140) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:13.978:19140) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:13.978:19140) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:13.978:19140) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4240 items=2 ppid=170524 pid=170525 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:13.999:19147) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:13.999:19147) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:13.999:19147) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:13.999:19147) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:13.999:19147) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:13.999:19147) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4240 items=2 ppid=170527 pid=170528 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:14.295:19154) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority scrot -q 30 /var/lib/omni-tracker/screenshots/screenshot_17960
+type=PATH msg=audit(12/01/26 04:25:14.295:19154) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:14.295:19154) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:14.295:19154) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:14.295:19154) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=scrot a7=-q a8=30 a9=/var/lib/omni-tracker/screenshots/screenshot_1796099114.jpg
+type=SYSCALL msg=audit(12/01/26 04:25:14.295:19154) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5b2409873400 a1=0x5b2409874640 a2=0x5b240986b1c0 a3=0x5b2409876520 items=2 ppid=1966 pid=170543 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:15.071:19161) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:15.071:19161) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:15.071:19161) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:15.071:19161) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:15.071:19161) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:15.071:19161) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259affce0 items=2 ppid=170564 pid=170565 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:17.052:19168) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:17.052:19168) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:17.052:19168) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:17.052:19168) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:17.052:19168) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:17.052:19168) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95e00 items=2 ppid=170613 pid=170614 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:17.070:19175) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:17.070:19175) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:17.070:19175) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:17.070:19175) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:17.070:19175) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:17.070:19175) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95e00 items=2 ppid=170616 pid=170617 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:18.127:19182) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:18.127:19182) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:18.127:19182) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:18.127:19182) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:18.127:19182) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:18.127:19182) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b01b70 items=2 ppid=170625 pid=170626 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:20.123:19189) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:20.123:19189) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:20.123:19189) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:20.123:19189) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:20.123:19189) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:20.123:19189) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc95f60 items=2 ppid=170671 pid=170672 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:20.140:19196) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:20.140:19196) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:20.140:19196) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:20.140:19196) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:20.140:19196) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:20.140:19196) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc95f60 items=2 ppid=170674 pid=170675 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:21.169:19203) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:21.169:19203) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:21.169:19203) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:21.169:19203) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:21.169:19203) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:21.169:19203) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b02730 items=2 ppid=170683 pid=170684 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:23.192:19210) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:23.192:19210) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:23.192:19210) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:23.192:19210) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:23.192:19210) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:23.192:19210) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca42f0 items=2 ppid=170726 pid=170727 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:23.210:19217) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:23.210:19217) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:23.210:19217) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:23.210:19217) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:23.210:19217) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:23.210:19217) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca42f0 items=2 ppid=170729 pid=170730 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:24.207:19224) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:24.207:19224) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:24.207:19224) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:24.207:19224) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:24.207:19224) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:24.207:19224) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b00290 items=2 ppid=170789 pid=170790 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.103:19231) : proctitle=sudo -u auditor cat /srv/webapp/data/records.csv
+type=PATH msg=audit(12/01/26 04:25:25.103:19231) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.103:19231) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.103:19231) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.103:19231) : argc=5 a0=sudo a1=-u a2=auditor a3=cat a4=/srv/webapp/data/records.csv
+type=SYSCALL msg=audit(12/01/26 04:25:25.103:19231) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253b05b0 a1=0x5890253941b0 a2=0x5890253cc060 a3=0x5890253cf390 items=2 ppid=5633 pid=170866 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.137:19239) : proctitle=sudo tee -a /etc/passwd
+type=PATH msg=audit(12/01/26 04:25:25.137:19239) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.137:19239) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.137:19239) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.137:19239) : argc=4 a0=sudo a1=tee a2=-a a3=/etc/passwd
+type=SYSCALL msg=audit(12/01/26 04:25:25.137:19239) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x58902536ef00 a1=0x5890252fe160 a2=0x5890253cc060 a3=0x5890253ba9a0 items=2 ppid=5633 pid=170870 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.160:19247) : proctitle=sudo sed -i /# audit test/d /etc/passwd
+type=PATH msg=audit(12/01/26 04:25:25.160:19247) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.160:19247) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.160:19247) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.160:19247) : argc=5 a0=sudo a1=sed a2=-i a3=/# audit test/d a4=/etc/passwd
+type=SYSCALL msg=audit(12/01/26 04:25:25.160:19247) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x58902524f1b0 a1=0x5890253d3510 a2=0x5890253cc060 a3=0x5890253d3510 items=2 ppid=5633 pid=170874 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.184:19255) : proctitle=sudo true
+type=PATH msg=audit(12/01/26 04:25:25.184:19255) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.184:19255) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.184:19255) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.184:19255) : argc=2 a0=sudo a1=true
+type=SYSCALL msg=audit(12/01/26 04:25:25.184:19255) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x589025375380 a1=0x5890253a9d50 a2=0x5890253cc060 a3=0x5890253a9d50 items=2 ppid=5633 pid=170877 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.211:19262) : proctitle=sudo ausearch -k webapp_data -i
+type=PATH msg=audit(12/01/26 04:25:25.211:19262) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.211:19262) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.211:19262) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.211:19262) : argc=5 a0=sudo a1=ausearch a2=-k a3=webapp_data a4=-i
+type=SYSCALL msg=audit(12/01/26 04:25:25.211:19262) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c37d0 a1=0x5890253a8a30 a2=0x5890253cc060 a3=0x8 items=2 ppid=5633 pid=170880 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.253:19269) : proctitle=sudo ausearch -k priv_escalation -i
+type=PATH msg=audit(12/01/26 04:25:25.253:19269) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.253:19269) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.253:19269) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.253:19269) : argc=5 a0=sudo a1=ausearch a2=-k a3=priv_escalation a4=-i
+type=SYSCALL msg=audit(12/01/26 04:25:25.253:19269) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253d2b50 a1=0x5890253d0c70 a2=0x5890253cc060 a3=0x8 items=2 ppid=5633 pid=170884 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.285:19276) : proctitle=sudo journalctl _TRANSPORT=audit --since 10 min ago --no-pager
+type=PATH msg=audit(12/01/26 04:25:25.285:19276) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.285:19276) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.285:19276) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:25.285:19276) : argc=6 a0=sudo a1=journalctl a2=_TRANSPORT=audit a3=--since a4=10 min ago a5=--no-pager
+type=SYSCALL msg=audit(12/01/26 04:25:25.285:19276) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253b4740 a1=0x5890253d14a0 a2=0x5890253cc060 a3=0x5890253c3dd0 items=2 ppid=5633 pid=170888 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:25.417:19281) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority scrot -q 30 /var/lib/omni-tracker/screenshots/screenshot_17960
+type=PATH msg=audit(12/01/26 04:25:25.417:19281) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:25.417:19281) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:25.417:19281) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:25.417:19281) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=scrot a7=-q a8=30 a9=/var/lib/omni-tracker/screenshots/screenshot_1796099125.jpg
+type=SYSCALL msg=audit(12/01/26 04:25:25.417:19281) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5b2409853640 a1=0x5b2409874640 a2=0x5b240986b1c0 a3=0x5b2409876520 items=2 ppid=1966 pid=170898 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:26.347:19290) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:26.347:19290) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:26.347:19290) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:26.347:19290) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:26.347:19290) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:26.347:19290) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4140 items=2 ppid=171029 pid=171030 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:26.403:19297) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:26.403:19297) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:26.403:19297) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:26.403:19297) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:26.403:19297) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:26.403:19297) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4140 items=2 ppid=171032 pid=171033 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:27.245:19304) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:27.245:19304) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:27.245:19304) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:27.245:19304) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:27.245:19304) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:27.245:19304) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259afaf30 items=2 ppid=171064 pid=171065 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:29.486:19311) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:29.486:19311) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:29.486:19311) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:29.486:19311) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:29.486:19311) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:29.486:19311) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc96320 items=2 ppid=171121 pid=171122 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:29.504:19318) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:29.504:19318) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:29.504:19318) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:29.504:19318) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:29.504:19318) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:29.504:19318) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc96320 items=2 ppid=171124 pid=171125 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:30.299:19325) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:30.299:19325) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:30.299:19325) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:30.299:19325) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:30.299:19325) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:30.299:19325) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259affed0 items=2 ppid=171132 pid=171133 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:32.557:19332) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:32.557:19332) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:32.557:19332) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:32.557:19332) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:32.557:19332) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:32.557:19332) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca3320 items=2 ppid=171176 pid=171177 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:32.574:19339) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:32.574:19339) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:32.574:19339) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:32.574:19339) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:32.574:19339) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:32.574:19339) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca3320 items=2 ppid=171179 pid=171180 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:33.336:19346) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:33.336:19346) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:33.336:19346) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:33.336:19346) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:33.336:19346) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:33.336:19346) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259ae9d20 items=2 ppid=171187 pid=171188 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:35.626:19353) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:35.626:19353) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:35.626:19353) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:35.626:19353) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:35.626:19353) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:35.626:19353) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc962e0 items=2 ppid=171234 pid=171235 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:35.644:19360) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:35.644:19360) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:35.644:19360) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:35.644:19360) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:35.644:19360) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:35.644:19360) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc962e0 items=2 ppid=171237 pid=171238 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:36.375:19367) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:36.375:19367) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:36.375:19367) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:36.375:19367) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:36.375:19367) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:36.375:19367) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b00150 items=2 ppid=171245 pid=171246 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:36.917:19374) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority scrot -q 30 /var/lib/omni-tracker/screenshots/screenshot_17960
+type=PATH msg=audit(12/01/26 04:25:36.917:19374) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:36.917:19374) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:36.917:19374) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:36.917:19374) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=scrot a7=-q a8=30 a9=/var/lib/omni-tracker/screenshots/screenshot_1796099136.jpg
+type=SYSCALL msg=audit(12/01/26 04:25:36.917:19374) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5b2409872b40 a1=0x5b2409874640 a2=0x5b240986b1c0 a3=0x5b2409876520 items=2 ppid=1966 pid=171269 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:38.700:19381) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:38.700:19381) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:38.700:19381) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:38.700:19381) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:38.700:19381) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:38.700:19381) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc95c40 items=2 ppid=171320 pid=171321 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:38.717:19388) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:38.717:19388) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:38.717:19388) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:38.717:19388) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:38.717:19388) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:38.717:19388) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc95c40 items=2 ppid=171323 pid=171324 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:39.413:19395) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:39.413:19395) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:39.413:19395) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:39.413:19395) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:39.413:19395) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:39.413:19395) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259afb8d0 items=2 ppid=171331 pid=171332 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:41.770:19402) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:41.770:19402) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:41.770:19402) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:41.770:19402) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:41.770:19402) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:41.770:19402) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca3340 items=2 ppid=171378 pid=171379 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:41.793:19409) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:41.793:19409) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:41.793:19409) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:41.793:19409) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:41.793:19409) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:41.793:19409) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca3340 items=2 ppid=171381 pid=171382 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:42.450:19416) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:42.450:19416) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:42.450:19416) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:42.450:19416) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:42.450:19416) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:42.450:19416) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b02d30 items=2 ppid=171389 pid=171390 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.403:19423) : proctitle=sudo ausearch -k identity
+type=PATH msg=audit(12/01/26 04:25:44.403:19423) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.403:19423) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.403:19423) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.403:19423) : argc=4 a0=sudo a1=ausearch a2=-k a3=identity
+type=SYSCALL msg=audit(12/01/26 04:25:44.403:19423) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c3d70 a1=0x5890253ad100 a2=0x5890253cc060 a3=0x5890253c7250 items=2 ppid=171516 pid=171517 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.443:19430) : proctitle=sudo ausearch -k webapp_data
+type=PATH msg=audit(12/01/26 04:25:44.443:19430) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.443:19430) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.443:19430) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.443:19430) : argc=4 a0=sudo a1=ausearch a2=-k a3=webapp_data
+type=SYSCALL msg=audit(12/01/26 04:25:44.443:19430) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x589025394680 a1=0x58902529ccf0 a2=0x5890253cc060 a3=0x5890253c7250 items=2 ppid=171521 pid=171522 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.484:19437) : proctitle=sudo ausearch -k sudo_exec
+type=PATH msg=audit(12/01/26 04:25:44.484:19437) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.484:19437) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.484:19437) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.484:19437) : argc=4 a0=sudo a1=ausearch a2=-k a3=sudo_exec
+type=SYSCALL msg=audit(12/01/26 04:25:44.484:19437) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x58902536a8b0 a1=0x58902534e9d0 a2=0x5890253cc060 a3=0x5890253c7250 items=2 ppid=171526 pid=171527 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.528:19444) : proctitle=sudo ausearch -k identity -i
+type=PATH msg=audit(12/01/26 04:25:44.528:19444) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.528:19444) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.528:19444) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.528:19444) : argc=5 a0=sudo a1=ausearch a2=-k a3=identity a4=-i
+type=SYSCALL msg=audit(12/01/26 04:25:44.528:19444) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c8640 a1=0x5890253d2b30 a2=0x5890253cc060 a3=0x8 items=2 ppid=5633 pid=171531 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.579:19451) : proctitle=sudo ausearch -k sudo_exec -i
+type=PATH msg=audit(12/01/26 04:25:44.579:19451) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.579:19451) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.579:19451) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.579:19451) : argc=5 a0=sudo a1=ausearch a2=-k a3=sudo_exec a4=-i
+type=SYSCALL msg=audit(12/01/26 04:25:44.579:19451) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c96c0 a1=0x5890253c1560 a2=0x5890253cc060 a3=0x8 items=2 ppid=5633 pid=171539 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.621:19458) : proctitle=sudo auditctl -l
+type=PATH msg=audit(12/01/26 04:25:44.621:19458) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.621:19458) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.621:19458) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.621:19458) : argc=3 a0=sudo a1=auditctl a2=-l
+type=SYSCALL msg=audit(12/01/26 04:25:44.621:19458) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253a9080 a1=0x589025368760 a2=0x5890253cc060 a3=0x5890253c7250 items=2 ppid=5633 pid=171543 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.650:19465) : proctitle=sudo auditctl -s
+type=PATH msg=audit(12/01/26 04:25:44.650:19465) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.650:19465) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.650:19465) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:25:44.650:19465) : argc=3 a0=sudo a1=auditctl a2=-s
+type=SYSCALL msg=audit(12/01/26 04:25:44.650:19465) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890252f4a40 a1=0x5890252ffe00 a2=0x5890253cc060 a3=0x8 items=2 ppid=5633 pid=171556 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.862:19472) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:44.862:19472) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.862:19472) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.862:19472) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:44.862:19472) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:44.862:19472) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc962c0 items=2 ppid=171613 pid=171614 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:44.889:19479) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:44.889:19479) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:44.889:19479) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:44.889:19479) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:44.889:19479) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:44.889:19479) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc962c0 items=2 ppid=171625 pid=171626 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:45.488:19486) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:45.488:19486) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:45.488:19486) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:45.488:19486) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:45.488:19486) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:45.488:19486) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b001e0 items=2 ppid=171674 pid=171675 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:47.945:19493) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:47.945:19493) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:47.945:19493) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:47.945:19493) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:47.945:19493) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:47.945:19493) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95ce0 items=2 ppid=171745 pid=171746 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:47.963:19500) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:47.963:19500) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:47.963:19500) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:47.963:19500) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:47.963:19500) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:47.963:19500) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95ce0 items=2 ppid=171748 pid=171749 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:48.037:19507) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority scrot -q 30 /var/lib/omni-tracker/screenshots/screenshot_17960
+type=PATH msg=audit(12/01/26 04:25:48.037:19507) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:48.037:19507) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:48.037:19507) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:48.037:19507) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=scrot a7=-q a8=30 a9=/var/lib/omni-tracker/screenshots/screenshot_1796099148.jpg
+type=SYSCALL msg=audit(12/01/26 04:25:48.037:19507) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5b2409872280 a1=0x5b2409874640 a2=0x5b240986b1c0 a3=0x5b2409876520 items=2 ppid=1966 pid=171760 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:48.543:19514) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:48.543:19514) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:48.543:19514) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:48.543:19514) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:48.543:19514) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:48.543:19514) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b00d90 items=2 ppid=171764 pid=171765 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:51.016:19521) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:51.016:19521) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:51.016:19521) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:51.016:19521) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:51.016:19521) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:51.016:19521) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc96810 items=2 ppid=171843 pid=171844 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:51.033:19528) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:51.033:19528) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:51.033:19528) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:51.033:19528) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:51.033:19528) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:51.033:19528) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdc96810 items=2 ppid=171846 pid=171847 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:51.597:19535) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:51.597:19535) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:51.597:19535) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:51.597:19535) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:51.597:19535) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:51.597:19535) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259afe550 items=2 ppid=171854 pid=171855 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:54.085:19542) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:54.085:19542) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:54.085:19542) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:54.085:19542) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:54.085:19542) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:54.085:19542) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95ba0 items=2 ppid=171898 pid=171899 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:54.103:19549) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:54.103:19549) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:54.103:19549) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:54.103:19549) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:54.103:19549) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:54.103:19549) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdc95ba0 items=2 ppid=171901 pid=171902 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:54.635:19556) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:54.635:19556) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:54.635:19556) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:54.635:19556) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:54.635:19556) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:54.635:19556) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b02c70 items=2 ppid=171909 pid=171910 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:57.155:19563) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:57.155:19563) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:57.155:19563) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:57.155:19563) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:57.155:19563) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:25:57.155:19563) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4e80 items=2 ppid=171956 pid=171957 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:57.173:19570) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:25:57.173:19570) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:57.173:19570) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:57.173:19570) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:57.173:19570) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:25:57.173:19570) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4e80 items=2 ppid=171959 pid=171960 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:57.672:19577) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:25:57.672:19577) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:57.672:19577) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:57.672:19577) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:57.672:19577) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:25:57.672:19577) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259afd3c0 items=2 ppid=171967 pid=171968 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:25:59.134:19584) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority scrot -q 30 /var/lib/omni-tracker/screenshots/screenshot_17960
+type=PATH msg=audit(12/01/26 04:25:59.134:19584) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:25:59.134:19584) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:25:59.134:19584) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:25:59.134:19584) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=scrot a7=-q a8=30 a9=/var/lib/omni-tracker/screenshots/screenshot_1796099159.jpg
+type=SYSCALL msg=audit(12/01/26 04:25:59.134:19584) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5b2409871c50 a1=0x5b2409874640 a2=0x5b240986b1c0 a3=0x5b2409876520 items=2 ppid=1966 pid=171993 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:00.247:19591) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:26:00.247:19591) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:00.247:19591) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:00.247:19591) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:00.247:19591) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:26:00.247:19591) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca4120 items=2 ppid=172043 pid=172044 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:00.273:19598) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:26:00.273:19598) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:00.273:19598) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:00.273:19598) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:00.273:19598) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:26:00.273:19598) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca4120 items=2 ppid=172046 pid=172047 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:00.712:19605) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:26:00.712:19605) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:00.712:19605) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:00.712:19605) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:00.712:19605) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:26:00.712:19605) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b03f90 items=2 ppid=172056 pid=172057 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:03.332:19612) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:26:03.332:19612) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:03.332:19612) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:03.332:19612) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:03.332:19612) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:26:03.332:19612) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4260 items=2 ppid=172101 pid=172102 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:03.349:19619) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:26:03.349:19619) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:03.349:19619) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:03.349:19619) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:03.349:19619) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:26:03.349:19619) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdca1610 a2=0x63b5bdc90f60 a3=0x63b5bdca4260 items=2 ppid=172104 pid=172105 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:03.750:19626) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:26:03.750:19626) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:03.750:19626) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:03.750:19626) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:03.750:19626) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:26:03.750:19626) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259b01190 items=2 ppid=172112 pid=172113 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:06.402:19633) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:26:06.402:19633) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:06.402:19633) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:06.402:19633) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:06.402:19633) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowname
+type=SYSCALL msg=audit(12/01/26 04:26:06.402:19633) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdc92980 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca2f50 items=2 ppid=172159 pid=172160 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:06.420:19640) : proctitle=sudo -u ubuntu env DISPLAY=:0 XAUTHORITY=/home/ubuntu/.Xauthority DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus xdotool
+type=PATH msg=audit(12/01/26 04:26:06.420:19640) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:06.420:19640) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:06.420:19640) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:06.420:19640) : argc=10 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=XAUTHORITY=/home/ubuntu/.Xauthority a6=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus a7=xdotool a8=getactivewindow a9=getwindowclassname
+type=SYSCALL msg=audit(12/01/26 04:26:06.420:19640) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x63b5bdca5120 a1=0x63b5bdc912e0 a2=0x63b5bdc90f60 a3=0x63b5bdca2f50 items=2 ppid=172162 pid=172163 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:06.792:19647) : proctitle=sudo -u ubuntu env DISPLAY=:0 wmctrl -lp
+type=PATH msg=audit(12/01/26 04:26:06.792:19647) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:06.792:19647) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:06.792:19647) : cwd=/
+type=EXECVE msg=audit(12/01/26 04:26:06.792:19647) : argc=7 a0=sudo a1=-u a2=ubuntu a3=env a4=DISPLAY=:0 a5=wmctrl a6=-lp
+type=SYSCALL msg=audit(12/01/26 04:26:06.792:19647) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x55e259afd5d0 a1=0x55e259af9840 a2=0x55e259b089c0 a3=0x55e259affce0 items=2 ppid=172170 pid=172171 auid=unset uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=(none) ses=unset comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:08.835:19654) : proctitle=sudo cp /etc/audit/rules.d/acme.rules Cyber-Security-Essentials-Revisited/Task-06-Kernel-Auditing/evidence/acme.rules
+type=PATH msg=audit(12/01/26 04:26:08.835:19654) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:08.835:19654) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:08.835:19654) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:26:08.835:19654) : argc=4 a0=sudo a1=cp a2=/etc/audit/rules.d/acme.rules a3=Cyber-Security-Essentials-Revisited/Task-06-Kernel-Auditing/evidence/acme.rules
+type=SYSCALL msg=audit(12/01/26 04:26:08.835:19654) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c4130 a1=0x589025247e50 a2=0x5890253cc060 a3=0x589025229420 items=2 ppid=5633 pid=172325 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:08.849:19661) : proctitle=sudo chown ubuntu:ubuntu Cyber-Security-Essentials-Revisited/Task-06-Kernel-Auditing/evidence/acme.rules
+type=PATH msg=audit(12/01/26 04:26:08.849:19661) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:08.849:19661) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:08.849:19661) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:26:08.849:19661) : argc=4 a0=sudo a1=chown a2=ubuntu:ubuntu a3=Cyber-Security-Essentials-Revisited/Task-06-Kernel-Auditing/evidence/acme.rules
+type=SYSCALL msg=audit(12/01/26 04:26:08.849:19661) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253ab560 a1=0x589025375700 a2=0x5890253cc060 a3=0x5890253ae310 items=2 ppid=5633 pid=172328 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:08.866:19668) : proctitle=sudo ausearch -k identity -i
+type=PATH msg=audit(12/01/26 04:26:08.866:19668) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:08.866:19668) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:08.866:19668) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:26:08.866:19668) : argc=5 a0=sudo a1=ausearch a2=-k a3=identity a4=-i
+type=SYSCALL msg=audit(12/01/26 04:26:08.866:19668) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253d2750 a1=0x5890253aca70 a2=0x5890253cc060 a3=0x5890253b4f90 items=2 ppid=5633 pid=172331 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:08.894:19675) : proctitle=sudo ausearch -k webapp_data -i
+type=PATH msg=audit(12/01/26 04:26:08.894:19675) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:08.894:19675) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:08.894:19675) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:26:08.894:19675) : argc=5 a0=sudo a1=ausearch a2=-k a3=webapp_data a4=-i
+type=SYSCALL msg=audit(12/01/26 04:26:08.894:19675) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c9460 a1=0x5890253a8540 a2=0x5890253cc060 a3=0x5890253b4f90 items=2 ppid=5633 pid=172334 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec
+----
+type=PROCTITLE msg=audit(12/01/26 04:26:08.921:19682) : proctitle=sudo ausearch -k sudo_exec -i
+type=PATH msg=audit(12/01/26 04:26:08.921:19682) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=90015 dev=103:02 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(12/01/26 04:26:08.921:19682) : item=0 name=/usr/bin/sudo inode=6900 dev=103:02 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(12/01/26 04:26:08.921:19682) : cwd=/home/ubuntu/DCCS-labs
+type=EXECVE msg=audit(12/01/26 04:26:08.921:19682) : argc=5 a0=sudo a1=ausearch a2=-k a3=sudo_exec a4=-i
+type=SYSCALL msg=audit(12/01/26 04:26:08.921:19682) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5890253c9650 a1=0x5890253cb1b0 a2=0x5890253cc060 a3=0x5890253b4f90 items=2 ppid=5633 pid=172337 auid=ubuntu uid=ubuntu gid=ubuntu euid=root suid=root fsuid=root egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=pts1 ses=7 comm=sudo exe=/usr/bin/sudo subj=unconfined key=sudo_exec

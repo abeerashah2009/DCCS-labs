@@ -1,0 +1,29 @@
+Task 04: Automated Hardening Audit with Lynis and OpenSCAP
+
+Operating System:
+Ubuntu 24.04.5 LTS
+
+Lynis:
+- Full system audit completed.
+- Hardening index: 61
+- Top 10 suggestions extracted from lynis-report.dat.
+- Detailed Lynis report included as lynis-report.dat.
+
+OpenSCAP:
+- Data stream: SCAP Security Guide Ubuntu 22.04.
+- Package source: Ubuntu ssg-debderived 0.1.71-1.
+- Profile: CIS Ubuntu 22.04 Level 1 Server Benchmark.
+- Rules not selected: 360
+- Rules not applicable: 291
+- Pass: 0
+- Fail: 0
+- Score: 0
+
+Important limitations:
+The host runs Ubuntu 24.04.5 LTS, while the selected
+SCAP benchmark targets Ubuntu 22.04. The OpenSCAP
+results are therefore recorded as a benchmark exercise
+and not as proof of Ubuntu 24.04 compliance.
+
+No automatic hardening changes were applied based
+on the Lynis suggestions or OpenSCAP results.

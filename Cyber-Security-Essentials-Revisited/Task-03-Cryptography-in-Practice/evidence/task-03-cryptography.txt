@@ -1,0 +1,47 @@
+===== TASK 03: CRYPTOGRAPHY IN PRACTICE =====
+Tue Dec  1 03:46:19 UTC 2026
+
+===== TLS CERTIFICATE DETAILS =====
+subject=C = GB, O = AcmeWidgets, CN = app.internal.acme
+notBefore=Dec  1 03:44:46 2026 GMT
+notAfter=Dec  1 03:44:46 2027 GMT
+X509v3 Subject Alternative Name:
+    DNS:app.internal.acme, IP Address:127.0.0.1
+                Public-Key: (3072 bit)
+
+===== TLS PRIVATE KEY PERMISSIONS =====
+600 app.key
+
+===== SELF-SIGNED CERTIFICATE VERIFICATION =====
+app.crt: OK
+
+===== GPG SIGNING KEY =====
+sec   rsa3072/8B8226542ADCE0FD 2026-12-01 [SCEAR] [expires: 2027-12-01]
+uid                 [ultimate] AcmeWidgets Release <release@acme.internal>
+
+===== DETACHED SIGNATURE VERIFICATION =====
+gpg: Signature made Tue Dec  1 03:45:53 2026 UTC
+gpg:                using RSA key 04F1EAE4343DB770440EBF5F8B8226542ADCE0FD
+gpg:                issuer "release@acme.internal"
+gpg: Good signature from "AcmeWidgets Release <release@acme.internal>" [ultimate]
+SIGNATURE OK
+
+===== TAMPER DETECTION TEST =====
+gpg: Signature made Tue Dec  1 03:45:53 2026 UTC
+gpg:                using RSA key 04F1EAE4343DB770440EBF5F8B8226542ADCE0FD
+gpg:                issuer "release@acme.internal"
+gpg: BAD signature from "AcmeWidgets Release <release@acme.internal>" [ultimate]
+TAMPER DETECTED as expected
+
+===== FINAL VERIFICATION AFTER RESTORE =====
+app.crt: OK
+gpg: Signature made Tue Dec  1 03:45:53 2026 UTC
+gpg:                using RSA key 04F1EAE4343DB770440EBF5F8B8226542ADCE0FD
+gpg:                issuer "release@acme.internal"
+gpg: Good signature from "AcmeWidgets Release <release@acme.internal>" [ultimate]
+SIGNATURE OK
+
+===== EVIDENCE FILES =====
+-rw-rw-r-- 1 ubuntu ubuntu 1627 Dec  1 03:44 app.crt
+-rw-rw-r-- 1 ubuntu ubuntu   26 Dec  1 03:46 release.txt
+-rw-rw-r-- 1 ubuntu ubuntu  691 Dec  1 03:45 release.txt.asc
