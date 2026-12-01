@@ -1,0 +1,12 @@
+Task 7 - IR Host Analysis
+
+1. Auditd rules: Loaded successfully.
+2. Auditd test: /tmp/ir_test_marker creation captured.
+3. Victim IOC: /tmp/attacker_note.txt not found.
+4. Port 6200: Not listening.
+5. Rkhunter: Interrupted; warning reported for /usr/bin/lwp-request.
+6. Chkrootkit: Interrupted; RTNETLINK error reported.
+
+Conclusion:
+Audit logging was verified. Host compromise and rootkit presence
+were not confirmed. Rootkit scans remain incomplete.

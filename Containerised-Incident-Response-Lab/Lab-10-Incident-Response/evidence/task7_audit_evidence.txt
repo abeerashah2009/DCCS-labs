@@ -1,0 +1,111 @@
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.144:22166): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=SYSCALL msg=audit(1796149004.144:22166): arch=c000003e syscall=44 success=yes exit=1072 a0=3 a1=7ffdde3cfa00 a2=430 a3=0 items=0 ppid=151233 pid=151250 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts2 ses=3 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(1796149004.144:22166): auid=1000 ses=3 subj=unconfined op=add_rule key="tmp_writes" list=4 res=1
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.245:22182): proctitle=6D6B74656D70002F746D702F617572756C65732E5858585858585858
+type=PATH msg=audit(1796149004.245:22182): item=1 name="/tmp/aurules.CQ64ICoM" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149004.245:22182): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149004.245:22182): cwd="/"
+type=SYSCALL msg=audit(1796149004.245:22182): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=55c0d2b590d0 a2=c2 a3=180 items=2 ppid=151274 pid=151275 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="mktemp" exe="/usr/bin/mktemp" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.245:22183): proctitle=2F62696E2F7368002F7362696E2F617567656E72756C6573002D2D6C6F6164
+type=PATH msg=audit(1796149004.245:22183): item=0 name="/tmp/aurules.CQ64ICoM" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149004.245:22183): cwd="/"
+type=SYSCALL msg=audit(1796149004.245:22183): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=60f7277eb640 a2=441 a3=1b6 items=1 ppid=1 pid=151274 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="augenrules" exe="/usr/bin/dash" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.246:22184): proctitle=2F62696E2F7368002F7362696E2F617567656E72756C6573002D2D6C6F6164
+type=PATH msg=audit(1796149004.246:22184): item=0 name="/tmp/aurules.CQ64ICoM" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149004.246:22184): cwd="/"
+type=SYSCALL msg=audit(1796149004.246:22184): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=60f767251ed8 a2=441 a3=1b6 items=1 ppid=151274 pid=151277 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="augenrules" exe="/usr/bin/dash" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.256:22185): proctitle=726D002D66002F746D702F617572756C65732E4351363449436F4D
+type=PATH msg=audit(1796149004.256:22185): item=1 name="/tmp/aurules.CQ64ICoM" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149004.256:22185): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149004.256:22185): cwd="/"
+type=SYSCALL msg=audit(1796149004.256:22185): arch=c000003e syscall=263 success=yes exit=0 a0=ffffff9c a1=576462954140 a2=0 a3=576462955590 items=2 ppid=151274 pid=151284 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="rm" exe="/usr/bin/rm" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.257:22186): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=SOCKADDR msg=audit(1796149004.257:22186): saddr=100000000000000000000000
+type=SYSCALL msg=audit(1796149004.257:22186): arch=c000003e syscall=44 success=yes exit=1072 a0=3 a1=7ffe845252e0 a2=430 a3=0 items=0 ppid=151274 pid=151285 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(1796149004.257:22186): auid=4294967295 ses=4294967295 subj=unconfined op=remove_rule key="tmp_writes" list=4 res=1
+----
+time->Tue Dec  1 18:16:44 2026
+type=PROCTITLE msg=audit(1796149004.258:22192): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+type=SYSCALL msg=audit(1796149004.258:22192): arch=c000003e syscall=44 success=yes exit=1072 a0=3 a1=7ffe84527780 a2=430 a3=0 items=0 ppid=151274 pid=151285 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+type=CONFIG_CHANGE msg=audit(1796149004.258:22192): auid=4294967295 ses=4294967295 subj=unconfined op=add_rule key="tmp_writes" list=4 res=1
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.312:22299): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149007.312:22299): item=1 name="/tmp/runc-process3996048792" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.312:22299): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.312:22299): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149007.312:22299): arch=c000003e syscall=257 success=yes exit=37 a0=ffffffffffffff9c a1=196c765a1a0 a2=800c2 a3=180 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.357:22300): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149007.357:22300): item=1 name="/tmp/runc-process3996048792" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.357:22300): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.357:22300): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149007.357:22300): arch=c000003e syscall=263 success=yes exit=0 a0=ffffffffffffff9c a1=196c765a200 a2=0 a3=0 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.394:22302): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149007.394:22302): item=1 name="/tmp/runc-process3100543197" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.394:22302): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.394:22302): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149007.394:22302): arch=c000003e syscall=257 success=yes exit=37 a0=ffffffffffffff9c a1=196c765a320 a2=800c2 a3=180 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.438:22303): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149007.438:22303): item=1 name="/tmp/runc-process3100543197" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.438:22303): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.438:22303): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149007.438:22303): arch=c000003e syscall=263 success=yes exit=0 a0=ffffffffffffff9c a1=196c74d22c0 a2=0 a3=0 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.476:22305): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149007.476:22305): item=1 name="/tmp/runc-process3808619375" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.476:22305): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.476:22305): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149007.476:22305): arch=c000003e syscall=257 success=yes exit=37 a0=ffffffffffffff9c a1=196c74d2400 a2=800c2 a3=180 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.519:22306): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149007.519:22306): item=1 name="/tmp/runc-process3808619375" inode=921 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.519:22306): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.519:22306): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149007.519:22306): arch=c000003e syscall=263 success=yes exit=0 a0=ffffffffffffff9c a1=196c74d2440 a2=0 a3=0 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:16:47 2026
+type=PROCTITLE msg=audit(1796149007.538:22308): proctitle=746F756368002F746D702F69725F746573745F6D61726B6572
+type=PATH msg=audit(1796149007.538:22308): item=1 name="/tmp/ir_test_marker" inode=921 dev=103:02 mode=0100664 ouid=1000 ogid=984 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149007.538:22308): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149007.538:22308): cwd="/home/ubuntu/irlab"
+type=SYSCALL msg=audit(1796149007.538:22308): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=7ffe73e18127 a2=941 a3=1b6 items=2 ppid=9212 pid=151604 auid=1000 uid=1000 gid=984 euid=1000 suid=1000 fsuid=1000 egid=984 sgid=984 fsgid=984 tty=pts1 ses=3 comm="touch" exe="/usr/bin/touch" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:17:01 2026
+type=PROCTITLE msg=audit(1796149021.565:22607): proctitle=2F7573722F7362696E2F43524F4E002D66002D50
+type=PATH msg=audit(1796149021.565:22607): item=0 name="/tmp" inode=20974 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149021.565:22607): cwd="/var/spool/cron"
+type=SYSCALL msg=audit(1796149021.565:22607): arch=c000003e syscall=257 success=yes exit=6 a0=ffffff9c a1=7434389cc462 a2=410082 a3=180 items=1 ppid=1152 pid=156363 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="cron" exe="/usr/sbin/cron" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:18:27 2026
+type=PROCTITLE msg=audit(1796149107.350:24157): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149107.350:24157): item=1 name="/tmp/runc-process221723312" inode=20974 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149107.350:24157): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149107.350:24157): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149107.350:24157): arch=c000003e syscall=257 success=yes exit=37 a0=ffffffffffffff9c a1=196c765a1a0 a2=800c2 a3=180 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"
+----
+time->Tue Dec  1 18:18:27 2026
+type=PROCTITLE msg=audit(1796149107.394:24158): proctitle=2F7573722F62696E2F636F6E7461696E6572642D7368696D2D72756E632D7632002D6E616D657370616365006D6F6279002D69640039653230353039623565393565383164366162353931663964373539323937656232383735356239363866643162643263383132366165393830663964313466002D61646472657373002F
+type=PATH msg=audit(1796149107.394:24158): item=1 name="/tmp/runc-process221723312" inode=20974 dev=103:02 mode=0100600 ouid=0 ogid=0 rdev=00:00 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1796149107.394:24158): item=0 name="/tmp/" inode=1749 dev=103:02 mode=041777 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1796149107.394:24158): cwd="/run/containerd/io.containerd.runtime.v2.task/moby/9e20509b5e95e81d6ab591f9d759297eb28755b968fd1bd2c8126ae980f9d14f"
+type=SYSCALL msg=audit(1796149107.394:24158): arch=c000003e syscall=263 success=yes exit=0 a0=ffffffffffffff9c a1=196c74d22c0 a2=0 a3=0 items=2 ppid=1 pid=60256 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="containerd-shim" exe="/usr/bin/containerd-shim-runc-v2" subj=unconfined key="tmp_writes"

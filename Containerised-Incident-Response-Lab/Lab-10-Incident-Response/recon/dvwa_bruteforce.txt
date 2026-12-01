@@ -1,0 +1,5 @@
+===== DVWA AUTHENTICATION TEST =====
+Attempt failed: HTTP response did not redirect to index.php
+Attempt failed: HTTP response did not redirect to index.php
+SUCCESS: admin credential verified
+===== TEST FINISHED =====

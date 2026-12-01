@@ -1,0 +1,32 @@
+services:
+  dvwa:
+    image: vulnerables/web-dvwa:latest
+    container_name: dvwa
+    networks:
+      labnet:
+        ipv4_address: 172.30.0.10
+    restart: unless-stopped
+
+  metasploitable:
+    image: tleemcjr/metasploitable2:latest
+    container_name: metasploitable
+    command: /bin/sh -c "/etc/init.d/ssh start; service apache2 start; service vsftpd start; tail -f /dev/null"
+    networks:
+      labnet:
+        ipv4_address: 172.30.0.20
+    restart: unless-stopped
+
+  juiceshop:
+    image: bkimminich/juice-shop:v16.0.0
+    container_name: juiceshop
+    networks:
+      labnet:
+        ipv4_address: 172.30.0.30
+    restart: unless-stopped
+
+networks:
+  labnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
