@@ -118,10 +118,14 @@ Evidence: `Task-07-Intrusion-Prevention/evidence/`
 - Ran a Trivy filesystem secret scan against the cryptography working directory.
 - Reviewed the reported private-key finding.
 - Verified that private key material was not tracked in Git.
-
-**Trivy image scan limitation:** The image vulnerability scan could not be completed because the Trivy vulnerability database download stalled through the lab proxy. No image vulnerability results or CVE findings are claimed.
+- Ran a Trivy image vulnerability scan against `bkimminich/juice-shop:latest`.
+- Saved the complete JSON vulnerability report as `juice-trivy.json`.
+- Identified 10 CRITICAL and 37 HIGH vulnerability findings.
+- Documented five distinct CRITICAL vulnerability IDs, including installed and fixed package versions, where available.
 
 The filesystem secret scan detected one HIGH-severity `AsymmetricPrivateKey` finding in the protected working directory. The private key has permissions `600` and is outside the repository.
+
+The image scan reported 10 CRITICAL and 37 HIGH findings. Five distinct CRITICAL vulnerability IDs and their package details are documented in `critical-vulnerabilities.txt`. One of the reported critical findings has no fix version listed in the scan output.
 
 Evidence: `Task-08-Vulnerability-Management/evidence/`
 
@@ -137,12 +141,12 @@ The final validation script checked the completed tasks.
 - Task 6: Audit rules and captured events — PASS
 - Task 7: Fail2ban jail and simulated login detection — PASS
 - Task 8: Juice Shop availability and filesystem secret scan — PASS
-- Trivy image vulnerability scan — PENDING
+- Trivy image vulnerability scan — PASS (10 CRITICAL, 37 HIGH findings)
 
 ## Important Limitations
 
 1. The OpenSCAP benchmark available for this assessment targets Ubuntu 22.04, not Ubuntu 24.04.
-2. The Trivy image vulnerability scan remains pending because the vulnerability database could not be downloaded through the lab proxy.
+2. The Juice Shop image scan identified vulnerabilities; the results are documented for assessment and remediation. The scan does not establish that the image is safe for production use.
 3. The TLS certificate is self-signed and is intended for lab testing, not production trust.
 4. The Fail2ban detection test used simulated authentication log entries.
 5. Localhost testing does not independently establish the firewall's behavior from an external network.
