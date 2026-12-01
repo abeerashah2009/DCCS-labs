@@ -1,0 +1,25 @@
+TASK 3 - FINAL VERIFICATION
+2026-12-01T10:12:16+00:00
+===== ENABLED LOCAL REPOSITORY =====
+localrepo                       Acme Local Repository
+
+===== TREE PACKAGE SOURCE =====
+tree.x86_64                       1.8.0-10.el9                        @localrepo
+
+===== TREE PACKAGE SIGNATURE =====
+Name        : tree
+Version     : 1.8.0
+Release     : 10.el9
+Signature   : RSA/SHA256, Mon May 16 12:23:23 2022, Key ID 702d426d350d275d
+
+===== HTTPD RPM VERIFICATION =====
+Configuration owner: httpd-core
+S.5....T.  c /etc/httpd/conf/httpd.conf
+
+===== LOCAL REPOSITORY CONFIGURATION =====
+[localrepo]
+name=Acme Local Repository
+baseurl=file:///srv/localrepo
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-Rocky-9

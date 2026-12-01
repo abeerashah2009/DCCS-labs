@@ -1,0 +1,22 @@
+TASK 4 - STEP 6: LEAST-PRIVILEGE SUDO
+2026-12-01T10:14:58+00:00
+===== CREATE WEBDV SUDOERS RULE =====
+
+===== VALIDATE SUDOERS FILE =====
+/etc/sudoers.d/webdev: parsed OK
+
+===== VALIDATE COMPLETE SUDO CONFIGURATION =====
+/etc/sudoers: parsed OK
+/etc/sudoers.d/webdev: parsed OK
+
+===== CHECK ALICE SUDO PERMISSIONS =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+
+===== TEST ALLOWED HTTPD STATUS COMMAND =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+
+===== TEST DISALLOWED SSHD STOP COMMAND =====
+sudo: a password is required
+PASS: Alice cannot stop sshd

@@ -1,0 +1,38 @@
+TASK 3 - STEP 3: RPM VERIFY AND DRIFT REPAIR
+2026-12-01T10:10:15+00:00
+===== INITIAL RPM VERIFICATION =====
+OWNER=httpd-core
+exit=0
+
+===== INTRODUCE INTENTIONAL CONFIG DRIFT =====
+
+===== INTRODUCE PERMISSION DRIFT =====
+
+===== DETECT BOTH CHANGES =====
+S.5....T.  c /etc/httpd/conf/httpd.conf
+.M.......    /usr/sbin/httpd
+
+===== REPAIR PACKAGE PERMISSIONS =====
+chmod: cannot access '/usr/share/doc/httpd-core': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/ABOUT_APACHE': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/CHANGES': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/LICENSE': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/NOTICE': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/README': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/VERSIONING': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-autoindex.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-dav.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-default.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-info.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-languages.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-manual.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-mpm.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-multilang-errordoc.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/httpd-vhosts.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/instance.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/proxy-html.conf': No such file or directory
+chmod: cannot access '/usr/share/doc/httpd-core/server-status.conf': No such file or directory
+S.5....T.  c /etc/httpd/conf/httpd.conf
+
+===== VERIFY CONFIGURATION CHANGE =====
+ServerAdmin webmaster@lab.example

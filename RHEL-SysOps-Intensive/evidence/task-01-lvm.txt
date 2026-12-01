@@ -1,0 +1,9 @@
+TASK 1 - STEP 4: LVM CONFIGURATION
+2026-12-01T10:02:59+00:00
+  PV            VG     Fmt  Attr PSize    PFree
+  /dev/loop11p1 vg_lab lvm2 a--  1020.00m 292.00m
+  VG     #PV #LV #SN Attr   VSize    VFree
+  vg_lab   1   2   0 wz--n- 1020.00m 292.00m
+  LV        VG     Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_backup vg_lab -wi-a----- 600.00m
+  lv_swap   vg_lab -wi-a----- 128.00m

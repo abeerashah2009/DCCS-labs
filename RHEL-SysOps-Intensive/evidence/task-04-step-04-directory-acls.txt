@@ -1,0 +1,32 @@
+TASK 4 - STEP 4: COLLABORATIVE DIRECTORY AND ACLS
+2026-12-01T10:14:18+00:00
+===== CREATE DIRECTORY =====
+
+===== SET ACCESS ACLS =====
+
+===== SET DEFAULT ACLS =====
+
+===== DIRECTORY PERMISSIONS =====
+drwxrws---+ 2 root webdev 4096 Dec  1 10:14 /srv/webcontent
+
+===== DIRECTORY ACL DETAILS =====
+# file: /srv/webcontent
+# owner: root
+# group: webdev
+# flags: -s-
+user::rwx
+user:apache:r-x
+group::rwx
+group:auditors:r-x
+group:backupops:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:user:apache:r-x
+default:group::rwx
+default:group:webdev:rwx
+default:group:auditors:r-x
+default:group:backupops:r-x
+default:mask::rwx
+default:other::---
+

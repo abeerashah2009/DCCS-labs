@@ -1,0 +1,36 @@
+TASK 8 - FINAL VERIFICATION
+2026-12-01T10:56:09+00:00
+
+===== PHYSICAL VOLUMES =====
+  PV            VG     PSize    PFree
+  /dev/loop11p1 vg_lab 1020.00m      0
+  /dev/loop12p1 vg_lab 1020.00m 648.00m
+
+===== VOLUME GROUP =====
+  VG     #PV #LV #SN Attr   VSize VFree
+  vg_lab   2   2   0 wz--n- 1.99g 648.00m
+
+===== LOGICAL VOLUMES =====
+  LV        LSize    Devices
+  lv_backup 1200.00m /dev/loop11p1(0)
+  lv_backup 1200.00m /dev/loop11p1(182)
+  lv_backup 1200.00m /dev/loop12p1(0)
+  lv_swap    192.00m /dev/loop11p1(150)
+  lv_swap    192.00m /dev/loop12p1(77)
+
+===== BACKUP FILESYSTEM =====
+Filesystem                   Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_lab-lv_backup xfs   1.2G   53M  1.1G   5% /backup
+
+===== SWAP STATUS =====
+NAME      TYPE      SIZE USED PRIO
+/dev/dm-1 partition 192M   0B   -1
+/dev/vg_lab/lv_swap: LABEL="labswap" UUID="4dd5f099-163c-4e32-9328-7f31cfa11b87" TYPE="swap"
+FSTAB UUID PRESERVED
+
+===== BACKUP SERVICE =====
+active
+Dec 01 10:45:36 bkp01.lab.example pull-app01-backup.sh[545]: Backup finished: /backup/app01/archive/app01-20261201-104535.tar.gz (12K)
+
+===== CONTAINER STATUS =====
+/bkp01 running

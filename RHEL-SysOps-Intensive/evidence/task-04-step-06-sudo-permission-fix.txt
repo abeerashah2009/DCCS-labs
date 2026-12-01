@@ -1,0 +1,18 @@
+TASK 4 - STEP 6: RESTORE SUDO EXECUTABLE PERMISSIONS
+2026-12-01T10:20:08+00:00
+===== BACKUP CURRENT PERMISSIONS =====
+4111 ---s--x--x root:root /usr/bin/sudo
+
+===== RESTORE STANDARD SUDO MODE =====
+4755 -rwsr-xr-x root:root /usr/bin/sudo
+
+===== VERIFY SUDO PACKAGE =====
+.M.......    /usr/bin/sudo
+
+===== VALIDATE SUDOERS =====
+/etc/sudoers: parsed OK
+/etc/sudoers.d/webdev: parsed OK
+
+===== ALICE PERMISSIONS =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required

@@ -1,0 +1,7 @@
+TASK 2 - STEP 2: IMAGE BUILDS AND BASE DIGESTS
+2026-12-01T10:06:54+00:00
+rockylinux/rockylinux@sha256:bb5755f96bec05ff26165e779ec843d7167544be9e50770508f307019a6d05c4
+almalinux@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047
+IMAGE                            ID             DISK USAGE   CONTENT SIZE   EXTRA
+rhel-lab/alma9-systemd:latest    f7182d7d47e8        335MB         84.8MB
+rhel-lab/rocky9-systemd:latest   a6057d56bc7f        316MB           81MB

@@ -1,0 +1,35 @@
+TASK 7 - FINAL VERIFICATION
+2026-12-01T10:34:11+00:00
+===== SSHD ON APP01 =====
+active
+
+===== BACKUP TIMER =====
+enabled
+active
+
+===== KEY AUTHENTICATION =====
+key auth OK
+
+===== BACKUP ARCHIVE COUNT =====
+2
+
+===== HOST BACKUP STORAGE =====
+total 24
+-rw-r--r-- 1 2100 2100 11518 Dec  1 10:32 app01-20261201-103227.tar.gz
+-rw-r--r-- 1 2100 2100 11518 Dec  1 10:32 app01-20261201-103251.tar.gz
+
+===== CRON CONFIGURATION =====
+# min hour dom mon dow  command
+0 6 * * 1-5 /usr/bin/df -h /backup >> /backup/app01/usage.log 2>&1
+active
+
+===== TASK 7 EVIDENCE FILES =====
+-rw-rw-r-- 1 ubuntu docker  565 Dec  1 10:34 evidence/task-07-final-verification.txt
+-rw-rw-r-- 1 ubuntu docker 3.1K Dec  1 10:30 evidence/task-07-step-01-app01-ssh.txt
+-rw-rw-r-- 1 ubuntu docker 6.1K Dec  1 10:31 evidence/task-07-step-02-bkp01-key.txt
+-rw-rw-r-- 1 ubuntu docker  200 Dec  1 10:31 evidence/task-07-step-02b-public-key.txt
+-rw-rw-r-- 1 ubuntu docker  634 Dec  1 10:32 evidence/task-07-step-03-ssh-access-tests.txt
+-rw-rw-r-- 1 ubuntu docker  662 Dec  1 10:32 evidence/task-07-step-04-backup-script.txt
+-rw-rw-r-- 1 ubuntu docker 1.2K Dec  1 10:32 evidence/task-07-step-05-systemd-timer.txt
+-rw-rw-r-- 1 ubuntu docker  607 Dec  1 10:33 evidence/task-07-step-06-cron-retention.txt
+-rw-rw-r-- 1 ubuntu docker  551 Dec  1 10:33 evidence/task-07-step-07-restore-test.txt

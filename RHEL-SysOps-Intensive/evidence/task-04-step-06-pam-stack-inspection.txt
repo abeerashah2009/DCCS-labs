@@ -1,0 +1,63 @@
+TASK 4 - STEP 6: PAM ACCOUNT STACK INSPECTION
+2026-12-01T10:15:44+00:00
+===== SYSTEM-AUTH =====
+#%PAM-1.0
+# This file is auto-generated.
+# User changes will be destroyed the next time authselect is run.
+auth        required      pam_env.so
+auth        sufficient    pam_unix.so try_first_pass nullok
+auth        required      pam_deny.so
+
+account     required      pam_unix.so
+
+password    requisite     pam_pwquality.so try_first_pass local_users_only retry=3 authtok_type=
+password    sufficient    pam_unix.so try_first_pass use_authtok nullok sha512 shadow
+password    required      pam_deny.so
+
+session     optional      pam_keyinit.so revoke
+session     required      pam_limits.so
+-session     optional      pam_systemd.so
+session     [success=1 default=ignore] pam_succeed_if.so service in crond quiet use_uid
+session     required      pam_unix.so
+
+===== PASSWORD-AUTH =====
+#%PAM-1.0
+# This file is auto-generated.
+# User changes will be destroyed the next time authselect is run.
+auth        required      pam_env.so
+auth        sufficient    pam_unix.so try_first_pass nullok
+auth        required      pam_deny.so
+
+account     required      pam_unix.so
+
+password    requisite     pam_pwquality.so try_first_pass local_users_only retry=3 authtok_type=
+password    sufficient    pam_unix.so try_first_pass use_authtok nullok sha512 shadow
+password    required      pam_deny.so
+
+session     optional      pam_keyinit.so revoke
+session     required      pam_limits.so
+-session     optional      pam_systemd.so
+session     [success=1 default=ignore] pam_succeed_if.so service in crond quiet use_uid
+session     required      pam_unix.so
+
+===== NSS CONFIGURATION =====
+passwd:     sss files systemd
+shadow:     files
+group:      sss files systemd
+
+===== ACCOUNT FILE PERMISSIONS =====
+-rw-r--r-- 1 root root  559 Dec  1 10:13 /etc/group
+-rw-r--r-- 1 root root 1071 Dec  1 10:13 /etc/passwd
+---------- 1 root root  922 Dec  1 10:13 /etc/shadow
+
+===== PAM ACCOUNT MODULES =====
+-rwxr-xr-x 1 root root 15224 Sep 12 16:03 /usr/lib64/security/pam_localuser.so
+-rwxr-xr-x 1 root root 56696 Sep 12 16:03 /usr/lib64/security/pam_unix.so
+
+===== ROOT CHECK OF ALICE SUDO POLICY =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+
+===== SUDO PAM ACCOUNT TEST =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required

@@ -1,0 +1,23 @@
+TASK 4 - STEP 6: REMOVE UNUSED SSSD NSS REFERENCES
+2026-12-01T10:17:31+00:00
+===== UPDATED NSS CONFIGURATION =====
+passwd: files systemd
+shadow:     files
+group: files systemd
+services: files
+netgroup: files
+automount: files
+
+===== LOCAL ACCOUNT LOOKUPS =====
+root:x:0:0:root:/root:/bin/bash
+alice:x:2001:2001:Alice - Web Developer:/home/alice:/bin/bash
+webdev:x:3000:alice,carol
+auditors:x:3001:bob,carol
+
+===== SUDOERS VALIDATION =====
+/etc/sudoers: parsed OK
+/etc/sudoers.d/webdev: parsed OK
+
+===== ALICE SUDO PERMISSIONS =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required

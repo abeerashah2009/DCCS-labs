@@ -1,0 +1,92 @@
+TASK 4 - FINAL VERIFICATION
+2026-12-01T10:22:25+00:00
+===== 1. GROUPS AND USERS =====
+webdev:x:3000:alice,carol
+auditors:x:3001:bob,carol
+backupops:x:3002:
+uid=2001(alice) gid=2001(alice) groups=2001(alice),3000(webdev)
+uid=2002(bob) gid=2002(bob) groups=2002(bob),3001(auditors)
+uid=2003(carol) gid=2003(carol) groups=2003(carol),3000(webdev),3001(auditors)
+uid=2004(dave) gid=2004(dave) groups=2004(dave)
+uid=998(webdeploy) gid=998(webdeploy) groups=998(webdeploy)
+
+===== 2. PASSWORD POLICIES =====
+Last password change					: Dec 01, 2026
+Password expires					: Mar 01, 2027
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 1
+Maximum number of days between password change		: 90
+Number of days of warning before password expires	: 7
+Last password change					: password must be changed
+Password expires					: password must be changed
+Password inactive					: password must be changed
+Account expires						: Dec 31, 2030
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+dave LK 2026-12-01 0 90 7 -1 (Password locked.)
+PASS_MAX_DAYS	90
+
+===== 3. DIRECTORY OWNERSHIP AND ACLS =====
+drwxrws--- 2770 root:webdev /srv/webcontent
+# file: /srv/webcontent
+# owner: root
+# group: webdev
+# flags: -s-
+user::rwx
+user:apache:r-x
+group::rwx
+group:auditors:r-x
+group:backupops:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:user:apache:r-x
+default:group::rwx
+default:group:webdev:rwx
+default:group:auditors:r-x
+default:group:backupops:r-x
+default:mask::rwx
+default:other::---
+
+
+===== 4. FILE ACCESS TEST =====
+-rw-rw----+ 1 alice webdev 64 Dec  1 10:14 /srv/webcontent/index.html
+# file: /srv/webcontent/index.html
+# owner: alice
+# group: webdev
+user::rw-
+user:apache:r-x	#effective:r--
+group::rwx	#effective:rw-
+group:webdev:rwx	#effective:rw-
+group:auditors:r-x	#effective:r--
+group:backupops:r-x	#effective:r--
+mask::rw-
+other::---
+
+<h1>Acme Internal Portal</h1>
+<p>Maintained by the web team</p>
+
+===== 5. SUDO AND SHADOW SECURITY =====
+400 -r-------- root:root /etc/shadow
+4111 ---s--x--x root:root /usr/bin/sudo
+/etc/sudoers: parsed OK
+/etc/sudoers.d/webdev: parsed OK
+Matching Defaults entries for alice on app01:
+    !visiblepw, always_set_home, match_group_by_gid, always_query_group_plugin, env_reset, env_keep="COLORS DISPLAY HOSTNAME HISTSIZE KDEDIR LS_COLORS", env_keep+="MAIL PS1 PS2 QTDIR USERNAME LANG LC_ADDRESS LC_CTYPE", env_keep+="LC_COLLATE LC_IDENTIFICATION LC_MEASUREMENT LC_MESSAGES", env_keep+="LC_MONETARY LC_NAME LC_NUMERIC LC_PAPER LC_TELEPHONE", env_keep+="LC_TIME LC_ALL LANGUAGE LINGUAS _XKB_CHARSET XAUTHORITY", secure_path=/sbin\:/bin\:/usr/sbin\:/usr/bin
+
+User alice may run the following commands on app01:
+    (root) NOPASSWD: /usr/bin/systemctl status httpd, /usr/bin/systemctl restart httpd, /usr/bin/systemctl reload httpd, /usr/bin/journalctl -u httpd
+
+===== 6. FINAL ALLOWED COMMAND TEST =====
+○ httpd.service - The Apache HTTP Server
+     Loaded: loaded (/usr/lib/systemd/system/httpd.service; disabled; preset: disabled)
+     Active: inactive (dead)
+       Docs: man:httpd.service(8)
+
+===== 7. FINAL DENIED COMMAND TEST =====
+sudo: a password is required
+PASS: SSHD stop denied
+
+TASK 4 FINAL VERIFICATION: PASSED

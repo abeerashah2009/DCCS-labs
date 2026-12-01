@@ -1,0 +1,14 @@
+TASK 4 - STEP 6: SHADOW ACCESS MECHANISM
+2026-12-01T10:19:40+00:00
+===== SHADOW GROUP =====
+
+===== SUDO CAPABILITIES =====
+---s--x--x 1 root root 297680 Nov 10 10:01 /usr/bin/sudo
+
+===== SHADOW ACCESS TEST AS SUDO USER =====
+not-readable
+
+===== SHADOW PACKAGE METADATA =====
+setup-2.13.7-10.el9.noarch
+/etc/gshadow
+/etc/shadow

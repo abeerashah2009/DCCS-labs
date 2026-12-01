@@ -1,0 +1,32 @@
+TASK 5 - FINAL VERIFICATION
+2026-12-01T10:26:25+00:00
+===== HTTPD SERVICE =====
+enabled
+active
+Syntax OK
+
+===== RESTART POLICY =====
+Restart=on-failure
+RestartUSec=5s
+NRestarts=1
+
+===== PERSISTENT JOURNAL =====
+/var/log/journal/63b9182b450d403ab67e623af149955f/system.journal
+Archived and active journals take up 8.0M in the file system.
+
+===== LOCAL PORTAL TEST =====
+<h1>Acme Internal Portal</h1>
+
+===== SELINUX RUNBOOK SYNTAX =====
+SELinux runbook syntax OK
+
+===== HOST-TO-CONTAINER PORTAL TEST =====
+<h1>Acme Internal Portal</h1>
+
+===== TASK 5 EVIDENCE FILES =====
+-rw-rw-r-- 1 ubuntu docker  569 Dec  1 10:26 evidence/task-05-final-verification.txt
+-rw-rw-r-- 1 ubuntu docker  627 Dec  1 10:23 evidence/task-05-step-01-journal-target.txt
+-rw-rw-r-- 1 ubuntu docker  975 Dec  1 10:24 evidence/task-05-step-02-portal-vhost.txt
+-rw-rw-r-- 1 ubuntu docker  999 Dec  1 10:24 evidence/task-05-step-03-httpd-troubleshooting.txt
+-rw-rw-r-- 1 ubuntu docker 3.3K Dec  1 10:25 evidence/task-05-step-04-restart-policy.txt
+-rw-rw-r-- 1 ubuntu docker 8.3K Dec  1 10:25 evidence/task-05-step-05-selinux-runbook.txt

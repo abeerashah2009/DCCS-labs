@@ -1,0 +1,20 @@
+TASK 7 - STEP 6: CRON RETENTION AND USAGE REPORT
+2026-12-01T10:33:21+00:00
+===== CREATE ARCHIVE RETENTION JOB =====
+# Remove app01 archives older than 7 days, daily at 03:30
+SHELL=/bin/bash
+PATH=/usr/sbin:/usr/bin
+30 3 * * * root find /backup/app01/archive -name 'app01-*.tar.gz' -mtime +7 -delete
+
+===== CREATE BKPSVC USAGE REPORT =====
+# min hour dom mon dow  command
+0 6 * * 1-5 /usr/bin/df -h /backup >> /backup/app01/usage.log 2>&1
+
+===== TEST RETENTION DRY RUN =====
+/backup/app01/archive/app01-20000101-000000.tar.gz
+
+===== DELETE EXPIRED TEST ARCHIVE =====
+0
+
+===== VERIFY CRON SERVICE =====
+active

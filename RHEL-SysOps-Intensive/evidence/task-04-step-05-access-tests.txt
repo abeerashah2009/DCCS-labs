@@ -1,0 +1,34 @@
+TASK 4 - STEP 5: USER ACCESS TESTS
+2026-12-01T10:14:39+00:00
+===== ALICE CREATES PORTAL FILE =====
+
+===== CAROL APPENDS TO PORTAL FILE =====
+
+===== BOB READS PORTAL FILE =====
+<h1>Acme Internal Portal</h1>
+<p>Maintained by the web team</p>
+
+===== BOB WRITE TEST (EXPECTED DENIAL) =====
+touch: cannot touch '/srv/webcontent/bob.txt': Permission denied
+PASS: Bob cannot create files
+
+===== DAVE DIRECTORY ACCESS TEST (EXPECTED DENIAL) =====
+ls: cannot open directory '/srv/webcontent': Permission denied
+PASS: Dave cannot access directory
+
+===== FILE OWNERSHIP AND PERMISSIONS =====
+-rw-rw----+ 1 alice webdev 64 Dec  1 10:14 /srv/webcontent/index.html
+
+===== FILE ACL DETAILS =====
+# file: /srv/webcontent/index.html
+# owner: alice
+# group: webdev
+user::rw-
+user:apache:r-x	#effective:r--
+group::rwx	#effective:rw-
+group:webdev:rwx	#effective:rw-
+group:auditors:r-x	#effective:r--
+group:backupops:r-x	#effective:r--
+mask::rw-
+other::---
+

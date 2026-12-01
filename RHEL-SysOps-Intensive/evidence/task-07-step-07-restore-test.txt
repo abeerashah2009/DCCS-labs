@@ -1,0 +1,18 @@
+TASK 7 - STEP 7: BACKUP RESTORE DRILL
+2026-12-01T10:33:46+00:00
+
+===== FIND NEWEST ARCHIVE =====
+/backup/app01/archive/app01-20261201-103251.tar.gz
+
+===== RESTORE ARCHIVE ON APP01 =====
+
+===== COMPARE RESTORED WEB CONTENT =====
+RESTORE TEST PASSED
+
+===== VERIFY HOST BACKUP STORAGE =====
+ls: cannot access '/srv/rhel-lab/backup/app01/archive': Permission denied
+
+===== VERIFY ARCHIVE LIST =====
+total 24K
+-rw-r--r-- 1 bkpsvc bkpsvc 12K Dec  1 10:32 app01-20261201-103227.tar.gz
+-rw-r--r-- 1 bkpsvc bkpsvc 12K Dec  1 10:32 app01-20261201-103251.tar.gz

@@ -1,0 +1,61 @@
+TASK 2 - STEP 3: NETWORK AND CONTAINERS
+2026-12-01T10:07:26+00:00
+NAMES     IMAGE                     STATUS
+bkp01     rhel-lab/alma9-systemd    Up Less than a second
+app01     rhel-lab/rocky9-systemd   Up Less than a second
+[
+    {
+        "Name": "rhelnet",
+        "Id": "079d29319c432ae52d1ca6cbb743b928a0c74d3faeae69ffc9dd822d10fb6765",
+        "Created": "2026-12-01T10:07:25.398643347Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.30.0.0/24",
+                    "Gateway": "172.30.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {},
+        "Containers": {
+            "4444bd01d00f94055881013acb7333df4f34679ba4ef182239d6f7aa411f67b5": {
+                "Name": "bkp01",
+                "EndpointID": "71dd86f0677c903b7dfd5a5d4403a20464ab34c4832231bb5e3777911427d997",
+                "MacAddress": "d2:80:e6:64:e6:84",
+                "IPv4Address": "172.30.0.20/24",
+                "IPv6Address": ""
+            },
+            "975f24778bdd60dd8968b0bb712cea8ba15688e1bc617e4dfbba18b216037ea1": {
+                "Name": "app01",
+                "EndpointID": "8a7e3a194b53fc260a90cc8ba2aab8c3d9453f8ff72142ae2569051601177bda",
+                "MacAddress": "1a:a0:64:f8:3b:24",
+                "IPv4Address": "172.30.0.10/24",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.30.0.0/24": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 251
+                    }
+                }
+            }
+        }
+    }
+]

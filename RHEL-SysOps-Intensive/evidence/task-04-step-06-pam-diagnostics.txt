@@ -1,0 +1,33 @@
+TASK 4 - STEP 6: SUDO PAM TROUBLESHOOTING
+2026-12-01T10:15:21+00:00
+===== ALICE ACCOUNT =====
+alice:x:2001:2001:Alice - Web Developer:/home/alice:/bin/bash
+alice PS 2026-12-01 1 90 7 -1 (Password set, SHA512 crypt.)
+alice:$6$rounds=100000$9qsBikovNnhLqWqu$mZOBqLRiTCIuFvhr714G.bMJdO1q/SFDU0xyBPoz8OAlH4L4xztWotCo2ZqYgaer/79drI3kz4ena6IKaVWYP/
+
+===== ALICE GROUPS =====
+uid=2001(alice) gid=2001(alice) groups=2001(alice),3000(webdev)
+
+===== SUDO PAM CONFIGURATION =====
+#%PAM-1.0
+auth       include      system-auth
+account    include      system-auth
+password   include      system-auth
+session    include      system-auth
+
+===== SYSTEM AUTHENTICATION PROFILE =====
+bash: line 17: authselect: command not found
+
+===== PAM AND SUDO PACKAGES =====
+pam-1.5.1-29.el9.x86_64
+sudo-1.9.17p2-4.el9_9.3.x86_64
+
+===== SUDOERS RULE =====
+# Web team: manage httpd only
+Cmnd_Alias HTTPD_OPS = /usr/bin/systemctl status httpd, /usr/bin/systemctl restart httpd, /usr/bin/systemctl reload httpd, /usr/bin/journalctl -u httpd
+%webdev ALL=(root) NOPASSWD: HTTPD_OPS
+/etc/sudoers: parsed OK
+/etc/sudoers.d/webdev: parsed OK
+
+===== ALICE LOGIN TEST =====
+uid=2001(alice) gid=2001(alice) groups=2001(alice),3000(webdev)

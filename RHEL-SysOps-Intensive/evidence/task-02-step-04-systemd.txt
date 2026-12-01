@@ -1,0 +1,29 @@
+TASK 2 - STEP 4: SYSTEMD AND SERVICE VERIFICATION
+2026-12-01T10:08:05+00:00
+===== APP01 =====
+running
+  UNIT                     LOAD   ACTIVE SUB     DESCRIPTION
+  dbus-broker.service      loaded active running D-Bus System Message Bus
+  systemd-journald.service loaded active running Journal Service
+  systemd-logind.service   loaded active running User Login Management
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+3 loaded units listed.
+Dec 01 10:07:26 app01.lab.example kernel: Linux version 7.0.0-1014-aws (buildd@lcy02-amd64-100) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #14~24.04.1-Ubuntu SMP PREEMPT Fri Sep 18 21:24:59 UTC 2026 (Ubuntu 7.0.0-1014.14~24.04.1-aws 7.0.14)
+Dec 01 10:07:26 app01.lab.example kernel: Command line: BOOT_IMAGE=/vmlinuz-7.0.0-1014-aws root=PARTUUID=cd553419-794d-4da4-9ba5-c355f5f9f74d ro console=tty1 console=ttyS0 nvme_core.io_timeout=4294967295
+Dec 01 10:07:26 app01.lab.example kernel: KERNEL supported cpus:
+Dec 01 10:07:26 app01.lab.example kernel:   Intel GenuineIntel
+Dec 01 10:07:26 app01.lab.example kernel:   AMD AuthenticAMD
+Dec 01 10:07:26 app01.lab.example kernel:   Hygon HygonGenuine
+Dec 01 10:07:26 app01.lab.example kernel:   Centaur CentaurHauls
+Dec 01 10:07:26 app01.lab.example kernel:   zhaoxin   Shanghai
+Dec 01 10:07:26 app01.lab.example kernel: BIOS-provided physical RAM map:
+Dec 01 10:07:26 app01.lab.example kernel: BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff]  System RAM
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+0 loaded units listed.
+===== BKP01 =====
+running
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+0 loaded units listed.

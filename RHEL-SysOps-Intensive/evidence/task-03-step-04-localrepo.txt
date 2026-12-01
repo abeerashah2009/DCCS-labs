@@ -1,0 +1,87 @@
+TASK 3 - STEP 4: BUILD GPG-CHECKED LOCAL REPOSITORY
+2026-12-01T10:10:42+00:00
+===== INSTALL CREATEREPO_C =====
+Last metadata expiration check: 0:01:34 ago on Tue Dec  1 10:09:08 2026.
+Dependencies resolved.
+================================================================================
+ Package                 Architecture Version             Repository       Size
+================================================================================
+Installing:
+ createrepo_c            x86_64       0.20.1-4.el9        appstream        71 k
+Installing dependencies:
+ createrepo_c-libs       x86_64       0.20.1-4.el9        appstream        98 k
+
+Transaction Summary
+================================================================================
+Install  2 Packages
+
+Total download size: 169 k
+Installed size: 446 k
+Downloading Packages:
+(1/2): createrepo_c-0.20.1-4.el9.x86_64.rpm     1.1 MB/s |  71 kB     00:00
+(2/2): createrepo_c-libs-0.20.1-4.el9.x86_64.rp 961 kB/s |  98 kB     00:00
+--------------------------------------------------------------------------------
+Total                                           1.0 MB/s | 169 kB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1
+  Installing       : createrepo_c-libs-0.20.1-4.el9.x86_64                  1/2
+  Installing       : createrepo_c-0.20.1-4.el9.x86_64                       2/2
+  Running scriptlet: createrepo_c-0.20.1-4.el9.x86_64                       2/2
+  Verifying        : createrepo_c-0.20.1-4.el9.x86_64                       1/2
+  Verifying        : createrepo_c-libs-0.20.1-4.el9.x86_64                  2/2
+
+Installed:
+  createrepo_c-0.20.1-4.el9.x86_64     createrepo_c-libs-0.20.1-4.el9.x86_64
+
+Complete!
+
+===== CREATE LOCAL REPOSITORY DIRECTORY =====
+
+===== DOWNLOAD TREE AND NANO RPM PACKAGES =====
+Last metadata expiration check: 0:01:35 ago on Tue Dec  1 10:09:08 2026.
+(1/2): tree-1.8.0-10.el9.x86_64.rpm             1.1 MB/s |  55 kB     00:00
+(2/2): nano-5.6.1-7.el9.x86_64.rpm              8.5 MB/s | 691 kB     00:00
+
+===== IMPORT ROCKY LINUX GPG KEY =====
+
+===== VERIFY RPM SIGNATURES =====
+error: /srv/localrepo/*.rpm: open failed: No such file or directory
+
+===== CREATE REPOSITORY METADATA =====
+Directory walk started
+Directory walk done - 2 packages
+Temporary output repo path: /srv/localrepo/.repodata/
+Preparing sqlite DBs
+Pool started (with 5 workers)
+Pool finished
+
+===== LIST REPOSITORY METADATA =====
+29e772e87d763e8b8b9e26c9eb9b19b885a915b5a4155d735ef4f8bf0a45fe77-primary.xml.gz
+8c45b04e896e21d6d3bd0ff9992a5370c663974d2d86cce6dd26f81c7a239e6a-other.sqlite.bz2
+e66fa9a9b6c456187287dfa7292fda3688415678930fc96b802bada3b7e6b827-other.xml.gz
+e7d1a98bc317a7fe832ceba34abe3e83574600c170bf6e69e5560599279f3700-filelists.sqlite.bz2
+f3fd2644eaf6266f52811a141ee6fde5d0804956f9482d76e4d4b800741bec45-filelists.xml.gz
+
+===== DOWNLOADED PACKAGE FILES =====
+ls: cannot access '/srv/localrepo/*.rpm': No such file or directory
+
+===== CORRECTED PACKAGE AND GPG VERIFICATION =====
+2026-12-01T10:11:09+00:00
+===== PACKAGE FILES =====
+-rw-r--r-- 1 root root 692K Dec  1 10:10 /srv/localrepo/nano-5.6.1-7.el9.x86_64.rpm
+-rw-r--r-- 1 root root  55K Dec  1 10:10 /srv/localrepo/tree-1.8.0-10.el9.x86_64.rpm
+
+===== RPM SIGNATURE CHECK =====
+/srv/localrepo/nano-5.6.1-7.el9.x86_64.rpm: digests signatures OK
+/srv/localrepo/tree-1.8.0-10.el9.x86_64.rpm: digests signatures OK
+
+===== REPOSITORY METADATA =====
+29e772e87d763e8b8b9e26c9eb9b19b885a915b5a4155d735ef4f8bf0a45fe77-primary.xml.gz
+8c45b04e896e21d6d3bd0ff9992a5370c663974d2d86cce6dd26f81c7a239e6a-other.sqlite.bz2
+e66fa9a9b6c456187287dfa7292fda3688415678930fc96b802bada3b7e6b827-other.xml.gz
+e7d1a98bc317a7fe832ceba34abe3e83574600c170bf6e69e5560599279f3700-filelists.sqlite.bz2
+f3fd2644eaf6266f52811a141ee6fde5d0804956f9482d76e4d4b800741bec45-filelists.xml.gz

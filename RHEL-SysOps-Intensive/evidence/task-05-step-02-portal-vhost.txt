@@ -1,0 +1,20 @@
+TASK 5 - STEP 2: PORTAL VIRTUAL HOST
+2026-12-01T10:24:17+00:00
+===== CONFIGURATION TEST =====
+Syntax OK
+
+===== ENABLE AND START HTTPD =====
+Created symlink /etc/systemd/system/multi-user.target.wants/httpd.service → /usr/lib/systemd/system/httpd.service.
+● httpd.service - The Apache HTTP Server
+     Loaded: loaded (/usr/lib/systemd/system/httpd.service; enabled; preset: disabled)
+     Active: active (running) since Tue 2026-12-01 10:24:17 UTC; 24ms ago
+       Docs: man:httpd.service(8)
+   Main PID: 2548 (httpd)
+
+===== LISTENING PORTS =====
+LISTEN 0      511          0.0.0.0:82         0.0.0.0:*    users:(("httpd",pid=2567,fd=4),("httpd",pid=2553,fd=4),("httpd",pid=2550,fd=4),("httpd",pid=2548,fd=4))
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("httpd",pid=2567,fd=3),("httpd",pid=2553,fd=3),("httpd",pid=2550,fd=3),("httpd",pid=2548,fd=3))
+
+===== LOCAL PORTAL RESPONSE =====
+<h1>Acme Internal Portal</h1>
+<p>Maintained by the web team</p>

@@ -1,0 +1,11 @@
+TASK 2 - FINAL VERIFICATION
+2026-12-01T10:07:39+00:00
+NAMES     IMAGE                     STATUS
+bkp01     rhel-lab/alma9-systemd    Up 13 seconds
+app01     rhel-lab/rocky9-systemd   Up 13 seconds
+PRETTY_NAME="Rocky Linux 9.9 (Blue Onyx)"
+PRETTY_NAME="AlmaLinux 9.9 (Chartreuse Bobcat)"
+running
+running
+/dev/mapper/vg_lab-lv_backup xfs
+172.30.0.10     app01

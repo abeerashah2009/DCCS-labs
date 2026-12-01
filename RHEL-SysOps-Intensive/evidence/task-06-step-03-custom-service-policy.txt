@@ -1,0 +1,43 @@
+TASK 6 - STEP 3: CUSTOM SERVICE AND PUBLIC POLICY
+2026-12-01T10:28:06+00:00
+===== CREATE ACME PORTAL SERVICE =====
+success
+success
+success
+
+===== CONFIGURE PUBLIC ZONE =====
+success
+success
+success
+success
+
+===== ALLOW SSH ONLY FROM BACKUP SERVER =====
+success
+
+===== VALIDATE AND RELOAD =====
+success
+success
+
+===== VERIFY PUBLIC POLICY =====
+public (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: eth0
+  sources:
+  services: acme-portal dhcpv6-client http
+  ports:
+  protocols:
+  forward: yes
+  masquerade: no
+  forward-ports:
+  source-ports:
+  icmp-blocks:
+  rich rules:
+	rule family="ipv4" source address="172.30.0.20" service name="ssh" accept
+
+===== CUSTOM SERVICE DEFINITION =====
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <description>Acme internal portal (httpd on TCP 82)</description>
+  <port port="82" protocol="tcp"/>
+</service>

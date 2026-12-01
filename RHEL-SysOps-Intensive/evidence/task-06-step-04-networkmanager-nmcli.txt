@@ -1,0 +1,162 @@
+TASK 6 - STEP 4: NETWORKMANAGER AND MANAGEMENT INTERFACE
+2026-12-01T10:28:35+00:00
+===== INSTALL NETWORKMANAGER =====
+Last metadata expiration check: 0:16:46 ago on Tue Dec  1 10:11:50 2026.
+Dependencies resolved.
+================================================================================
+ Package                 Arch      Version                      Repo       Size
+================================================================================
+Installing:
+ NetworkManager          x86_64    1:1.54.4-3.el9               baseos    2.4 M
+Installing dependencies:
+ NetworkManager-libnm    x86_64    1:1.54.4-3.el9               baseos    1.9 M
+ cryptsetup-libs         x86_64    2.8.6-2.el9                  baseos    563 k
+ device-mapper           x86_64    9:1.02.207-6.el9             baseos    138 k
+ device-mapper-libs      x86_64    9:1.02.207-6.el9             baseos    180 k
+ kbd                     x86_64    2.4.0-12.el9_8               baseos    383 k
+ kbd-legacy              noarch    2.4.0-12.el9_8               baseos    502 k
+ kbd-misc                noarch    2.4.0-12.el9_8               baseos    1.5 M
+ kmod                    x86_64    28-11.el9                    baseos    121 k
+ libndp                  x86_64    1.9-1.el9                    baseos     37 k
+ systemd-udev            x86_64    252-79.el9_9.1.rocky.0.1     baseos    1.9 M
+
+Transaction Summary
+================================================================================
+Install  11 Packages
+
+Total download size: 9.6 M
+Installed size: 36 M
+Downloading Packages:
+(1/11): cryptsetup-libs-2.8.6-2.el9.x86_64.rpm  2.7 MB/s | 563 kB     00:00
+(2/11): NetworkManager-libnm-1.54.4-3.el9.x86_6 8.3 MB/s | 1.9 MB     00:00
+(3/11): NetworkManager-1.54.4-3.el9.x86_64.rpm  9.7 MB/s | 2.4 MB     00:00
+(4/11): device-mapper-1.02.207-6.el9.x86_64.rpm 2.8 MB/s | 138 kB     00:00
+(5/11): device-mapper-libs-1.02.207-6.el9.x86_6 5.1 MB/s | 180 kB     00:00
+(6/11): kbd-2.4.0-12.el9_8.x86_64.rpm            11 MB/s | 383 kB     00:00
+(7/11): kbd-legacy-2.4.0-12.el9_8.noarch.rpm     12 MB/s | 502 kB     00:00
+(8/11): kbd-misc-2.4.0-12.el9_8.noarch.rpm       32 MB/s | 1.5 MB     00:00
+(9/11): kmod-28-11.el9.x86_64.rpm               3.3 MB/s | 121 kB     00:00
+(10/11): libndp-1.9-1.el9.x86_64.rpm            1.1 MB/s |  37 kB     00:00
+(11/11): systemd-udev-252-79.el9_9.1.rocky.0.1.  31 MB/s | 1.9 MB     00:00
+--------------------------------------------------------------------------------
+Total                                            22 MB/s | 9.6 MB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1
+  Installing       : device-mapper-libs-9:1.02.207-6.el9.x86_64            1/11
+  Installing       : device-mapper-9:1.02.207-6.el9.x86_64                 2/11
+  Installing       : cryptsetup-libs-2.8.6-2.el9.x86_64                    3/11
+  Installing       : libndp-1.9-1.el9.x86_64                               4/11
+  Installing       : kmod-28-11.el9.x86_64                                 5/11
+  Installing       : kbd-misc-2.4.0-12.el9_8.noarch                        6/11
+  Installing       : kbd-legacy-2.4.0-12.el9_8.noarch                      7/11
+  Installing       : kbd-2.4.0-12.el9_8.x86_64                             8/11
+  Installing       : systemd-udev-252-79.el9_9.1.rocky.0.1.x86_64          9/11
+  Running scriptlet: systemd-udev-252-79.el9_9.1.rocky.0.1.x86_64          9/11
+Unit /etc/systemd/system/systemd-udevd.service is masked, ignoring.
+Unit /etc/systemd/system/systemd-udev-settle.service is masked, ignoring.
+Unit /etc/systemd/system/systemd-udev-trigger.service is masked, ignoring.
+Unit /etc/systemd/system/systemd-udevd-control.socket is masked, ignoring.
+Unit /etc/systemd/system/systemd-udevd-kernel.socket is masked, ignoring.
+Created symlink /etc/systemd/system/sysinit.target.wants/systemd-boot-update.service → /usr/lib/systemd/system/systemd-boot-update.service.
+Created symlink /etc/systemd/system/sysinit.target.wants/systemd-pstore.service → /usr/lib/systemd/system/systemd-pstore.service.
+
+  Installing       : NetworkManager-libnm-1:1.54.4-3.el9.x86_64           10/11
+  Running scriptlet: NetworkManager-1:1.54.4-3.el9.x86_64                 11/11
+  Installing       : NetworkManager-1:1.54.4-3.el9.x86_64                 11/11
+  Running scriptlet: NetworkManager-1:1.54.4-3.el9.x86_64                 11/11
+Created symlink /etc/systemd/system/multi-user.target.wants/NetworkManager.service → /usr/lib/systemd/system/NetworkManager.service.
+Created symlink /etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service → /usr/lib/systemd/system/NetworkManager-dispatcher.service.
+Created symlink /etc/systemd/system/network-online.target.wants/NetworkManager-wait-online.service → /usr/lib/systemd/system/NetworkManager-wait-online.service.
+
+  Verifying        : NetworkManager-1:1.54.4-3.el9.x86_64                  1/11
+  Verifying        : NetworkManager-libnm-1:1.54.4-3.el9.x86_64            2/11
+  Verifying        : cryptsetup-libs-2.8.6-2.el9.x86_64                    3/11
+  Verifying        : device-mapper-9:1.02.207-6.el9.x86_64                 4/11
+  Verifying        : device-mapper-libs-9:1.02.207-6.el9.x86_64            5/11
+  Verifying        : kbd-2.4.0-12.el9_8.x86_64                             6/11
+  Verifying        : kbd-legacy-2.4.0-12.el9_8.noarch                      7/11
+  Verifying        : kbd-misc-2.4.0-12.el9_8.noarch                        8/11
+  Verifying        : kmod-28-11.el9.x86_64                                 9/11
+  Verifying        : libndp-1.9-1.el9.x86_64                              10/11
+  Verifying        : systemd-udev-252-79.el9_9.1.rocky.0.1.x86_64         11/11
+
+Installed:
+  NetworkManager-1:1.54.4-3.el9.x86_64
+  NetworkManager-libnm-1:1.54.4-3.el9.x86_64
+  cryptsetup-libs-2.8.6-2.el9.x86_64
+  device-mapper-9:1.02.207-6.el9.x86_64
+  device-mapper-libs-9:1.02.207-6.el9.x86_64
+  kbd-2.4.0-12.el9_8.x86_64
+  kbd-legacy-2.4.0-12.el9_8.noarch
+  kbd-misc-2.4.0-12.el9_8.noarch
+  kmod-28-11.el9.x86_64
+  libndp-1.9-1.el9.x86_64
+  systemd-udev-252-79.el9_9.1.rocky.0.1.x86_64
+
+Complete!
+
+===== PROTECT DOCKER NETWORK CONFIGURATION =====
+[main]
+dns=none
+no-auto-default=*
+
+[keyfile]
+unmanaged-devices=interface-name:eth0
+
+===== START NETWORKMANAGER =====
+
+===== NETWORKMANAGER STATUS =====
+STATE         CONNECTIVITY  WIFI-HW  WIFI     WWAN-HW  WWAN     METERED
+disconnected  unknown       missing  enabled  missing  enabled  unknown
+DEVICE  TYPE      STATE      CONNECTION
+eth0    ethernet  unmanaged  --
+lo      loopback  unmanaged  --
+
+===== CREATE MANAGEMENT DUMMY PROFILE =====
+Connection 'mgmt0' (a0fe6be4-f00e-48a8-ab14-8b71b9afec82) successfully added.
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/2)
+dummy0           UNKNOWN        192.168.150.10/24
+
+===== MODIFY MANAGEMENT PROFILE =====
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/3)
+dummy0           UNKNOWN        192.168.150.10/24 192.168.150.11/24
+
+===== VERIFY PROFILE =====
+ipv4.method:                            manual
+ipv4.addresses:                         192.168.150.10/24, 192.168.150.11/24
+ipv4.dns:                               192.168.150.1
+ipv4.dns-search:                        lab.example
+connection.zone:                        internal
+
+===== ACTIVE FIREWALL ZONES =====
+internal
+  interfaces: dummy0
+public
+  interfaces: eth0
+
+===== STORED CONNECTION PROFILE =====
+id=mgmt0
+type=dummy
+zone=internal
+address1=192.168.150.10/24
+address2=192.168.150.11/24
+method=manual
+method=disabled
+
+===== DOCKER DNS PRESERVATION =====
+# Generated by Docker Engine.
+# This file can be edited; Docker Engine will not make further changes once it
+# has been modified.
+
+nameserver 127.0.0.11
+search ec2.internal
+options edns0 trust-ad ndots:0
+
+# Based on host file: '/etc/resolv.conf' (internal resolver)
+# ExtServers: [host(127.0.0.53)]
+# Overrides: []
+# Option ndots from: internal

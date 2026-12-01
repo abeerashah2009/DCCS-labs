@@ -1,0 +1,31 @@
+TASK 4 - STEP 6: RESTORE RPM-EXPECTED SUDO MODE
+2026-12-01T10:21:03+00:00
+===== RESTORE PACKAGE MODE =====
+4111 ---s--x--x root:root /usr/bin/sudo
+
+===== VERIFY SUDO PACKAGE =====
+
+===== CHECK SUDOERS =====
+/etc/sudoers: parsed OK
+/etc/sudoers.d/webdev: parsed OK
+
+===== TEST ROOT SUDO LIST =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+
+===== TEST ALICE SUDO LIST =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+
+===== TRACE SHADOW ACCESS =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+2216  setresuid(-1, 1, -1)              = 0
+2216  setresuid(-1, 0, -1)              = 0
+2216  setresuid(-1, 0, -1)              = 0
+2216  setresuid(-1, 1, -1)              = 0
+2216  setresuid(-1, 0, -1)              = 0
+2216  setresuid(-1, 0, -1)              = 0
+2216  setresuid(-1, -1, -1)             = 0
+2217  setuid(0)                         = 0
+2217  openat(AT_FDCWD, "/etc/shadow", O_RDONLY|O_CLOEXEC) = -1 EACCES (Permission denied)

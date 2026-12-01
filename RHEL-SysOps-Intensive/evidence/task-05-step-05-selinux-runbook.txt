@@ -1,0 +1,131 @@
+TASK 5 - STEP 5: SELINUX INVESTIGATION AND RUNBOOK
+2026-12-01T10:25:42+00:00
+===== INSTALL SELINUX UTILITIES =====
+Last metadata expiration check: 0:13:53 ago on Tue Dec  1 10:11:50 2026.
+Dependencies resolved.
+================================================================================
+ Package                        Arch     Version              Repository   Size
+================================================================================
+Installing:
+ policycoreutils-python-utils   noarch   3.6-9.el9            appstream    70 k
+ selinux-policy-targeted        noarch   38.1.86-1.el9        baseos      6.6 M
+Installing dependencies:
+ checkpolicy                    x86_64   3.6-1.el9            appstream   352 k
+ libselinux-utils               x86_64   3.6-4.el9            baseos      161 k
+ policycoreutils                x86_64   3.6-9.el9            baseos      205 k
+ python3-audit                  x86_64   3.1.5-9.el9          appstream    82 k
+ python3-distro                 noarch   1.5.0-7.el9          appstream    36 k
+ python3-libselinux             x86_64   3.6-4.el9            appstream   186 k
+ python3-libsemanage            x86_64   3.6-5.el9_6          appstream    78 k
+ python3-policycoreutils        noarch   3.6-9.el9            appstream   2.0 M
+ python3-setools                x86_64   4.4.4-1.el9          baseos      551 k
+ python3-setuptools             noarch   53.0.0-15.el9        baseos      831 k
+ rpm-plugin-selinux             x86_64   4.16.1.3-43.el9_9    baseos       14 k
+ selinux-policy                 noarch   38.1.86-1.el9        baseos       41 k
+
+Transaction Summary
+================================================================================
+Install  14 Packages
+
+Total download size: 11 M
+Installed size: 34 M
+Downloading Packages:
+(1/14): libselinux-utils-3.6-4.el9.x86_64.rpm   315 kB/s | 161 kB     00:00
+(2/14): policycoreutils-3.6-9.el9.x86_64.rpm    397 kB/s | 205 kB     00:00
+(3/14): python3-setools-4.4.4-1.el9.x86_64.rpm  934 kB/s | 551 kB     00:00
+(4/14): python3-setuptools-53.0.0-15.el9.noarch 2.7 MB/s | 831 kB     00:00
+(5/14): rpm-plugin-selinux-4.16.1.3-43.el9_9.x8  48 kB/s |  14 kB     00:00
+(6/14): selinux-policy-38.1.86-1.el9.noarch.rpm 184 kB/s |  41 kB     00:00
+(7/14): policycoreutils-python-utils-3.6-9.el9. 726 kB/s |  70 kB     00:00
+(8/14): python3-audit-3.1.5-9.el9.x86_64.rpm    2.6 MB/s |  82 kB     00:00
+(9/14): checkpolicy-3.6-1.el9.x86_64.rpm        2.5 MB/s | 352 kB     00:00
+(10/14): python3-distro-1.5.0-7.el9.noarch.rpm  1.6 MB/s |  36 kB     00:00
+(11/14): python3-libselinux-3.6-4.el9.x86_64.rp 7.4 MB/s | 186 kB     00:00
+(12/14): python3-libsemanage-3.6-5.el9_6.x86_64 2.8 MB/s |  78 kB     00:00
+(13/14): python3-policycoreutils-3.6-9.el9.noar  26 MB/s | 2.0 MB     00:00
+(14/14): selinux-policy-targeted-38.1.86-1.el9.  17 MB/s | 6.6 MB     00:00
+--------------------------------------------------------------------------------
+Total                                           8.5 MB/s |  11 MB     00:01
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.el9.noarch           1/1
+  Preparing        :                                                        1/1
+  Installing       : python3-libselinux-3.6-4.el9.x86_64                   1/14
+  Installing       : python3-setuptools-53.0.0-15.el9.noarch               2/14
+  Installing       : python3-setools-4.4.4-1.el9.x86_64                    3/14
+  Installing       : python3-distro-1.5.0-7.el9.noarch                     4/14
+  Installing       : python3-libsemanage-3.6-5.el9_6.x86_64                5/14
+  Installing       : python3-audit-3.1.5-9.el9.x86_64                      6/14
+  Installing       : checkpolicy-3.6-1.el9.x86_64                          7/14
+  Installing       : libselinux-utils-3.6-4.el9.x86_64                     8/14
+  Installing       : policycoreutils-3.6-9.el9.x86_64                      9/14
+  Running scriptlet: policycoreutils-3.6-9.el9.x86_64                      9/14
+Created symlink /etc/systemd/system/sysinit.target.wants/selinux-autorelabel-mark.service → /usr/lib/systemd/system/selinux-autorelabel-mark.service.
+
+  Installing       : selinux-policy-38.1.86-1.el9.noarch                  10/14
+  Running scriptlet: selinux-policy-38.1.86-1.el9.noarch                  10/14
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.el9.noarch         11/14
+  Installing       : selinux-policy-targeted-38.1.86-1.el9.noarch         11/14
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.el9.noarch         11/14
+  Installing       : python3-policycoreutils-3.6-9.el9.noarch             12/14
+  Installing       : policycoreutils-python-utils-3.6-9.el9.noarch        13/14
+  Installing       : rpm-plugin-selinux-4.16.1.3-43.el9_9.x86_64          14/14
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.el9.noarch         14/14
+  Running scriptlet: rpm-plugin-selinux-4.16.1.3-43.el9_9.x86_64          14/14
+  Verifying        : libselinux-utils-3.6-4.el9.x86_64                     1/14
+  Verifying        : policycoreutils-3.6-9.el9.x86_64                      2/14
+  Verifying        : python3-setools-4.4.4-1.el9.x86_64                    3/14
+  Verifying        : python3-setuptools-53.0.0-15.el9.noarch               4/14
+  Verifying        : rpm-plugin-selinux-4.16.1.3-43.el9_9.x86_64           5/14
+  Verifying        : selinux-policy-38.1.86-1.el9.noarch                   6/14
+  Verifying        : selinux-policy-targeted-38.1.86-1.el9.noarch          7/14
+  Verifying        : checkpolicy-3.6-1.el9.x86_64                          8/14
+  Verifying        : policycoreutils-python-utils-3.6-9.el9.noarch         9/14
+  Verifying        : python3-audit-3.1.5-9.el9.x86_64                     10/14
+  Verifying        : python3-distro-1.5.0-7.el9.noarch                    11/14
+  Verifying        : python3-libselinux-3.6-4.el9.x86_64                  12/14
+  Verifying        : python3-libsemanage-3.6-5.el9_6.x86_64               13/14
+  Verifying        : python3-policycoreutils-3.6-9.el9.noarch             14/14
+
+Installed:
+  checkpolicy-3.6-1.el9.x86_64
+  libselinux-utils-3.6-4.el9.x86_64
+  policycoreutils-3.6-9.el9.x86_64
+  policycoreutils-python-utils-3.6-9.el9.noarch
+  python3-audit-3.1.5-9.el9.x86_64
+  python3-distro-1.5.0-7.el9.noarch
+  python3-libselinux-3.6-4.el9.x86_64
+  python3-libsemanage-3.6-5.el9_6.x86_64
+  python3-policycoreutils-3.6-9.el9.noarch
+  python3-setools-4.4.4-1.el9.x86_64
+  python3-setuptools-53.0.0-15.el9.noarch
+  rpm-plugin-selinux-4.16.1.3-43.el9_9.x86_64
+  selinux-policy-38.1.86-1.el9.noarch
+  selinux-policy-targeted-38.1.86-1.el9.noarch
+
+Complete!
+
+===== SELINUX STATUS =====
+Disabled
+SELinux status:                 disabled
+
+===== PACKAGE STATUS =====
+policycoreutils-python-utils-3.6-9.el9.noarch
+selinux-policy-targeted-38.1.86-1.el9.noarch
+
+===== HTTP PORT POLICY =====
+http_port_t                    tcp      80, 81, 443, 488, 8008, 8009, 8443, 9000
+
+===== HTTP CONTENT LABEL POLICY =====
+/var/www(/.*)?                                     all files          system_u:object_r:httpd_sys_content_t:s0
+/var/www(/.*)?/logs(/.*)?                          all files          system_u:object_r:httpd_log_t:s0
+/var/www/[^/]*/cgi-bin(/.*)?                       all files          system_u:object_r:httpd_sys_script_exec_t:s0
+/var/www/apcupsd/multimon\.cgi                     regular file       system_u:object_r:apcupsd_cgi_script_exec_t:s0
+/var/www/apcupsd/upsfstats\.cgi                    regular file       system_u:object_r:apcupsd_cgi_script_exec_t:s0
+
+===== CREATE SELINUX RUNBOOK =====
+SELinux runbook syntax: OK
+Runbook prepared but NOT executed in this container.

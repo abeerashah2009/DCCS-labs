@@ -1,0 +1,66 @@
+TASK 4 - STEP 6: SUDO EXECUTION DIAGNOSTICS
+2026-12-01T10:18:40+00:00
+===== SUDO BINARY PERMISSIONS =====
+---s--x--x 1 root root 297680 Nov 10 10:01 /usr/bin/sudo
+4111 root:root /usr/bin/sudo
+
+===== CURRENT IDENTITY AND CAPABILITIES =====
+uid=0(root) gid=0(root) groups=0(root)
+CapInh:	0000000000000000
+CapPrm:	000001ffffffffff
+CapEff:	000001ffffffffff
+CapBnd:	000001ffffffffff
+CapAmb:	0000000000000000
+
+===== PAM FILE METADATA =====
+-rw-r--r-- 1 root root ? 154 Nov 10 10:01 /etc/pam.d/sudo
+-rw-r--r-- 1 root root ? 760 Sep 12 16:03 /etc/pam.d/system-auth
+---------- 1 root root ?   922 Dec  1 10:13 /etc/shadow
+-rwxr-xr-x 1 root root ? 56696 Sep 12 16:03 /usr/lib64/security/pam_unix.so
+
+===== SUDO PAM CONFIGURATION =====
+#%PAM-1.0
+auth       include      system-auth
+account    include      system-auth
+password   include      system-auth
+session    include      system-auth
+
+===== SU PAM CONFIGURATION =====
+#%PAM-1.0
+auth		required	pam_env.so
+auth		sufficient	pam_rootok.so
+# Uncomment the following line to implicitly trust users in the "wheel" group.
+#auth		sufficient	pam_wheel.so trust use_uid
+# Uncomment the following line to require a user to be in the "wheel" group.
+#auth		required	pam_wheel.so use_uid
+auth		substack	system-auth
+auth		include		postlogin
+account		sufficient	pam_succeed_if.so uid = 0 use_uid quiet
+account		include		system-auth
+password	include		system-auth
+session		include		system-auth
+session		include		postlogin
+session		optional	pam_xauth.so
+
+===== STRACE AVAILABILITY =====
+
+===== PAM AND SUDO LOGS =====
+Dec 01 10:14:39 app01.lab.example systemd[1609]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:14:39 app01.lab.example systemd[1639]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:14:39 app01.lab.example systemd[1668]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:14:39 app01.lab.example systemd[1721]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:14:58 app01.lab.example sudo[1760]:     root : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/ ; USER=root ; COMMAND=list
+Dec 01 10:14:58 app01.lab.example systemd[1766]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:14:58 app01.lab.example sudo[1769]:    alice : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status httpd
+Dec 01 10:15:21 app01.lab.example systemd[1836]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:15:44 app01.lab.example sudo[1874]:     root : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/ ; USER=root ; COMMAND=list
+Dec 01 10:15:44 app01.lab.example systemd[1878]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:15:44 app01.lab.example sudo[1881]:    alice : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/home/alice ; USER=root ; COMMAND=list
+Dec 01 10:16:40 app01.lab.example systemd[1942]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:16:40 app01.lab.example sudo[1945]:     root : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/ ; USER=root ; COMMAND=list
+Dec 01 10:16:40 app01.lab.example systemd[1950]: PAM failed: Authentication service cannot retrieve authentication info
+Dec 01 10:16:41 app01.lab.example sudo[1953]:    alice : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/home/alice ; USER=root ; COMMAND=list
+Dec 01 10:17:31 app01.lab.example sudo[1993]:     root : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/ ; USER=root ; COMMAND=list
+
+===== SELINUX STATUS =====
+getenforce unavailable

@@ -1,0 +1,26 @@
+TASK 5 - STEP 3: HTTPD TROUBLESHOOTING DRILL
+2026-12-01T10:24:39+00:00
+===== INTRODUCE CONFIGURATION FAULT =====
+
+===== RESTART BROKEN SERVICE =====
+Job for httpd.service failed because the control process exited with error code.
+See "systemctl status httpd.service" and "journalctl -xeu httpd.service" for details.
+
+===== SERVICE STATUS =====
+failed
+
+===== JOURNAL DIAGNOSIS =====
+Dec 01 10:24:40 app01.lab.example httpd[2744]: AH00526: Syntax error on line 6 of /etc/httpd/conf.d/portal.conf:
+Dec 01 10:24:40 app01.lab.example systemd[1]: httpd.service: Failed with result 'exit-code'.
+Dec 01 10:24:40 app01.lab.example systemd[1]: Failed to start The Apache HTTP Server.
+
+===== CONFIGURATION TEST =====
+AH00526: Syntax error on line 6 of /etc/httpd/conf.d/portal.conf:
+Invalid command 'DocumentRot', perhaps misspelled or defined by a module not included in the server configuration
+
+===== REPAIR CONFIGURATION =====
+
+===== VERIFY AND RESTART =====
+Syntax OK
+active
+<h1>Acme Internal Portal</h1>

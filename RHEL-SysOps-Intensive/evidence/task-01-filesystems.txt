@@ -1,0 +1,6 @@
+TASK 1 - STEP 5: XFS AND SWAP
+2026-12-01T10:03:20+00:00
+/dev/vg_lab/lv_backup: LABEL="backup" UUID="8817242c-adfd-4b7f-ab2b-627804e5eaf6" BLOCK_SIZE="512" TYPE="xfs"
+/dev/vg_lab/lv_swap: LABEL="labswap" UUID="4dd5f099-163c-4e32-9328-7f31cfa11b87" TYPE="swap"
+/dev/vg_lab/lv_backup: symbolic link to ../dm-0
+/dev/vg_lab/lv_swap:   symbolic link to ../dm-1

@@ -1,0 +1,14 @@
+TASK 6 - STEP 2: RUNTIME VS PERMANENT
+2026-12-01T10:27:44+00:00
+===== DIRECT HOST TEST: PORT 82 =====
+curl: (7) Failed to connect to 172.30.0.10 port 82 after 0 ms: Couldn't connect to server
+
+===== ADD RUNTIME-ONLY PORT =====
+success
+9090/tcp
+
+===== RELOAD FIREWALL =====
+success
+
+===== CHECK PORT AFTER RELOAD =====
+

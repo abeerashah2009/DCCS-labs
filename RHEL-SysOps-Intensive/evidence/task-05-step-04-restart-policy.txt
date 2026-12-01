@@ -1,0 +1,47 @@
+TASK 5 - STEP 4: SYSTEMD RESTART POLICY
+2026-12-01T10:25:09+00:00
+===== RELOAD SYSTEMD =====
+# /etc/systemd/system/httpd.service.d/override.conf
+[Service]
+Restart=on-failure
+RestartSec=5s
+Restart=on-failure
+RestartUSec=5s
+
+===== SIMULATE PROCESS CRASH =====
+Old MainPID: 2754
+
+===== WAIT FOR AUTOMATIC RECOVERY =====
+curl: (7) Failed to connect to localhost port 82: Connection refused
+curl: (7) Failed to connect to localhost port 82: Connection refused
+curl: (7) Failed to connect to localhost port 82: Connection refused
+<h1>Acme Internal Portal</h1>
+old=2754 new=2964
+active
+NRestarts=1
+
+===== RESTART JOURNAL =====
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2759 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2756 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2760 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2761 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2762 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2763 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2764 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2766 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2767 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2768 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2770 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2771 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2772 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2773 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2782 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2798 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2891 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2893 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2904 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2911 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2913 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2914 (httpd) with signal SIGKILL.
+Dec 01 10:25:09 app01.lab.example systemd[1]: httpd.service: Killing process 2915 (httpd) with signal SIGKILL.
+Dec 01 10:25:14 app01.lab.example systemd[1]: httpd.service: Scheduled restart job, restart counter is at 1.

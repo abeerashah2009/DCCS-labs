@@ -1,0 +1,30 @@
+TASK 7 - STEP 5: SYSTEMD BACKUP SERVICE AND TIMER
+2026-12-01T10:32:50+00:00
+===== CREATE BACKUP SERVICE =====
+
+===== CREATE BACKUP TIMER =====
+
+===== VALIDATE TIMER CALENDAR =====
+  Original form: *:0/15
+Normalized form: *-*-* *:00/15:00
+
+===== VERIFY UNIT FILES =====
+units OK
+
+===== ENABLE TIMER =====
+Created symlink /etc/systemd/system/timers.target.wants/app01-backup.timer → /etc/systemd/system/app01-backup.timer.
+
+===== RUN BACKUP SERVICE =====
+
+===== TIMER STATUS =====
+NEXT                        LEFT       LAST PASSED UNIT               ACTIVATES
+Tue 2026-12-01 10:45:13 UTC 12min left -    -      app01-backup.timer app01-backup.service
+
+1 timers listed.
+Pass --all to see loaded but inactive timers, too.
+
+===== BACKUP SERVICE LOG =====
+Dec 01 10:32:51 bkp01.lab.example systemd[1]: Starting Pull backup of app01 web content and httpd configuration...
+Dec 01 10:32:51 bkp01.lab.example pull-app01-backup.sh[361]: Backup finished: /backup/app01/archive/app01-20261201-103251.tar.gz (12K)
+Dec 01 10:32:51 bkp01.lab.example systemd[1]: app01-backup.service: Deactivated successfully.
+Dec 01 10:32:51 bkp01.lab.example systemd[1]: Finished Pull backup of app01 web content and httpd configuration.

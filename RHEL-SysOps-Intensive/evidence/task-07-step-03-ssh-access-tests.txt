@@ -1,0 +1,17 @@
+TASK 7 - STEP 3: SSH POSITIVE AND NEGATIVE TESTS
+2026-12-01T10:32:03+00:00
+
+===== 1. ALLOWED KEY AUTHENTICATION =====
+Warning: Permanently added 'app01' (ED25519) to the list of known hosts.
+app01.lab.example
+uid=2100(bkpsvc) gid=2100(bkpsvc) groups=2100(bkpsvc),3002(backupops)
+index.html
+
+===== 2. ROOT LOGIN MUST BE DENIED =====
+Warning: Permanently added 'app01' (ED25519) to the list of known hosts.
+root@app01: Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
+PASS: Root login denied
+
+===== 3. HOST SOURCE MUST BE BLOCKED =====
+ssh: connect to host 172.30.0.10 port 22: No route to host
+PASS: Host source blocked

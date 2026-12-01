@@ -1,0 +1,6 @@
+TASK 7 - STEP 2B: DISTRIBUTE SSH PUBLIC KEY
+2026-12-01T10:31:41+00:00
+
+===== VERIFY AUTHORIZED KEY =====
+-rw------- 1 bkpsvc bkpsvc 94 Dec  1 10:31 /home/bkpsvc/.ssh/authorized_keys
+600 bkpsvc:bkpsvc

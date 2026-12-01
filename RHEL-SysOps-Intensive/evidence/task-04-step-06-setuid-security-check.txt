@@ -1,0 +1,31 @@
+TASK 4 - STEP 6: SETUID AND CONTAINER SECURITY CHECK
+2026-12-01T10:20:39+00:00
+===== SUDO PACKAGE EXPECTED MODE =====
+/usr/bin/sudo ---s--x--x
+/usr/bin/sudoedit lrwxrwxrwx
+/usr/bin/sudoreplay ---x--x--x
+
+===== MOUNT OPTIONS =====
+/      rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/24/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/14/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/13/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/12/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/25/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/25/work,nouserxattr
+
+===== SUDO AND SHADOW ACCESS =====
+4755 -rwsr-xr-x root:root /usr/bin/sudo
+0 ---------- root:root /etc/shadow
+uid=0(root) gid=0(root) groups=0(root)
+Root can read shadow
+Root shadow read test passed
+
+===== CONTAINER SECURITY FLAGS =====
+CapEff:	000001ffffffffff
+CapBnd:	000001ffffffffff
+NoNewPrivs:	0
+Seccomp:	0
+
+===== ALICE SUDO EXECUTION =====
+uid=2001(alice) gid=2001(alice) groups=2001(alice),3000(webdev)
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required
+
+===== ROOT SUDO EXECUTION =====
+sudo: PAM account management error: Authentication service cannot retrieve authentication info
+sudo: a password is required

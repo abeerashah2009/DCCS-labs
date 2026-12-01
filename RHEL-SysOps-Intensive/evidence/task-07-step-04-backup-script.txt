@@ -1,0 +1,25 @@
+TASK 7 - STEP 4: BACKUP SCRIPT
+2026-12-01T10:32:27+00:00
+===== SCRIPT SYNTAX =====
+syntax OK
+
+===== RUN BACKUP AS BKPSVC =====
+Backup finished: /backup/app01/archive/app01-20261201-103227.tar.gz (12K)
+
+===== VERIFY ARCHIVE CONTENTS =====
+mirror/
+mirror/webcontent/
+mirror/webcontent/index.html
+mirror/httpd-conf/
+mirror/httpd-conf/httpd.conf
+mirror/httpd-conf/magic
+mirror/httpd-conf.d/
+mirror/httpd-conf.d/README
+mirror/httpd-conf.d/autoindex.conf
+mirror/httpd-conf.d/portal.conf
+mirror/httpd-conf.d/userdir.conf
+mirror/httpd-conf.d/welcome.conf
+
+===== VERIFY FILE OWNERSHIP =====
+total 12
+-rw-r--r-- 1 2100 2100 11518 Dec  1 10:32 app01-20261201-103227.tar.gz

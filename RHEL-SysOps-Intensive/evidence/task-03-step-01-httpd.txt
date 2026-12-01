@@ -1,0 +1,113 @@
+TASK 3 - STEP 1: DNF REPOSITORIES AND HTTPD
+2026-12-01T10:09:01+00:00
+===== DNF REPOSITORIES =====
+repo id                         repo name
+appstream                       Rocky Linux 9 - AppStream
+baseos                          Rocky Linux 9 - BaseOS
+extras                          Rocky Linux 9 - Extras
+
+===== HTTPD PACKAGE INFORMATION =====
+Name         : httpd
+Version      : 2.4.62
+Repository   : appstream
+Summary      : Apache HTTP Server
+
+===== INSTALL HTTPD =====
+Last metadata expiration check: 0:00:01 ago on Tue Dec  1 10:09:08 2026.
+Dependencies resolved.
+================================================================================
+ Package                Arch        Version                Repository      Size
+================================================================================
+Installing:
+ httpd                  x86_64      2.4.62-13.el9_8.9      appstream       47 k
+Installing dependencies:
+ apr                    x86_64      1.7.0-12.el9_3         appstream      122 k
+ apr-util               x86_64      1.6.1-23.el9_8.1       appstream       94 k
+ apr-util-bdb           x86_64      1.6.1-23.el9_8.1       appstream       12 k
+ httpd-core             x86_64      2.4.62-13.el9_8.9      appstream      1.4 M
+ httpd-filesystem       noarch      2.4.62-13.el9_8.9      appstream       14 k
+ httpd-tools            x86_64      2.4.62-13.el9_8.9      appstream       81 k
+ libbrotli              x86_64      1.0.9-10.el9_8.1       baseos         312 k
+ mailcap                noarch      2.1.49-5.el9.0.2       baseos          32 k
+ rocky-logos-httpd      noarch      90.17-1.el9            appstream       24 k
+Installing weak dependencies:
+ apr-util-openssl       x86_64      1.6.1-23.el9_8.1       appstream       14 k
+ mod_http2              x86_64      2.0.26-7.el9_9.1       appstream      164 k
+ mod_lua                x86_64      2.4.62-13.el9_8.9      appstream       61 k
+
+Transaction Summary
+================================================================================
+Install  13 Packages
+
+Total download size: 2.3 M
+Installed size: 6.9 M
+Downloading Packages:
+(1/13): mailcap-2.1.49-5.el9.0.2.noarch.rpm     509 kB/s |  32 kB     00:00
+(2/13): libbrotli-1.0.9-10.el9_8.1.x86_64.rpm   2.7 MB/s | 312 kB     00:00
+(3/13): apr-1.7.0-12.el9_3.x86_64.rpm           667 kB/s | 122 kB     00:00
+(4/13): apr-util-1.6.1-23.el9_8.1.x86_64.rpm    772 kB/s |  94 kB     00:00
+(5/13): apr-util-bdb-1.6.1-23.el9_8.1.x86_64.rp 151 kB/s |  12 kB     00:00
+(6/13): apr-util-openssl-1.6.1-23.el9_8.1.x86_6 452 kB/s |  14 kB     00:00
+(7/13): httpd-2.4.62-13.el9_8.9.x86_64.rpm      1.3 MB/s |  47 kB     00:00
+(8/13): httpd-filesystem-2.4.62-13.el9_8.9.noar 455 kB/s |  14 kB     00:00
+(9/13): httpd-tools-2.4.62-13.el9_8.9.x86_64.rp 2.5 MB/s |  81 kB     00:00
+(10/13): mod_lua-2.4.62-13.el9_8.9.x86_64.rpm   1.9 MB/s |  61 kB     00:00
+(11/13): mod_http2-2.0.26-7.el9_9.1.x86_64.rpm  2.6 MB/s | 164 kB     00:00
+(12/13): rocky-logos-httpd-90.17-1.el9.noarch.r 756 kB/s |  24 kB     00:00
+(13/13): httpd-core-2.4.62-13.el9_8.9.x86_64.rp 5.0 MB/s | 1.4 MB     00:00
+--------------------------------------------------------------------------------
+Total                                           4.1 MB/s | 2.3 MB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1
+  Installing       : apr-1.7.0-12.el9_3.x86_64                             1/13
+  Installing       : apr-util-bdb-1.6.1-23.el9_8.1.x86_64                  2/13
+  Installing       : apr-util-openssl-1.6.1-23.el9_8.1.x86_64              3/13
+  Installing       : apr-util-1.6.1-23.el9_8.1.x86_64                      4/13
+  Installing       : httpd-tools-2.4.62-13.el9_8.9.x86_64                  5/13
+  Installing       : rocky-logos-httpd-90.17-1.el9.noarch                  6/13
+  Running scriptlet: httpd-filesystem-2.4.62-13.el9_8.9.noarch             7/13
+  Installing       : httpd-filesystem-2.4.62-13.el9_8.9.noarch             7/13
+  Installing       : mailcap-2.1.49-5.el9.0.2.noarch                       8/13
+  Installing       : httpd-core-2.4.62-13.el9_8.9.x86_64                   9/13
+  Installing       : mod_lua-2.4.62-13.el9_8.9.x86_64                     10/13
+  Installing       : libbrotli-1.0.9-10.el9_8.1.x86_64                    11/13
+  Installing       : mod_http2-2.0.26-7.el9_9.1.x86_64                    12/13
+  Installing       : httpd-2.4.62-13.el9_8.9.x86_64                       13/13
+  Running scriptlet: httpd-2.4.62-13.el9_8.9.x86_64                       13/13
+  Verifying        : libbrotli-1.0.9-10.el9_8.1.x86_64                     1/13
+  Verifying        : mailcap-2.1.49-5.el9.0.2.noarch                       2/13
+  Verifying        : apr-1.7.0-12.el9_3.x86_64                             3/13
+  Verifying        : apr-util-1.6.1-23.el9_8.1.x86_64                      4/13
+  Verifying        : apr-util-bdb-1.6.1-23.el9_8.1.x86_64                  5/13
+  Verifying        : apr-util-openssl-1.6.1-23.el9_8.1.x86_64              6/13
+  Verifying        : httpd-2.4.62-13.el9_8.9.x86_64                        7/13
+  Verifying        : httpd-core-2.4.62-13.el9_8.9.x86_64                   8/13
+  Verifying        : httpd-filesystem-2.4.62-13.el9_8.9.noarch             9/13
+  Verifying        : httpd-tools-2.4.62-13.el9_8.9.x86_64                 10/13
+  Verifying        : mod_http2-2.0.26-7.el9_9.1.x86_64                    11/13
+  Verifying        : mod_lua-2.4.62-13.el9_8.9.x86_64                     12/13
+  Verifying        : rocky-logos-httpd-90.17-1.el9.noarch                 13/13
+
+Installed:
+  apr-1.7.0-12.el9_3.x86_64
+  apr-util-1.6.1-23.el9_8.1.x86_64
+  apr-util-bdb-1.6.1-23.el9_8.1.x86_64
+  apr-util-openssl-1.6.1-23.el9_8.1.x86_64
+  httpd-2.4.62-13.el9_8.9.x86_64
+  httpd-core-2.4.62-13.el9_8.9.x86_64
+  httpd-filesystem-2.4.62-13.el9_8.9.noarch
+  httpd-tools-2.4.62-13.el9_8.9.x86_64
+  libbrotli-1.0.9-10.el9_8.1.x86_64
+  mailcap-2.1.49-5.el9.0.2.noarch
+  mod_http2-2.0.26-7.el9_9.1.x86_64
+  mod_lua-2.4.62-13.el9_8.9.x86_64
+  rocky-logos-httpd-90.17-1.el9.noarch
+
+Complete!
+
+===== VERIFY HTTPD =====
+httpd-2.4.62-13.el9_8.9.x86_64

@@ -1,0 +1,10 @@
+TASK 4 - STEP 2: SUPPLEMENTARY GROUP TROUBLESHOOTING
+2026-12-01T10:13:29+00:00
+===== ORIGINAL GROUP MEMBERSHIP =====
+uid=2003(carol) gid=2003(carol) groups=2003(carol),3000(webdev)
+
+===== REPLACE GROUP LIST (INTENTIONAL MISTAKE) =====
+uid=2003(carol) gid=2003(carol) groups=2003(carol),3001(auditors)
+
+===== RESTORE WEBDEV WITHOUT REMOVING AUDITORS =====
+uid=2003(carol) gid=2003(carol) groups=2003(carol),3000(webdev),3001(auditors)

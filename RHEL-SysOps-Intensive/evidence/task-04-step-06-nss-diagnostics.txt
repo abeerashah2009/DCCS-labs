@@ -1,0 +1,104 @@
+TASK 4 - STEP 6: NSS AND ROOT ACCOUNT DIAGNOSTICS
+2026-12-01T10:16:10+00:00
+===== ROOT ACCOUNT LOOKUP =====
+root:x:0:0:root:/root:/bin/bash
+root:*
+root LK 2024-04-07 0 99999 7 -1 (Alternate authentication scheme in use.)
+
+===== ALICE ACCOUNT LOOKUP =====
+alice:x:2001:2001:Alice - Web Developer:/home/alice:/bin/bash
+alice:$6$rounds=100000$9qsBikovNnhLqWqu$mZOBqLRiTCIuFvhr714G.bMJdO1q/SFDU0xyBPoz8OAlH4L4xztWotCo2ZqYgaer/79drI3kz4ena6IKaVWYP/
+
+===== SSSD STATUS =====
+Unit sssd.service could not be found.
+
+===== NSS CONFIGURATION =====
+#
+# /etc/nsswitch.conf
+#
+# Name Service Switch config file. This file should be
+# sorted with the most-used services at the beginning.
+#
+# Valid databases are: aliases, ethers, group, gshadow, hosts,
+# initgroups, netgroup, networks, passwd, protocols, publickey,
+# rpc, services, and shadow.
+#
+# Valid service provider entries include (in alphabetical order):
+#
+#	compat			Use /etc files plus *_compat pseudo-db
+#	db			Use the pre-processed /var/db files
+#	dns			Use DNS (Domain Name Service)
+#	files			Use the local files in /etc
+#	hesiod			Use Hesiod (DNS) for user lookups
+#
+# See `info libc 'NSS Basics'` for more information.
+#
+# Commonly used alternative service providers (may need installation):
+#
+#	ldap			Use LDAP directory server
+#	myhostname		Use systemd host names
+#	mymachines		Use systemd machine names
+#	mdns*, mdns*_minimal	Use Avahi mDNS/DNS-SD
+#	resolve			Use systemd resolved resolver
+#	sss			Use System Security Services Daemon (sssd)
+#	systemd			Use systemd for dynamic user option
+#	winbind			Use Samba winbind support
+#	wins			Use Samba wins support
+#	wrapper			Use wrapper module for testing
+#
+# Notes:
+#
+# 'sssd' performs its own 'files'-based caching, so it should generally
+# come before 'files'.
+#
+# WARNING: Running nscd with a secondary caching service like sssd may
+# 	   lead to unexpected behaviour, especially with how long
+# 	   entries are cached.
+#
+# Installation instructions:
+#
+# To use 'db', install the appropriate package(s) (provide 'makedb' and
+# libnss_db.so.*), and place the 'db' in front of 'files' for entries
+# you want to be looked up first in the databases, like this:
+#
+# passwd:    db files
+# shadow:    db files
+# group:     db files
+
+# In order of likelihood of use to accelerate lookup.
+passwd:     sss files systemd
+shadow:     files
+group:      sss files systemd
+hosts:      files dns myhostname
+services:   files sss
+netgroup:   sss
+automount:  files sss
+
+aliases:    files
+ethers:     files
+gshadow:    files
+# Allow initgroups to default to the setting for group.
+# initgroups: files
+networks:   files dns
+protocols:  files
+publickey:  files
+rpc:        files
+
+===== SUDO VERSION AND PAM LOGGING =====
+Sudo version 1.9.17p2
+Configure options: --build=x86_64-redhat-linux-gnu --host=x86_64-redhat-linux-gnu --program-prefix= --disable-dependency-tracking --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/var/lib --mandir=/usr/share/man --infodir=/usr/share/info --prefix=/usr --sbindir=/usr/sbin --libdir=/usr/lib64 --docdir=/usr/share/doc/sudo --disable-openssl --disable-root-mailer --disable-log-server --disable-log-client --enable-intercept --with-logging=syslog --with-logfac=authpriv --with-pam --with-pam-login --with-editor=/bin/vi --with-env-editor --with-ignore-dot --with-tty-tickets --with-ldap --with-ldap-conf-file=/etc/sudo-ldap.conf --with-selinux --with-passprompt=[sudo] password for %p:  --enable-python --with-linux-audit --with-sssd
+Dec 01 10:14:39 app01.lab.example su[1694]: pam_unix(su-l:session): session closed for user bob
+Dec 01 10:14:39 app01.lab.example su[1719]: pam_unix(su-l:session): session opened for user dave(uid=2004) by (uid=0)
+Dec 01 10:14:39 app01.lab.example su[1719]: pam_unix(su-l:session): session closed for user dave
+Dec 01 10:14:58 app01.lab.example sudo[1760]:     root : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/ ; USER=root ; COMMAND=list
+Dec 01 10:14:58 app01.lab.example su[1763]: pam_unix(su-l:session): session opened for user alice(uid=2001) by (uid=0)
+Dec 01 10:14:58 app01.lab.example sudo[1769]:    alice : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status httpd
+Dec 01 10:14:58 app01.lab.example su[1763]: pam_unix(su-l:session): session closed for user alice
+Dec 01 10:14:58 app01.lab.example su[1793]: pam_unix(su-l:session): session opened for user alice(uid=2001) by (uid=0)
+Dec 01 10:14:58 app01.lab.example su[1793]: pam_unix(su-l:session): session closed for user alice
+Dec 01 10:15:21 app01.lab.example su[1834]: pam_unix(su-l:session): session opened for user alice(uid=2001) by (uid=0)
+Dec 01 10:15:21 app01.lab.example su[1834]: pam_unix(su-l:session): session closed for user alice
+Dec 01 10:15:44 app01.lab.example sudo[1874]:     root : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/ ; USER=root ; COMMAND=list
+Dec 01 10:15:44 app01.lab.example su[1876]: pam_unix(su-l:session): session opened for user alice(uid=2001) by (uid=0)
+Dec 01 10:15:44 app01.lab.example sudo[1881]:    alice : PAM account management error: Authentication service cannot retrieve authentication info ; PWD=/home/alice ; USER=root ; COMMAND=list
+Dec 01 10:15:44 app01.lab.example su[1876]: pam_unix(su-l:session): session closed for user alice

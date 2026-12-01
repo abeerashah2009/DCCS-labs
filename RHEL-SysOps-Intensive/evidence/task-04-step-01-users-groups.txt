@@ -1,0 +1,24 @@
+TASK 4 - STEP 1: USERS, GROUPS AND SERVICE ACCOUNT
+2026-12-01T10:13:06+00:00
+===== CREATE GROUPS =====
+
+===== CREATE USERS =====
+
+===== SET USER PASSWORDS =====
+Changing password for user alice.
+passwd: all authentication tokens updated successfully.
+Changing password for user bob.
+passwd: all authentication tokens updated successfully.
+Changing password for user carol.
+passwd: all authentication tokens updated successfully.
+
+===== CREATE DEPLOYMENT SERVICE ACCOUNT =====
+
+===== VERIFY USERS AND GROUPS =====
+uid=2001(alice) gid=2001(alice) groups=2001(alice),3000(webdev)
+uid=2002(bob) gid=2002(bob) groups=2002(bob),3001(auditors)
+uid=2003(carol) gid=2003(carol) groups=2003(carol),3000(webdev)
+webdeploy:x:998:998:Deployment service account:/home/webdeploy:/sbin/nologin
+webdev:x:3000:alice,carol
+auditors:x:3001:bob
+backupops:x:3002:
