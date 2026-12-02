@@ -1,0 +1,32 @@
+===== CIS CONTROLS LAB VALIDATION =====
+PASS      T1 package inventory
+PASS      T1 Nmap SSH open
+PASS      T2 Lynis baseline summary
+PASS      T2 OpenSCAP report
+PASS      T3 UFW active
+PASS      T3 password minimum length
+PASS      T3 weak password rejected
+PASS      T3 Lynis after summary
+PASS      T4 auditd identity rule
+PASS      T4 identity event evidence
+PASS      T4 persistent journald
+PASS      T4 rsyslog evidence
+PASS      T5 Trivy image scan
+PASS      T5 Grype image scan
+DEFERRED  T5 Greenbone/OpenVAS - deferred due to EC2 resources
+PASS      T6 ClamAV EICAR detection
+PASS      T6 Suricata configuration
+PASS      T6 Suricata test alert
+PASS      T7 Docker benchmark
+DEFERRED  T7 kind and kube-bench - deferred due to EC2 resources
+PASS      T8 Restic snapshot
+PASS      T8 Restic integrity
+PASS      T8 restore directory
+PASS      T8 restored evidence matches
+
+===== VALIDATION RESULT =====
+Passed:   22
+Failed:   0
+Deferred: 2
+Total:    24
+RESULT: VALIDATION PASSED WITH DOCUMENTED DEFERRED ITEMS

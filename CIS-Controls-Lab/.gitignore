@@ -1,0 +1,25 @@
+# Private lab evidence and backups
+evidence/
+evidence-repo/
+restore-test/
+
+# Downloaded security content and tools
+scap/
+docker-bench-security/
+reports/
+trivy_*.deb
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
