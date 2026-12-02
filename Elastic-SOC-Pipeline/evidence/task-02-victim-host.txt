@@ -1,0 +1,30 @@
+Task 2 - Deploy victim host and generate auth and audit logs
+Date: 2026-12-02T10:30:08+00:00
+
+VICTIM CONTAINER
+Name: victim | Status: Up 4 minutes
+Image: soc-victim:latest | Network: soc-net
+
+SSH AUTHENTICATION
+Verified analyst login over SSH on 127.0.0.1:2222
+Verified identity: uid=1000(analyst), gid=1000(analyst)
+Authentication session opened and closed successfully.
+
+AUTH LOG
+Dec  2 10:28:10 4c30e75353e4 sshd: pam_unix(sshd:session): session opened for user analyst(uid=1000) by (uid=0)
+Dec  2 10:28:10 4c30e75353e4 sshd: pam_unix(sshd:session): session closed for user analyst
+
+AUDIT EVENT
+Host audit rule:
+-a always,exit -F arch=b64 -S execve -F euid=1000 -F key=soc_lab_exec_test
+
+Verified event:
+type=PROCTITLE msg=audit(12/02/26 10:28:10.331:11870) : proctitle=/usr/bin/touch /tmp/SOC_LAB_SSH_AUDIT_MARKER
+type=CWD msg=audit(12/02/26 10:28:10.331:11870) : cwd=/home/analyst
+type=SYSCALL msg=audit(12/02/26 10:28:10.331:11870) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5e562eb9b6d0 a1=0x5e562eb997d0 a2=0x5e562eb98670 a3=0x8 items=2 ppid=80307 pid=80309 auid=ubuntu uid=ubuntu gid=ubuntu euid=ubuntu suid=ubuntu fsuid=ubuntu egid=ubuntu sgid=ubuntu fsgid=ubuntu tty=(none) ses=11 comm=touch exe=/usr/bin/touch subj=docker-default key=soc_lab_exec_test
+
+AUDIT IMPLEMENTATION NOTE
+Container-local auditd rule loading was blocked by kernel permissions.
+The verified event was collected from the EC2 host kernel audit subsystem.
+The host rule matches euid 1000 and is not exclusive to the victim container.
+Only the verified container event is retained in the project audit log.

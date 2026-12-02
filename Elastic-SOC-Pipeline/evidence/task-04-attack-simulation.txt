@@ -1,0 +1,38 @@
+TASK 4 - ATTACK SIMULATION
+2026-12-02T11:23:14+00:00
+
+Reconnaissance:
+Nmap confirmed SSH open on 127.0.0.1:2222
+
+Hydra:
+SSH brute-force simulation completed.
+Valid lowpriv credential found.
+
+Privilege escalation:
+sudo id returned root.
+Read access to /etc/shadow tested.
+Created /etc/sudoers.d/lowpriv.
+
+Elasticsearch authentication counts:
+[
+  {
+    "key": "failure",
+    "doc_count": 6
+  },
+  {
+    "key": "success",
+    "doc_count": 1
+  }
+]
+
+Privilege escalation log events:
+Dec  2 11:21:03 7d2ae790e860 sudo:  analyst : PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/tee /etc/sudoers.d/lowpriv
+Dec  2 11:21:03 7d2ae790e860 sudo:  analyst : PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/chmod 440 /etc/sudoers.d/lowpriv
+Dec  2 11:20:50 7d2ae790e860 sshd[113]: pam_unix(sshd:session): session closed for user lowpriv
+Dec  2 11:20:50 7d2ae790e860 sshd[113]: Accepted password for lowpriv from 172.19.0.1 port 40566 ssh2
+Dec  2 11:20:48 7d2ae790e860 sshd[115]: Failed password for lowpriv from 172.19.0.1 port 40580 ssh2
+Dec  2 11:20:49 7d2ae790e860 sshd[114]: Failed password for lowpriv from 172.19.0.1 port 40576 ssh2
+Dec  2 11:20:49 7d2ae790e860 sshd[113]: Failed password for lowpriv from 172.19.0.1 port 40566 ssh2
+Dec  2 11:20:49 7d2ae790e860 sshd[116]: Failed password for lowpriv from 172.19.0.1 port 40582 ssh2
+Dec  2 11:20:52 7d2ae790e860 sshd[115]: Failed password for lowpriv from 172.19.0.1 port 40580 ssh2
+Dec  2 11:20:52 7d2ae790e860 sshd[114]: Failed password for lowpriv from 172.19.0.1 port 40576 ssh2

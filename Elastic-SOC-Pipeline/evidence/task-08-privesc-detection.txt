@@ -1,0 +1,37 @@
+TASK 8 - PRIVILEGE ESCALATION DETECTION RULE
+
+1. Rule creation
+   Rule ID: lab-sudoers-change
+   Name: Modification of sudoers.d Files (Lab)
+   Type: query
+   Language: kuery
+   Index: soc-logs-*
+   Severity: medium
+   Risk score: 47
+   Interval: 5m
+   Lookback: now-6h
+   Enabled: true
+
+2. Query
+   event.module : "auditd" and event.original : "*sudoers_change*"
+
+3. Rule execution
+   Kibana execution status: succeeded
+   Matching alert count: 0
+
+4. Auditd limitation
+   Elasticsearch has no auditd.log.key field.
+   The indexed auditd records contain event.original.
+   The only discovered audit key is soc_lab_exec_test.
+   No sudoers_change audit event was generated.
+
+5. Re-trigger attempt
+   SSH sudo command failed because a terminal/password
+   was required.
+   The lowpriv2 file was not created.
+   Existing lowpriv sudoers file remains present.
+
+6. Result
+   Detection rule successfully created and executed.
+   Privilege-escalation alert generation was not verified
+   because the required auditd event was unavailable.

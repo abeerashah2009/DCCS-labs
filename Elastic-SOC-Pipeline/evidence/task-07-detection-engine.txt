@@ -1,0 +1,31 @@
+TASK 7 - KIBANA DETECTION ENGINE RULE
+
+1. Detection Engine initialisation
+   API response: acknowledged = true
+
+2. Rule creation
+   Rule ID: lab-ssh-bruteforce-eql
+   Name: SSH Brute Force Followed by Success (Lab)
+   Type: EQL
+   Severity: high
+   Risk score: 73
+   Interval: 5m
+   Lookback: now-30m
+   Enabled: true
+
+3. Fresh attack simulation
+   Hydra generated fresh SSH login attempts against lowpriv.
+   Valid test account was confirmed.
+   Rule execution status: succeeded
+   Execution message: Rule execution completed successfully
+
+4. Alert verification
+   Index: .alerts-security.alerts-default
+   Matching alert count: 10
+   Alert rule name: SSH Brute Force Followed by Success (Lab)
+   Severity: high
+   Sample alert timestamp: 2026-12-02T11:29:32.291Z
+
+5. Result
+   Detection Engine rule successfully created, executed,
+   and generated alerts in Elasticsearch.

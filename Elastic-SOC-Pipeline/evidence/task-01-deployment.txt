@@ -1,0 +1,35 @@
+Task 1 - Deploy the Elasticsearch and Kibana stack
+Date: 2026-12-02T10:22:36+00:00
+Elasticsearch version:
+8.14.3
+Cluster name:
+soc-lab
+Kibana API status:
+available
+Elasticsearch health:
+{
+  "cluster_name": "soc-lab",
+  "status": "green",
+  "timed_out": false,
+  "number_of_nodes": 1,
+  "number_of_data_nodes": 1,
+  "active_primary_shards": 30,
+  "active_shards": 30,
+  "relocating_shards": 0,
+  "initializing_shards": 0,
+  "unassigned_shards": 0,
+  "delayed_unassigned_shards": 0,
+  "number_of_pending_tasks": 0,
+  "number_of_in_flight_fetch": 0,
+  "task_max_waiting_in_queue_millis": 0,
+  "active_shards_percent_as_number": 100.0
+}
+Basic license:
+{
+  "type": "basic",
+  "status": "active"
+}
+Container status:
+NAME      IMAGE                                                  COMMAND                  SERVICE         CREATED              STATUS                        PORTS
+es01      docker.elastic.co/elasticsearch/elasticsearch:8.14.3   "/bin/tini -- /usr/l…"   elasticsearch   4 minutes ago        Up 4 minutes (healthy)        127.0.0.1:9200->9200/tcp, 9300/tcp
+kib01     docker.elastic.co/kibana/kibana:8.14.3                 "/bin/tini -- /usr/l…"   kibana          About a minute ago   Up About a minute (healthy)   127.0.0.1:5601->5601/tcp

@@ -1,0 +1,16 @@
+TASK 3 - FILEBEAT AND LOGSTASH INGESTION PIPELINE
+2026-12-02T11:19:53+00:00
+
+Logstash and Filebeat:
+NAMES      STATUS
+logstash   Up 6 minutes
+filebeat   Up 36 minutes
+
+Logstash pipeline validation: Configuration OK
+Beats input: 5044
+
+Fresh SSH authentication events:
+Dec  2 11:14:10 7d2ae790e860 sshd[107]: Failed password for analyst from 172.19.0.1 port 44624 ssh2	Failed	failure	analyst	172.19.0.1	44624	107
+Dec  2 11:14:08 7d2ae790e860 sshd[94]: Accepted password for analyst from 172.19.0.1 port 44622 ssh2	Accepted	success	analyst	172.19.0.1	44622	94
+Dec  2 11:04:28 7d2ae790e860 sshd[79]: Accepted password for analyst from 172.19.0.1 port 43276 ssh2
+Dec  2 11:04:30 7d2ae790e860 sshd[92]: Failed password for analyst from 172.19.0.1 port 43284 ssh2

@@ -1,0 +1,16 @@
+filebeat.modules:
+  - module: system
+    auth:
+      enabled: true
+      var.paths: ["/hostlogs/auth.log"]
+    syslog:
+      enabled: false
+  - module: auditd
+    log:
+      enabled: true
+      var.paths: ["/hostlogs/audit/audit.log"]
+
+output.logstash:
+  hosts: ["logstash:5044"]
+
+logging.level: info

@@ -1,0 +1,45 @@
+TASK 5 - QUERY DSL AND ES|QL HUNT
+2026-12-02T11:25:06+00:00
+
+QUERY DSL - failed logins per source IP:
+[
+  {
+    "key": "172.19.0.1",
+    "doc_count": 8,
+    "by_user": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "lowpriv",
+          "doc_count": 6
+        },
+        {
+          "key": "analyst",
+          "doc_count": 2
+        }
+      ]
+    }
+  }
+]
+
+ES|QL - failures by source and user:
+     fails     |   source.ip   |   user.name
+---------------+---------------+---------------
+6              |172.19.0.1     |lowpriv
+3              |null           |null
+2              |172.19.0.1     |analyst
+
+Successful login pivot:
+{
+  "time": "2026-12-02T11:20:51.310Z",
+  "user": "lowpriv",
+  "src": "172.19.0.1",
+  "action": "Accepted"
+}
+
+Verification - outcome counts:
+       c       | event.outcome
+---------------+---------------
+6              |failure
+1              |success
