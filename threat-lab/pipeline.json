@@ -1,0 +1,95 @@
+{
+  "description": "Parse SSH auth.log lines into ECS-like fields",
+  "processors": [
+    {
+      "grok": {
+        "field": "message",
+        "patterns": [
+          "%{SYSLOGTIMESTAMP:_tmp.ts} %{HOSTNAME:host.name} sshd\\[%{NUMBER:process.pid}\\]: %{WORD:event.outcome_raw} %{WORD:ssh.method} for %{DATA:user.name} from %{IP:source.ip} port %{NUMBER:source.port} ssh2(?:: %{GREEDYDATA:ssh.key})?",
+          "%{SYSLOGTIMESTAMP:_tmp.ts} %{HOSTNAME:host.name} sshd\\[%{NUMBER:process.pid}\\]: %{WORD:event.outcome_raw} %{WORD:ssh.method} for invalid user %{DATA:user.name} from %{IP:source.ip} port %{NUMBER:source.port} ssh2"
+        ]
+      }
+    },
+    {
+      "set": {
+        "field": "_tmp.date",
+        "value": "2024-{{{_tmp.ts}}}"
+      }
+    },
+    {
+      "date": {
+        "field": "_tmp.date",
+        "target_field": "@timestamp",
+        "formats": [
+          "yyyy-MMM  d HH:mm:ss",
+          "yyyy-MMM d HH:mm:ss"
+        ],
+        "timezone": "UTC",
+        "locale": "en"
+      }
+    },
+    {
+      "set": {
+        "field": "event.category",
+        "value": "authentication"
+      }
+    },
+    {
+      "set": {
+        "field": "event.outcome",
+        "value": "success",
+        "if": "ctx.event?.outcome_raw == 'Accepted'"
+      }
+    },
+    {
+      "set": {
+        "field": "event.outcome",
+        "value": "failure",
+        "if": "ctx.event?.outcome_raw == 'Failed'"
+      }
+    },
+    {
+      "set": {
+        "field": "event.action",
+        "value": "ssh_login"
+      }
+    },
+    {
+      "convert": {
+        "field": "source.port",
+        "type": "integer",
+        "ignore_missing": true
+      }
+    },
+    {
+      "convert": {
+        "field": "process.pid",
+        "type": "integer",
+        "ignore_missing": true
+      }
+    },
+    {
+      "fingerprint": {
+        "fields": [
+          "@timestamp",
+          "host.name",
+          "source.ip",
+          "user.name",
+          "event.outcome",
+          "source.port"
+        ],
+        "target_field": "_id",
+        "method": "SHA-256"
+      }
+    },
+    {
+      "remove": {
+        "field": [
+          "_tmp",
+          "event.outcome_raw"
+        ],
+        "ignore_missing": true
+      }
+    }
+  ]
+}

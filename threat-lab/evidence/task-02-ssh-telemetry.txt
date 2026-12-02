@@ -1,0 +1,24 @@
+TASK 2 - SSH BRUTE-FORCE AND LATERAL MOVEMENT TELEMETRY
+
+Victim containers:
+victim1 - Up About a minute
+victim2 - Up 2 minutes
+
+Generated auth.log line count:
+85
+Failed password count:
+60
+Accepted login count:
+25
+
+Attacker success event:
+May  2 01:44:18 web01 sshd[3100]: Accepted password for root from 203.0.113.47 port 51999 ssh2
+
+Lateral movement events:
+May  2 01:44:36 db01 sshd[4200]: Accepted publickey for root from 10.10.5.21 port 52010 ssh2: RSA SHA256:abc123
+May  2 01:45:01 app01 sshd[4300]: Accepted password for root from 10.10.5.30 port 52044 ssh2
+
+Hydra test: see task-02-hydra.txt
+
+NOTE: auth.log is deterministic synthetic telemetry; Hydra separately verified live SSH authentication against victim1.
+RESULT: TASK 2 VERIFIED

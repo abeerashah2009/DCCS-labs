@@ -1,0 +1,88 @@
+{
+  "description": "Parse synthetic auditd EXECVE events",
+  "processors": [
+    {
+      "grok": {
+        "field": "message",
+        "patterns": [
+          "type=%{WORD:audit.type} msg=audit\\(%{NUMBER:audit.epoch}:%{NUMBER:audit.serial}\\): argc=%{NUMBER:process.args_count} %{GREEDYDATA:audit.args_raw}"
+        ]
+      }
+    },
+    {
+      "kv": {
+        "field": "audit.args_raw",
+        "field_split": " ",
+        "value_split": "=",
+        "target_field": "audit.exec"
+      }
+    },
+    {
+      "gsub": {
+        "field": "audit.exec.a0",
+        "pattern": "\"",
+        "replacement": ""
+      }
+    },
+    {
+      "gsub": {
+        "field": "audit.exec.a1",
+        "pattern": "\"",
+        "replacement": ""
+      }
+    },
+    {
+      "date": {
+        "field": "audit.epoch",
+        "formats": [
+          "UNIX"
+        ],
+        "target_field": "@timestamp"
+      }
+    },
+    {
+      "set": {
+        "field": "event.category",
+        "value": "process"
+      }
+    },
+    {
+      "set": {
+        "field": "event.type",
+        "value": "start"
+      }
+    },
+    {
+      "set": {
+        "field": "host.name",
+        "value": "web01"
+      }
+    },
+    {
+      "set": {
+        "field": "user.name",
+        "value": "root"
+      }
+    },
+    {
+      "set": {
+        "field": "event.action",
+        "value": "process_execution"
+      }
+    },
+    {
+      "set": {
+        "field": "process.name",
+        "value": "{{{audit.exec.a0}}}"
+      }
+    },
+    {
+      "remove": {
+        "field": [
+          "audit.epoch",
+          "audit.args_raw"
+        ]
+      }
+    }
+  ]
+}

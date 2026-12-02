@@ -1,0 +1,25 @@
+TASK 7 - ES|QL AND PYTHON HUNT
+================================
+
+Step 7.1 - Failed logins by host
+host.name: web01
+fails: 60
+distinct attackers: 1
+
+Step 7.2 - Successful root login timeline
+2024-05-02T01:44:18.000Z | web01 | 203.0.113.47
+2024-05-02T01:44:36.000Z | db01  | 10.10.5.21
+2024-05-02T01:45:01.000Z | app01 | 10.10.5.30
+
+Step 7.3 - Python hunt
+Official Elasticsearch Python client: 8.13.0
+Index: ssh-auth-2024.05
+Aggregation: source.ip, failure count, success count
+
+ALERT: brute-force compromise from 203.0.113.47 (60 fails, 1 success)
+hunt complete: 1 alert(s)
+
+Alert verification:
+1
+
+Result: PASS

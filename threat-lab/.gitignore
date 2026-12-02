@@ -1,0 +1,10 @@
+.env
+data/
+*.log
+__pycache__/
+.venv/
+pw.txt
+auditd-bulk.ndjson
+
+# Include only the synthetic auditd source log.
+!auditd/exec.log

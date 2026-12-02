@@ -1,0 +1,3 @@
+{
+  "query": "sequence by host.name with maxspan=5m [authentication where event.outcome == \"success\" and user.name == \"root\" and host.name == \"web01\"] [process where event.category == \"process\" and event.type == \"start\" and process.name in (\"nmap\", \"curl\", \"wget\")]"
+}

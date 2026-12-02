@@ -1,0 +1,20 @@
+TASK 4 - LOGSTASH INGESTION
+
+Index: ssh-auth-2024.05
+Index health: green
+Total documents ingested: 85
+Failed SSH authentication events: 60
+Successful SSH authentication events: 25
+
+Index template:
+- Pattern: ssh-auth-*
+- Default pipeline: ssh-auth
+- Timestamp and ECS-style field mappings configured
+
+Verification:
+- Elasticsearch _count returned 85.
+- Outcome aggregation returned failure=60 and success=25.
+- Sample document contained parsed timestamp, host.name,
+  user.name, source.ip and event.outcome fields.
+
+Result: SUCCESS

@@ -1,0 +1,17 @@
+CHALLENGE EXTENSION - SYNTHETIC AUDITD CROSS-INDEX HUNT
+=======================================================
+
+Auditd source: synthetic EXECVE telemetry (not live host auditd collection)
+
+Auditd index count:
+3
+
+Cross-index EQL matched sequence:
+ssh-auth-2024.05	2024-05-02T01:44:18.000Z	web01	root	success
+auditd-2024.05	2024-05-02T01:45:00.123Z	web01	root	nmap
+
+Python detection:
+ALERT: brute-force compromise from 203.0.113.47 (60 fails, 1 success)
+Brute-force hunt complete: 1 alert(s)
+ALERT: SSH root login followed by suspicious execution on web01: nmap at 2024-05-02T01:45:00.123Z
+Cross-index hunt complete: 1 sequence(s)

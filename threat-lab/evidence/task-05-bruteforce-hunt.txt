@@ -1,0 +1,35 @@
+===== STEP 5.1: TOP FAILED-LOGIN SOURCE IPS =====
+{
+  "ip": "203.0.113.47",
+  "fails": 60,
+  "distinct_users": 3,
+  "first": "2024-05-02T01:42:00.000Z",
+  "last": "2024-05-02T01:44:16.000Z"
+}
+
+===== STEP 5.2: ATTACKER IP SUCCESSFUL LOGIN =====
+{
+  "@timestamp": "2024-05-02T01:44:18.000Z",
+  "host": {
+    "name": "web01"
+  },
+  "source": {
+    "ip": "203.0.113.47"
+  },
+  "event": {
+    "outcome": "success"
+  },
+  "user": {
+    "name": "root"
+  }
+}
+
+===== STEP 5.3: BUCKET SELECTOR DETECTION =====
+{
+  "ip": "203.0.113.47",
+  "fails": 60,
+  "success": 1
+}
+
+===== FINAL VERIFICATION =====
+1

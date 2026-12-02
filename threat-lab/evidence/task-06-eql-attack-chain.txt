@@ -1,0 +1,68 @@
+===== STEP 6.1: FAILURES THEN SUCCESS =====
+{
+  "join": [
+    "203.0.113.47"
+  ],
+  "events": [
+    {
+      "ts": "2024-05-02T01:44:14.000Z",
+      "outcome": "failure",
+      "user": "admin"
+    },
+    {
+      "ts": "2024-05-02T01:44:16.000Z",
+      "outcome": "failure",
+      "user": "oracle"
+    },
+    {
+      "ts": "2024-05-02T01:44:18.000Z",
+      "outcome": "success",
+      "user": "root"
+    }
+  ]
+}
+
+===== STEP 6.2: LATERAL MOVEMENT =====
+{
+  "user": [
+    "root"
+  ],
+  "hops": [
+    {
+      "host": "web01",
+      "src": "203.0.113.47",
+      "ts": "2024-05-02T01:44:18.000Z"
+    },
+    {
+      "host": "db01",
+      "src": "10.10.5.21",
+      "ts": "2024-05-02T01:44:36.000Z"
+    }
+  ]
+}
+
+===== STEP 6.3: FULL KILL CHAIN =====
+{
+  "ts": "2024-05-02T01:44:16.000Z",
+  "host": "web01",
+  "user": "oracle",
+  "src": "203.0.113.47",
+  "outcome": "failure"
+}
+{
+  "ts": "2024-05-02T01:44:18.000Z",
+  "host": "web01",
+  "user": "root",
+  "src": "203.0.113.47",
+  "outcome": "success"
+}
+{
+  "ts": "2024-05-02T01:44:36.000Z",
+  "host": "db01",
+  "user": "root",
+  "src": "10.10.5.21",
+  "outcome": "success"
+}
+
+===== VERIFICATION =====
+1

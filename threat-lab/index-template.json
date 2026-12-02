@@ -1,0 +1,32 @@
+{
+  "index_patterns": ["ssh-auth-*"],
+  "template": {
+    "settings": {
+      "number_of_replicas": 0,
+      "index.default_pipeline": "ssh-auth"
+    },
+    "mappings": {
+      "properties": {
+        "@timestamp": {"type": "date"},
+        "host": {"properties": {"name": {"type": "keyword"}}},
+        "user": {"properties": {"name": {"type": "keyword"}}},
+        "source": {
+          "properties": {
+            "ip": {"type": "ip"},
+            "port": {"type": "integer"}
+          }
+        },
+        "event": {
+          "properties": {
+            "category": {"type": "keyword"},
+            "action": {"type": "keyword"},
+            "outcome": {"type": "keyword"}
+          }
+        },
+        "ssh": {"properties": {"method": {"type": "keyword"}}},
+        "process": {"properties": {"pid": {"type": "integer"}}},
+        "message": {"type": "text"}
+      }
+    }
+  }
+}

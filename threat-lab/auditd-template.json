@@ -1,0 +1,25 @@
+{
+  "index_patterns": ["auditd-*"],
+  "template": {
+    "settings": {
+      "number_of_replicas": 0,
+      "index.default_pipeline": "auditd-exec"
+    },
+    "mappings": {
+      "properties": {
+        "@timestamp": {"type": "date"},
+        "message": {"type": "text"},
+        "host.name": {"type": "keyword"},
+        "user.name": {"type": "keyword"},
+        "process.name": {"type": "keyword"},
+        "process.args_count": {"type": "integer"},
+        "event.category": {"type": "keyword"},
+        "event.type": {"type": "keyword"},
+        "event.action": {"type": "keyword"},
+        "audit.type": {"type": "keyword"},
+        "audit.serial": {"type": "keyword"},
+        "audit.exec": {"type": "object"}
+      }
+    }
+  }
+}

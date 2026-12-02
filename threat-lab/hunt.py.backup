@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+import os
+from elasticsearch import Elasticsearch
+
+es = Elasticsearch(
+    "http://localhost:9200",
+    basic_auth=("elastic", os.environ["ELASTIC_PASSWORD"]),
+)
+
+INDEX = "ssh-auth-2024.05"
+
+agg = {
+    "size": 0,
+    "aggs": {
+        "by_ip": {
+            "terms": {"field": "source.ip", "size": 50},
+            "aggs": {
+                "fails": {"filter": {"term": {"event.outcome": "failure"}}},
+                "success": {"filter": {"term": {"event.outcome": "success"}}}
+            }
+        }
+    }
+}
+
+resp = es.search(index=INDEX, body=agg)
+alerts = 0
+
+for b in resp["aggregations"]["by_ip"]["buckets"]:
+    ip = b["key"]
+    fails = b["fails"]["doc_count"]
+    success = b["success"]["doc_count"]
+
+    if fails > 20 and success >= 1:
+        print(f"ALERT: brute-force compromise from {ip} ({fails} fails, {success} success)")
+        alerts += 1
+
+print(f"hunt complete: {alerts} alert(s)")

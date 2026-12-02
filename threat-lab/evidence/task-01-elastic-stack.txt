@@ -1,0 +1,37 @@
+TASK 1 - DEPLOY A SECURED SINGLE-NODE ELASTIC STACK
+
+1. Elasticsearch
+   Image: docker.elastic.co/elasticsearch/elasticsearch:8.13.4
+   Version: 8.13.4
+   Lucene: 9.10.0
+   Cluster name: threat-hunting-cluster
+   Cluster health: green
+   Nodes: 1
+   Container: es01
+   Container status: Up (healthy)
+
+2. Security
+   X-Pack security: enabled
+   Unauthenticated HTTP status: 401
+   Authenticated Elasticsearch API access: successful
+
+3. Kibana
+   Image: docker.elastic.co/kibana/kibana:8.13.4
+   Container: kibana
+   Container status: Up
+   API status: available
+   Elasticsearch connection: successful
+
+4. Docker
+   Network: huntnet
+   Elasticsearch port: 9200
+   Kibana port: 5601
+
+5. Configuration note
+   The existing working stack uses cluster name
+   threat-hunting-cluster instead of hunt-lab.
+   Kibana connects using an Elasticsearch service token
+   instead of the kibana_system password method.
+   Both services passed operational and security checks.
+
+RESULT: TASK 1 VERIFIED

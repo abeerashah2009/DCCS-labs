@@ -1,0 +1,4 @@
+# Hydra v9.5 run at 2026-12-02 15:10:47 on 172.18.0.4 ssh (hydra -l linuxserver -P pw.txt -t 1 -f -s 2222 -o evidence/task-02-hydra.txt ssh://172.18.0.4)
+[2222][ssh] host: 172.18.0.4   login: linuxserver   password: [REDACTED]
+# Hydra v9.5 run at 2026-12-02 15:10:53 on 172.18.0.4 ssh (hydra -l linuxserver -P pw.txt -t 1 -f -s 2222 -o evidence/task-02-hydra.txt ssh://172.18.0.4)
+[2222][ssh] host: 172.18.0.4   login: linuxserver   password: [REDACTED]

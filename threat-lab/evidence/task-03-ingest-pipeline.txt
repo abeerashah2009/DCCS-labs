@@ -1,0 +1,29 @@
+TASK 3 - ELASTICSEARCH SSH AUTH INGEST PIPELINE
+Pipeline: ssh-auth
+Elasticsearch: 8.13.4
+
+Pipeline registration:
+[
+  "ssh-auth"
+]
+
+Simulation results:
+{
+  "timestamp": "2024-05-02T01:30:11.000Z",
+  "host": "web01",
+  "user": "root",
+  "source_ip": "203.0.113.47",
+  "outcome": "success",
+  "method": "password"
+}
+{
+  "timestamp": "2024-05-02T01:28:03.000Z",
+  "host": "web01",
+  "user": "admin",
+  "source_ip": "203.0.113.47",
+  "outcome": "failure",
+  "method": "password"
+}
+
+Simulation errors:
+false

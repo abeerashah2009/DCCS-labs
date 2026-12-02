@@ -1,0 +1,6 @@
+{
+  "docs": [
+    {"_source": {"message": "May  2 01:30:11 web01 sshd[3100]: Accepted password for root from 203.0.113.47 port 51999 ssh2"}},
+    {"_source": {"message": "May  2 01:28:03 web01 sshd[2500]: Failed password for admin from 203.0.113.47 port 44122 ssh2"}}
+  ]
+}
