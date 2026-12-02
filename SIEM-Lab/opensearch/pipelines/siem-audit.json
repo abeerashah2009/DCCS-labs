@@ -1,0 +1,15 @@
+{
+  "description":"Enrich auditd events with SIEM schema",
+  "processors":[
+    {"set":{"field":"log_type","value":"audit"}},
+    {"set":{"field":"event.kind","value":"event"}},
+    {"set":{"if":"ctx.auditd != null && ctx.auditd.data != null && ctx.auditd.data.key != null","field":"event.action","value":"{{ auditd.data.key }}"}},
+    {"set":{"if":"ctx.event != null && ctx.event.action == 'privilege_escalation'","field":"event.category","value":"iam"}},
+    {"set":{"if":"ctx.event != null && ctx.event.action == 'identity'","field":"event.category","value":"iam"}},
+    {"set":{"if":"ctx.event != null && ctx.event.action == 'root_cmd'","field":"event.category","value":"process"}}
+  ],
+  "on_failure":[
+    {"set":{"field":"event.outcome","value":"parse_error"}},
+    {"set":{"field":"error.message","value":"{{ _ingest.on_failure_message }}"}}
+  ]
+}

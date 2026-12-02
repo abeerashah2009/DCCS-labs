@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+OSC="${SCRIPT_DIR}/oscurl"
+
+echo "=== Document counts per source ==="
+"$OSC" GET '_cat/indices/siem-*?h=index,docs.count&s=index' 2>/dev/null
+
+echo
+echo "=== Parse-error rate per index ==="
+for idx in siem-auth siem-network siem-audit; do
+  total=$("$OSC" GET "${idx}-*/_count" 2>/dev/null | jq -r '.count // 0')
+  errs=$("$OSC" GET "${idx}-*/_count" -d '{"query":{"term":{"event.outcome":"parse_error"}}}' 2>/dev/null | jq -r '.count // 0')
+  echo "${idx}: ${errs} parse errors out of ${total}"
+done
+
+echo
+echo "=== Docs missing @timestamp ==="
+"$OSC" GET 'siem-*/_count' -d '{"query":{"bool":{"must_not":{"exists":{"field":"@timestamp"}}}}}' 2>/dev/null | jq -r '.count'
+
+echo
+echo "=== Type of source.ip across siem-* (should be ip) ==="
+"$OSC" GET 'siem-*/_mapping/field/source.ip' 2>/dev/null |
+jq -r 'to_entries[] | select(.value.mappings["source.ip"]) | "\(.key): \(.value.mappings["source.ip"].mapping.ip.type)"' | sort -u

@@ -1,0 +1,181 @@
+{
+  "description": "Normalise Cisco ASA firewall and switch interface events",
+  "processors": [
+    {
+      "set": {
+        "field": "log_type",
+        "value": "firewall"
+      }
+    },
+    {
+      "set": {
+        "field": "event.kind",
+        "value": "event"
+      }
+    },
+    {
+      "set": {
+        "field": "event.category",
+        "value": "network"
+      }
+    },
+    {
+      "grok": {
+        "field": "message",
+        "patterns": [
+          ".*ASA-(?<severity>[0-9]+)-(?<code>[0-9]+): Built (?<direction>[A-Za-z]+) (?<transport>[A-Za-z]+) connection [0-9]+ for (?<source_zone>[^:]+):(?<src>[0-9.]+)/(?<src_port>[0-9]+) to (?<dest_zone>[^:]+):(?<dst>[0-9.]+)/(?<dst_port>[0-9]+)",
+          ".*LINK-(?<link_code>[0-9]+)-UPDOWN: Interface (?<link_iface>[^,]+), changed state to (?<link_state>[A-Za-z]+)"
+        ]
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.severity != null",
+        "field": "severity",
+        "target_field": "asa.severity"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.code != null",
+        "field": "code",
+        "target_field": "asa.code"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.direction != null",
+        "field": "direction",
+        "target_field": "network.direction"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.transport != null",
+        "field": "transport",
+        "target_field": "network.transport"
+      }
+    },
+    {
+      "lowercase": {
+        "field": "network.transport",
+        "ignore_missing": true
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.source_zone != null",
+        "field": "source_zone",
+        "target_field": "source.zone"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.src != null",
+        "field": "src",
+        "target_field": "source.ip"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.src_port != null",
+        "field": "src_port",
+        "target_field": "source.port"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.dest_zone != null",
+        "field": "dest_zone",
+        "target_field": "destination.zone"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.dst != null",
+        "field": "dst",
+        "target_field": "destination.ip"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.dst_port != null",
+        "field": "dst_port",
+        "target_field": "destination.port"
+      }
+    },
+    {
+      "convert": {
+        "field": "source.port",
+        "type": "long",
+        "ignore_missing": true
+      }
+    },
+    {
+      "convert": {
+        "field": "destination.port",
+        "type": "long",
+        "ignore_missing": true
+      }
+    },
+    {
+      "set": {
+        "if": "ctx.asa != null && ctx.asa.code == '302013'",
+        "field": "event.action",
+        "value": "connection-built"
+      }
+    },
+    {
+      "set": {
+        "if": "ctx.asa != null && ctx.asa.code == '302013'",
+        "field": "event.outcome",
+        "value": "allow"
+      }
+    },
+    {
+      "rename": {
+        "if": "ctx.link_iface != null",
+        "field": "link_iface",
+        "target_field": "network.interface.name"
+      }
+    },
+    {
+      "set": {
+        "if": "ctx.link_state != null",
+        "field": "event.action",
+        "value": "link-state-change"
+      }
+    },
+    {
+      "set": {
+        "if": "ctx.link_state != null",
+        "field": "event.outcome",
+        "value": "{{link_state}}"
+      }
+    },
+    {
+      "remove": {
+        "field": [
+          "link_code",
+          "link_state",
+          "error"
+        ],
+        "ignore_missing": true
+      }
+    }
+  ],
+  "on_failure": [
+    {
+      "set": {
+        "field": "event.outcome",
+        "value": "parse_error"
+      }
+    },
+    {
+      "set": {
+        "field": "error.message",
+        "value": "{{ _ingest.on_failure_message }}"
+      }
+    }
+  ]
+}

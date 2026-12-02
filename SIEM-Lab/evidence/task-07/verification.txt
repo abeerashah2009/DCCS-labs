@@ -1,0 +1,32 @@
+Task 7 - Data Quality and Parser Repair
+
+1. Firewall and switch events:
+   - Cisco ASA firewall events parsed successfully.
+   - Switch interface events parsed successfully.
+   - Switch interface name extracted.
+   - Link state extracted.
+   - Event action: link-state-change.
+
+2. Historical repair:
+   - Documents updated: 11
+   - Version conflicts: 0
+   - Failures: 0
+
+3. Fresh event verification:
+   - Two fresh switch events sent.
+   - Both events indexed and parsed.
+   - Network parse errors: 0.
+
+4. Data quality:
+   - Network documents: 29
+   - Network parse errors: 0
+   - Audit parse errors: 0
+   - Documents missing @timestamp: 0
+   - source.ip mapping: ip
+
+5. Services:
+   - Filebeat: active
+   - OpenSearch: running
+
+Note:
+The auth index still reports parse errors. This remains a separate parser/data-quality issue and is not represented as fixed by the firewall/switch repair.

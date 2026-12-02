@@ -1,0 +1,10 @@
+{
+  "description": "Least-privilege role for log shippers: create and append to siem-* only",
+  "cluster_permissions": ["cluster_monitor", "cluster_composite_ops"],
+  "index_permissions": [
+    {
+      "index_patterns": ["siem-*"],
+      "allowed_actions": ["create_index", "index", "indices:admin/auto_create"]
+    }
+  ]
+}

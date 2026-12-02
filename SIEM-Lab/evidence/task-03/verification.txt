@@ -1,0 +1,18 @@
+TASK 3 - Syslog Collector and Baseline Activity
+===== RSYSLOG =====
+active
+===== PORT 514 =====
+udp   UNCONN 0      0            0.0.0.0:514        0.0.0.0:*    users:(("rsyslogd",pid=65739,fd=6))
+udp   UNCONN 0      0               [::]:514           [::]:*    users:(("rsyslogd",pid=65739,fd=7))
+tcp   LISTEN 0      25           0.0.0.0:514        0.0.0.0:*    users:(("rsyslogd",pid=65739,fd=8))
+tcp   LISTEN 0      25              [::]:514           [::]:*    users:(("rsyslogd",pid=65739,fd=9))
+===== REMOTE LOG FILES =====
+total 8
+-rw-r----- 1 syslog adm 2374 Dec  2 07:39 fw-edge-01.log
+-rw-r----- 1 syslog adm 1443 Dec  2 07:47 sw-core-01.log
+===== FIREWALL SAMPLE =====
+2026-12-02T07:09:54+00:00 fw-edge-01 netdev: %ASA-6-302013: Built inbound TCP connection 1001 for outside:203.0.113.1/54321 to inside:10.10.0.5/443
+2026-12-02T07:09:56+00:00 fw-edge-01 netdev: %ASA-6-302013: Built inbound TCP connection 1002 for outside:203.0.113.2/54322 to inside:10.10.0.5/443
+===== SWITCH SAMPLE =====
+2026-12-02T07:10:06+00:00 sw-core-01 netdev: %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to up
+2026-12-02T07:10:09+00:00 sw-core-01 netdev: %LINK-3-UPDOWN: Interface GigabitEthernet0/2, changed state to up

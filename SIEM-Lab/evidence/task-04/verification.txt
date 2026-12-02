@@ -1,0 +1,24 @@
+TASK 4 - Kernel Audit Trail
+===== AUDITD SERVICE =====
+active
+===== ACTIVE AUDIT RULES =====
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/sudoers -p wa -k privilege_escalation
+-w /etc/sudoers.d -p wa -k privilege_escalation
+-w /etc/ssh/sshd_config -p wa -k sshd_config
+-a always,exit -F arch=b64 -S execve -F euid=0 -F key=root_cmd
+===== AUDIT LOG =====
+-rw-r----- 1 root adm 3.6M Dec  2 07:56 /var/log/audit/audit.log
+===== AUDIT STATUS =====
+enabled 1
+failure 1
+pid 11980
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked

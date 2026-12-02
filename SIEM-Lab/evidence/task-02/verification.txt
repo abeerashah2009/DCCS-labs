@@ -1,0 +1,219 @@
+TASK 2 - Data Model, Retention and Least Privilege
+===== INDEX TEMPLATE =====
+{
+  "index_templates": [
+    {
+      "name": "siem-logs",
+      "index_template": {
+        "index_patterns": [
+          "siem-*"
+        ],
+        "template": {
+          "settings": {
+            "index": {
+              "mapping": {
+                "total_fields": {
+                  "limit": "2000"
+                }
+              },
+              "refresh_interval": "5s",
+              "number_of_shards": "1",
+              "number_of_replicas": "0"
+            }
+          },
+          "mappings": {
+            "dynamic_templates": [
+              {
+                "strings_as_keyword": {
+                  "mapping": {
+                    "ignore_above": 1024,
+                    "type": "keyword"
+                  },
+                  "match_mapping_type": "string"
+                }
+              }
+            ],
+            "properties": {
+              "log_type": {
+                "type": "keyword"
+              },
+              "process": {
+                "properties": {
+                  "name": {
+                    "type": "keyword"
+                  },
+                  "pid": {
+                    "type": "long"
+                  },
+                  "command_line": {
+                    "type": "keyword"
+                  }
+                }
+              },
+              "@timestamp": {
+                "type": "date"
+              },
+              "destination": {
+                "properties": {
+                  "port": {
+                    "type": "long"
+                  },
+                  "ip": {
+                    "type": "ip"
+                  }
+                }
+              },
+              "source": {
+                "properties": {
+                  "port": {
+                    "type": "long"
+                  },
+                  "ip": {
+                    "type": "ip"
+                  }
+                }
+              },
+              "message": {
+                "type": "text"
+              },
+              "syslog_message": {
+                "type": "text"
+              },
+              "event": {
+                "properties": {
+                  "reason": {
+                    "type": "keyword"
+                  },
+                  "kind": {
+                    "type": "keyword"
+                  },
+                  "action": {
+                    "type": "keyword"
+                  },
+                  "category": {
+                    "type": "keyword"
+                  },
+                  "type": {
+                    "type": "keyword"
+                  },
+                  "outcome": {
+                    "type": "keyword"
+                  }
+                }
+              },
+              "error": {
+                "properties": {
+                  "message": {
+                    "type": "text"
+                  }
+                }
+              },
+              "user": {
+                "properties": {
+                  "name": {
+                    "type": "keyword"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "composed_of": [],
+        "priority": 200
+      }
+    }
+  ]
+}
+===== RETENTION POLICY =====
+{
+  "_id": "siem-retention",
+  "_version": 1,
+  "_seq_no": 0,
+  "_primary_term": 1,
+  "policy": {
+    "policy_id": "siem-retention",
+    "description": "Maple Grove HOA SIEM retention: keep 30 days, then delete",
+    "last_updated_time": 1796195249618,
+    "schema_version": 21,
+    "error_notification": null,
+    "default_state": "hot",
+    "states": [
+      {
+        "name": "hot",
+        "actions": [],
+        "transitions": [
+          {
+            "state_name": "delete",
+            "conditions": {
+              "min_index_age": "30d"
+            }
+          }
+        ]
+      },
+      {
+        "name": "delete",
+        "actions": [
+          {
+            "retry": {
+              "count": 3,
+              "backoff": "exponential",
+              "delay": "1m"
+            },
+            "delete": {}
+          }
+        ],
+        "transitions": []
+      }
+    ],
+    "ism_template": [
+      {
+        "index_patterns": [
+          "siem-*"
+        ],
+        "priority": 100,
+        "last_updated_time": 1796195249618
+      }
+    ]
+  }
+}
+===== WRITER ROLE =====
+{
+  "siem_filebeat_writer": {
+    "reserved": false,
+    "hidden": false,
+    "description": "Least-privilege role for log shippers: create and append to siem-* only",
+    "cluster_permissions": [
+      "cluster_monitor",
+      "cluster_composite_ops"
+    ],
+    "index_permissions": [
+      {
+        "index_patterns": [
+          "siem-*"
+        ],
+        "fls": [],
+        "masked_fields": [],
+        "allowed_actions": [
+          "create_index",
+          "index",
+          "indices:admin/auto_create"
+        ]
+      }
+    ],
+    "tenant_permissions": [],
+    "static": false
+  }
+}
+===== ROLE MAPPING =====
+{
+  "siem_filebeat_writer": {
+    "hosts": [],
+    "users": [
+      "filebeat_writer"
+    ],
+    "reserved": false,
+    "hidden": false,
+    "backend_roles": [],
+    "and_backend_roles": []
+  }
+}

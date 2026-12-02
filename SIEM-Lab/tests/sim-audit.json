@@ -1,0 +1,1 @@
+{"docs":[{"_source":{"auditd":{"data":{"key":"identity"}}}},{"_source":{"auditd":{"data":{"key":"privilege_escalation"}}}},{"_source":{"auditd":{"data":{"key":"root_cmd"}}}}]}

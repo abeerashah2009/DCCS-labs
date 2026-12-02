@@ -1,0 +1,63 @@
+{
+  "type": "monitor",
+  "name": "SSH brute force (>=10 failures / 15m / source.ip)",
+  "monitor_type": "query_level_monitor",
+  "enabled": true,
+  "schedule": {
+    "period": {
+      "interval": 1,
+      "unit": "MINUTES"
+    }
+  },
+  "inputs": [
+    {
+      "search": {
+        "indices": [
+          "siem-auth-*"
+        ],
+        "query": {
+          "size": 0,
+          "query": {
+            "bool": {
+              "filter": [
+                {
+                  "term": {
+                    "event.outcome": "failure"
+                  }
+                },
+                {
+                  "range": {
+                    "@timestamp": {
+                      "gte": "now-15m"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "aggs": {
+            "by_src": {
+              "terms": {
+                "field": "source.ip",
+                "size": 1000
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "name": "ten-or-more-failures",
+      "severity": "1",
+      "condition": {
+        "script": {
+          "lang": "painless",
+          "source": "\nfor (def bucket : ctx.results[0].aggregations.by_src.buckets) {\n  if (bucket.doc_count >= 10) { return true; }\n}\nreturn false;\n"
+        }
+      },
+      "actions": []
+    }
+  ]
+}

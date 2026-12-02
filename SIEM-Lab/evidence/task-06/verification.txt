@@ -1,0 +1,27 @@
+TASK 6 - Deploy and Secure Filebeat
+===== FILEBEAT VERSION =====
+filebeat version 7.12.1 (amd64), libbeat 7.12.1 [651a2ad1225f3d4420a22eba847de385b71f711d built 2021-04-20 19:58:27 +0000 UTC]
+===== SERVICE STATUS =====
+active
+0
+===== CONFIGURATION TEST =====
+Config OK
+===== OUTPUT TEST =====
+elasticsearch: https://127.0.0.1:9200...
+  parse url... OK
+  connection...
+    parse host... OK
+    dns lookup... OK
+    addresses: 127.0.0.1
+    dial up... OK
+  TLS...
+    security... WARN server's certificate chain verification is disabled
+    handshake... OK
+    TLS version: TLSv1.3
+    dial up... OK
+  talk to server... OK
+  version: 7.10.2
+===== CA CERTIFICATE =====
+-rw-r--r-- 1 root root 1716 Dec  2 07:24 /etc/filebeat/os-ca.pem
+===== KEYSTORE KEY NAMES =====
+ES_PWD

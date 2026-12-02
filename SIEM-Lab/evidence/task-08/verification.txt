@@ -1,0 +1,44 @@
+Task 8 - SSH Brute-Force Detection and Investigation
+
+1. Brute-force simulation:
+   - Generated 10 real local SSH failed login attempts.
+   - Injected 25 synthetic failed login events.
+   - Simulated source IP: 198.51.100.66
+   - Attempted username: admin
+
+2. Authentication parsing:
+   - Updated siem-auth ingest pipeline.
+   - Reprocessed 25 historical matching events.
+   - Successfully indexed 25 failed login events.
+   - Event outcome: failure.
+
+3. Detection script:
+   - Script: bin/detect-bruteforce
+   - Detection window: 15 minutes.
+   - Threshold: 10 failed logins.
+   - Detected source: 198.51.100.66
+   - Detected failures: 25
+   - Detection result: ALERT.
+
+4. OpenSearch Alerting monitor:
+   - Monitor: SSH brute force (>=10 failures / 15m / source.ip)
+   - Monitor ID: QUO9NaIBn1ru4moEKwUv
+   - Enabled: true
+   - Execution: triggered true
+   - Execution error: none.
+
+5. Analyst investigation:
+   - Attempted username: admin (25 events).
+   - Successful logins from simulated source IP: 0.
+   - Matching firewall events: 0.
+   - No matching recent identity audit events observed.
+
+6. Final verification:
+   - Detection script successfully identified the source.
+   - OpenSearch monitor successfully triggered.
+   - 25 matching failed-login events confirmed.
+
+Note:
+198.51.100.66 was used as a synthetic test IP.
+The generated events demonstrate detection functionality and do not
+represent evidence of a real external attack.

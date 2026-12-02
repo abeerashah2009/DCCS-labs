@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+OSC="${SCRIPT_DIR}/oscurl"
+THRESHOLD="${1:-10}"
+RESULT=$("$OSC" GET 'siem-auth-*/_search' -d '{
+  "size":0,
+  "query":{"bool":{"filter":[
+    {"term":{"event.outcome":"failure"}},
+    {"range":{"@timestamp":{"gte":"now-15m"}}}
+  ]}},
+  "aggs":{"by_src":{"terms":{"field":"source.ip","size":20}}}
+}')
+echo "$RESULT" | jq -r --argjson t "$THRESHOLD" '
+  .aggregations.by_src.buckets[]
+  | select(.doc_count >= $t)
+  | "ALERT  source.ip=\(.key)  failed_logins=\(.doc_count)  (threshold \($t))"'
+COUNT=$(echo "$RESULT" | jq -r --argjson t "$THRESHOLD" \
+  '[.aggregations.by_src.buckets[] | select(.doc_count >= $t)] | length')
+echo "matched sources: ${COUNT}"

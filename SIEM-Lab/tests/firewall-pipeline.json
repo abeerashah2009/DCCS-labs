@@ -1,0 +1,16 @@
+{
+  "description": "Normalise Cisco ASA style firewall connection events",
+  "processors": [
+    {"set":{"field":"log_type","value":"firewall"}},
+    {"set":{"field":"event.kind","value":"event"}},
+    {"set":{"field":"event.category","value":"network"}},
+    {"grok":{"field":"message","patterns":[".*%ASA-%{INT:asa.severity}-%{INT:asa.code}: Built %{WORD:network.direction} %{WORD:network.transport} connection %{INT:asa.connection_id} for %{WORD:source.zone}:%{IP:source.ip}/%{INT:source.port} to %{WORD:destination.zone}:%{IP:destination.ip}/%{INT:destination.port}"]}},
+    {"lowercase":{"field":"network.transport","ignore_missing":true}},
+    {"set":{"field":"event.action","value":"connection-built"}},
+    {"set":{"field":"event.outcome","value":"allow"}}
+  ],
+  "on_failure": [
+    {"set":{"field":"event.outcome","value":"parse_error"}},
+    {"set":{"field":"error.message","value":"{{ _ingest.on_failure_message }}"}}
+  ]
+}
