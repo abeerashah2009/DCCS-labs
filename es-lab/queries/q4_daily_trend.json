@@ -1,0 +1,27 @@
+{
+  "size": 0,
+  "query": {"range": {"pickup": {"gte": "2019-03-01", "lt": "2019-04-01"}}},
+  "aggs": {
+    "per_day": {
+      "date_histogram": {
+        "field": "pickup",
+        "calendar_interval": "day",
+        "format": "yyyy-MM-dd",
+        "min_doc_count": 0,
+        "extended_bounds": {"min": "2019-03-01", "max": "2019-03-31"}
+      },
+      "aggs": {
+        "revenue": {"sum": {"field": "total"}},
+        "revenue_7d_avg": {
+          "moving_fn": {
+            "buckets_path": "revenue",
+            "window": 7,
+            "script": "MovingFunctions.unweightedAvg(values)"
+          }
+        }
+      }
+    },
+    "busiest_day": {"max_bucket": {"buckets_path": "per_day>_count"}},
+    "top_revenue_day": {"max_bucket": {"buckets_path": "per_day>revenue"}}
+  }
+}

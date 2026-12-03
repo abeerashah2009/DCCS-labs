@@ -1,0 +1,29 @@
+{
+  "attributes": {
+    "title": "Airport pickups",
+    "description": "All trips picked up at JFK or LaGuardia",
+    "columns": [
+      "pickup_zone",
+      "dropoff_borough",
+      "fare",
+      "tip_pct",
+      "duration_min"
+    ],
+    "sort": [
+      [
+        "pickup",
+        "desc"
+      ]
+    ],
+    "kibanaSavedObjectMeta": {
+      "searchSourceJSON": "{\"query\":{\"query\":\"pickup_zone.text : airport\",\"language\":\"kuery\"},\"filter\":[],\"indexRefName\":\"kibanaSavedObjectMeta.searchSourceJSON.index\"}"
+    }
+  },
+  "references": [
+    {
+      "name": "kibanaSavedObjectMeta.searchSourceJSON.index",
+      "type": "index-pattern",
+      "id": "taxi-trips-dv"
+    }
+  ]
+}

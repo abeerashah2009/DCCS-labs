@@ -1,0 +1,107 @@
+TASK 6: ELASTICSEARCH SQL AND ES|QL
+===================================
+Thu Dec  3 04:00:06 UTC 2026
+
+===== SQL BOROUGH =====
+    borough    |     trips     |   avg_fare    |    revenue
+---------------+---------------+---------------+---------------
+Manhattan      |5268           |11.15          |87820.0
+Queens         |657            |24.93          |20801.0
+Brooklyn       |383            |16.52          |7367.0
+Bronx          |99             |21.0           |2254.0
+===== SQL DAILY =====
+          day           |     trips     |    revenue
+------------------------+---------------+---------------
+2019-02-28T00:00:00.000Z|1              |6.3
+2019-03-01T00:00:00.000Z|241            |4213.83
+2019-03-02T00:00:00.000Z|198            |3319.02
+2019-03-03T00:00:00.000Z|169            |3027.32
+2019-03-04T00:00:00.000Z|171            |3269.08
+===== SQL BEST 5 HOURS =====
+[
+  [
+    2,
+    64,
+    26.270156174898148
+  ],
+  [
+    23,
+    204,
+    26.17774501735089
+  ],
+  [
+    1,
+    72,
+    25.865555504957836
+  ],
+  [
+    19,
+    302,
+    25.758509880659595
+  ],
+  [
+    22,
+    249,
+    25.68465866980304
+  ]
+]
+===== SQL TRANSLATION =====
+{
+  "size": 0,
+  "agg_type": [
+    "aggregations",
+    "composite"
+  ]
+}
+===== SQL CSV EXPORT =====
+borough,trips,avg_fare,revenue
+Manhattan,5268,11.15,87820.0
+Queens,657,24.93,20801.0
+Brooklyn,383,16.52,7367.0
+Bronx,99,21.0,2254.0
+===== ES|QL BOROUGH =====
+pickup_borough |     trips     |  avg_fare_r   |   med_duration
+---------------+---------------+---------------+------------------
+Manhattan      |5268           |11.15          |10.199999809265137
+Queens         |657            |24.93          |18.700000762939453
+Brooklyn       |383            |16.52          |14.300000190734863
+Bronx          |99             |21.0           |20.600000381469727
+===== ES|QL DAILY =====
+          day           |     trips     |   revenue_r
+------------------------+---------------+---------------
+2019-02-28T00:00:00.000Z|1              |6.0
+2019-03-01T00:00:00.000Z|241            |4214.0
+2019-03-02T00:00:00.000Z|198            |3319.0
+2019-03-03T00:00:00.000Z|169            |3027.0
+2019-03-04T00:00:00.000Z|171            |3269.0
+===== ES|QL ROUTES =====
+     pickup_zone     |    dropoff_zone     |     trips     |  avg_fare_r
+---------------------+---------------------+---------------+---------------
+Upper East Side South|Upper East Side North|30             |6.82
+Upper East Side North|Upper East Side South|23             |6.57
+Central Harlem       |Central Harlem North |20             |6.53
+Union Sq             |Murray Hill          |19             |7.29
+Upper West Side South|Lincoln Square East  |19             |6.16
+===== ES|QL BEST HOUR =====
+     hour      |     trips     |   avg_tip_r
+---------------+---------------+---------------
+2              |64             |26.27
+23             |204            |26.18
+1              |72             |25.87
+19             |302            |25.76
+22             |249            |25.68
+===== CROSS-METHOD VERIFICATION =====
+DSL best hour: 2
+ES|QL best hour: 2
+SQL best hour: 2
+PASS: All three methods agree
+
+===== TASK 6 FILES =====
+-rw------- 1 ubuntu ubuntu 255 Dec  3 03:58 queries/esql_best_hour.esql
+-rw------- 1 ubuntu ubuntu 267 Dec  3 03:58 queries/esql_borough.esql
+-rw------- 1 ubuntu ubuntu 198 Dec  3 03:58 queries/esql_daily.esql
+-rw------- 1 ubuntu ubuntu 306 Dec  3 03:58 queries/esql_routes.esql
+-rw------- 1 ubuntu ubuntu 163 Dec  3 03:59 queries/sql_best_hour.sql
+-rw------- 1 ubuntu ubuntu 243 Dec  3 03:58 queries/sql_borough.sql
+-rw------- 1 ubuntu ubuntu 166 Dec  3 03:58 queries/sql_daily.sql
+-rw------- 1 ubuntu ubuntu 137 Dec  3 03:58 reports/sql_borough.csv

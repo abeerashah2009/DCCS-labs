@@ -1,0 +1,6 @@
+FROM taxi-trips-*
+| WHERE pickup_borough IS NOT NULL
+| STATS trips = COUNT(*), avg_fare = AVG(fare), med_duration = MEDIAN(duration_min) BY pickup_borough
+| EVAL avg_fare_r = ROUND(avg_fare, 2)
+| KEEP pickup_borough, trips, avg_fare_r, med_duration
+| SORT trips DESC

@@ -27,3 +27,9 @@ dist/
 .vscode/
 .idea/
 .DS_Store
+
+# Elasticsearch lab secrets and local environment
+.env
+.env.*
+!.env.example
+lab.env

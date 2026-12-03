@@ -1,0 +1,24 @@
+{
+  "description": "Enrich NYC taxi trips with derived analytics fields",
+  "processors": [
+    { "set": { "field": "ingested_at", "value": "{{{_ingest.timestamp}}}" } },
+    {
+      "script": {
+        "tag": "time_features",
+        "lang": "painless",
+        "source": "if (ctx.pickup != null && ctx.dropoff != null) { LocalDateTime p = LocalDateTime.parse(ctx.pickup); LocalDateTime d = LocalDateTime.parse(ctx.dropoff); ctx.duration_min = Math.round(ChronoUnit.SECONDS.between(p, d) / 6.0) / 10.0; ctx.pickup_hour = p.getHour(); ctx.day_of_week = p.getDayOfWeek().toString(); }"
+      }
+    },
+    {
+      "script": {
+        "tag": "tip_pct",
+        "lang": "painless",
+        "source": "if (ctx.fare != null && ctx.tip != null && ctx.fare > 0) { ctx.tip_pct = Math.round(ctx.tip / ctx.fare * 10000.0) / 100.0; }"
+      }
+    },
+    { "lowercase": { "field": "payment", "ignore_missing": true } }
+  ],
+  "on_failure": [
+    { "set": { "field": "ingest_error", "value": "{{ _ingest.on_failure_processor_tag }}: {{ _ingest.on_failure_message }}" } }
+  ]
+}

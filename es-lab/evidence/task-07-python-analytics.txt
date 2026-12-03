@@ -1,0 +1,34 @@
+TASK 7: PYTHON ANALYTICS AND PANDAS CROSS-CHECK
+===============================================
+Thu Dec  3 04:01:17 UTC 2026
+
+===== ANALYTICS RUN =====
+Connected to dccs-lab (Elasticsearch 8.15.3)
+
+Borough comparison (Elasticsearch vs pandas):
+                trips_es  avg_fare_es  avg_distance_es  trips_pd  avg_fare_pd  avg_distance_pd
+pickup_borough
+Bronx                 99       20.999            5.726        99       20.999            5.726
+Brooklyn             383       16.521            4.059       383       16.521            4.059
+Manhattan           5268       11.153            2.350      5268       11.153            2.350
+Queens               657       24.935            7.466       657       24.935            7.466
+
+Airport pickups exported: 297 rows -> reports/airport_trips.csv
+CROSS-CHECK PASSED: 4 boroughs, counts identical, max avg_fare diff 0.0000, max avg_distance diff 0.0000
+
+===== BOROUGH REPORT PREVIEW =====
+pickup_borough,trips_es,avg_fare_es,avg_distance_es,trips_pd,avg_fare_pd,avg_distance_pd
+Bronx,99,20.9991,5.7259,99,20.9991,5.7259
+Brooklyn,383,16.5208,4.0587,383,16.5208,4.0587
+Manhattan,5268,11.1529,2.3497,5268,11.1529,2.3497
+Queens,657,24.9346,7.4658,657,24.9346,7.4658
+
+===== AIRPORT EXTRACT CHECK =====
+CSV airport rows: 297
+Elasticsearch airport count: 297
+PASS airport extract complete: 297 rows
+
+===== FILES =====
+-rwx------ 1 ubuntu ubuntu 3.5K Dec  3 04:01 analytics.py
+-rw------- 1 ubuntu ubuntu  22K Dec  3 04:01 reports/airport_trips.csv
+-rw------- 1 ubuntu ubuntu  273 Dec  3 04:01 reports/borough_report.csv

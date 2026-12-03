@@ -1,0 +1,16 @@
+{
+  "size": 3,
+  "track_total_hits": true,
+  "_source": ["trip_id", "pickup_zone", "dropoff_zone", "dropoff_borough", "fare", "tip", "tip_pct"],
+  "query": {
+    "bool": {
+      "filter": [
+        {"term": {"pickup_borough": "Manhattan"}},
+        {"term": {"payment": "credit card"}},
+        {"range": {"tip_pct": {"gte": 25}}}
+      ],
+      "must_not": [{"term": {"dropoff_borough": "Manhattan"}}]
+    }
+  },
+  "sort": [{"tip_pct": "desc"}, {"trip_id": "asc"}]
+}

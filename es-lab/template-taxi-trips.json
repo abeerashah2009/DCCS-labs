@@ -1,0 +1,40 @@
+{
+  "index_patterns": ["taxi-trips-*"],
+  "priority": 200,
+  "_meta": { "description": "NYC taxi trips analytics indices", "owner": "dccs-l3-lab" },
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "index.default_pipeline": "taxi-enrich",
+      "index.refresh_interval": "5s"
+    },
+    "aliases": { "taxi-trips": {} },
+    "mappings": {
+      "dynamic": "strict",
+      "properties": {
+        "trip_id":         { "type": "keyword" },
+        "pickup":          { "type": "date", "format": "strict_date_optional_time||yyyy-MM-dd HH:mm:ss" },
+        "dropoff":         { "type": "date", "format": "strict_date_optional_time||yyyy-MM-dd HH:mm:ss" },
+        "passengers":      { "type": "integer" },
+        "distance":        { "type": "float" },
+        "fare":            { "type": "scaled_float", "scaling_factor": 100 },
+        "tip":             { "type": "scaled_float", "scaling_factor": 100 },
+        "tolls":           { "type": "scaled_float", "scaling_factor": 100 },
+        "total":           { "type": "scaled_float", "scaling_factor": 100 },
+        "color":           { "type": "keyword" },
+        "payment":         { "type": "keyword" },
+        "pickup_zone":     { "type": "keyword", "fields": { "text": { "type": "text" } } },
+        "dropoff_zone":    { "type": "keyword", "fields": { "text": { "type": "text" } } },
+        "pickup_borough":  { "type": "keyword" },
+        "dropoff_borough": { "type": "keyword" },
+        "duration_min":    { "type": "float" },
+        "tip_pct":         { "type": "float" },
+        "pickup_hour":     { "type": "integer" },
+        "day_of_week":     { "type": "keyword" },
+        "ingested_at":     { "type": "date" },
+        "ingest_error":    { "type": "keyword" }
+      }
+    }
+  }
+}

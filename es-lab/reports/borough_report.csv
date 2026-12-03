@@ -1,0 +1,5 @@
+pickup_borough,trips_es,avg_fare_es,avg_distance_es,trips_pd,avg_fare_pd,avg_distance_pd
+Bronx,99,20.9991,5.7259,99,20.9991,5.7259
+Brooklyn,383,16.5208,4.0587,383,16.5208,4.0587
+Manhattan,5268,11.1529,2.3497,5268,11.1529,2.3497
+Queens,657,24.9346,7.4658,657,24.9346,7.4658

@@ -1,0 +1,9 @@
+{
+  "data_view": {
+    "id": "taxi-trips-dv",
+    "name": "NYC Taxi Trips (March 2019)",
+    "title": "taxi-trips",
+    "timeFieldName": "pickup"
+  },
+  "override": true
+}

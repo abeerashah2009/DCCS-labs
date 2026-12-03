@@ -1,0 +1,14 @@
+{
+  "elasticsearch": {
+    "cluster": [],
+    "indices": [
+      {
+        "names": ["taxi-trips*"],
+        "privileges": ["read", "view_index_metadata"]
+      }
+    ]
+  },
+  "kibana": [
+    {"base": ["read"], "spaces": ["*"]}
+  ]
+}

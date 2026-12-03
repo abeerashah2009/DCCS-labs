@@ -1,0 +1,431 @@
+TASK 5: QUERY DSL AND AGGREGATIONS
+===================================
+Thu Dec  3 03:55:13 UTC 2026
+
+===== Q1: AIRPORT FULL-TEXT =====
+{
+  "total": 297,
+  "zones": [
+    {
+      "key": "JFK Airport",
+      "doc_count": 151
+    },
+    {
+      "key": "LaGuardia Airport",
+      "doc_count": 146
+    }
+  ],
+  "avg_fare": 37.60962962962963
+}
+===== Q1: KEYWORD COMPARISON =====
+{
+  "keyword_exact_hits": 0
+}
+===== Q2: BOOL FILTER =====
+{
+  "total": 85,
+  "max_score": null,
+  "top": [
+    {
+      "trip_id": "trip-01688",
+      "dropoff_borough": "Brooklyn",
+      "tip_pct": 38.46
+    },
+    {
+      "trip_id": "trip-00739",
+      "dropoff_borough": "Brooklyn",
+      "tip_pct": 37.65
+    },
+    {
+      "trip_id": "trip-02316",
+      "dropoff_borough": "Queens",
+      "tip_pct": 37.35
+    }
+  ]
+}
+===== Q3: BOROUGH STATISTICS =====
+{
+  "total": 6433,
+  "distinct_pickup_zones": 194,
+  "boroughs": [
+    {
+      "key": "Manhattan",
+      "doc_count": 5268,
+      "avg_fare": {
+        "value": 11.15288914198937
+      },
+      "avg_distance": {
+        "value": 2.349722855276412
+      },
+      "revenue": {
+        "value": 87820.23
+      },
+      "tip_pct_pct": {
+        "values": {
+          "50.0": 22.800758246816486,
+          "90.0": 34.84421845892848
+        }
+      },
+      "payment_mix": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "credit card",
+            "doc_count": 3839
+          },
+          {
+            "key": "cash",
+            "doc_count": 1397
+          }
+        ]
+      }
+    },
+    {
+      "key": "Queens",
+      "doc_count": 657,
+      "avg_fare": {
+        "value": 24.934642313546423
+      },
+      "avg_distance": {
+        "value": 7.46582951873847
+      },
+      "revenue": {
+        "value": 20800.690000000002
+      },
+      "tip_pct_pct": {
+        "values": {
+          "50.0": 0.0,
+          "90.0": 26.923999404907224
+        }
+      },
+      "payment_mix": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "credit card",
+            "doc_count": 383
+          },
+          {
+            "key": "cash",
+            "doc_count": 266
+          }
+        ]
+      }
+    },
+    {
+      "key": "Brooklyn",
+      "doc_count": 383,
+      "avg_fare": {
+        "value": 16.52083550913838
+      },
+      "avg_distance": {
+        "value": 4.058668408883302
+      },
+      "revenue": {
+        "value": 7367.4800000000005
+      },
+      "tip_pct_pct": {
+        "values": {
+          "50.0": 0.0,
+          "90.0": 25.449999618530274
+        }
+      },
+      "payment_mix": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "credit card",
+            "doc_count": 261
+          },
+          {
+            "key": "cash",
+            "doc_count": 119
+          }
+        ]
+      }
+    },
+    {
+      "key": "Bronx",
+      "doc_count": 99,
+      "avg_fare": {
+        "value": 20.999090909090906
+      },
+      "avg_distance": {
+        "value": 5.725858598345458
+      },
+      "revenue": {
+        "value": 2253.76
+      },
+      "tip_pct_pct": {
+        "values": {
+          "50.0": 0.0,
+          "90.0": 0.0
+        }
+      },
+      "payment_mix": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "credit card",
+            "doc_count": 74
+          },
+          {
+            "key": "cash",
+            "doc_count": 25
+          }
+        ]
+      }
+    },
+    {
+      "key": "UNKNOWN",
+      "doc_count": 26,
+      "avg_fare": {
+        "value": 25.884615384615383
+      },
+      "avg_distance": {
+        "value": 2.024615339648265
+      },
+      "revenue": {
+        "value": 882.8100000000001
+      },
+      "tip_pct_pct": {
+        "values": {
+          "50.0": 21.369999885559082,
+          "90.0": 34.5
+        }
+      },
+      "payment_mix": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "credit card",
+            "doc_count": 20
+          },
+          {
+            "key": "cash",
+            "doc_count": 5
+          }
+        ]
+      }
+    }
+  ],
+  "distance_bands": [
+    {
+      "key": "short (<2 mi)",
+      "to": 2.0,
+      "doc_count": 3754,
+      "avg_tip_pct": {
+        "value": 18.516076146849752
+      }
+    },
+    {
+      "key": "medium (2-5)",
+      "from": 2.0,
+      "to": 5.0,
+      "doc_count": 1711,
+      "avg_tip_pct": {
+        "value": 15.681379284548575
+      }
+    },
+    {
+      "key": "long (5-10)",
+      "from": 5.0,
+      "to": 10.0,
+      "doc_count": 568,
+      "avg_tip_pct": {
+        "value": 13.14646128701492
+      }
+    },
+    {
+      "key": "very long (10+)",
+      "from": 10.0,
+      "doc_count": 400,
+      "avg_tip_pct": {
+        "value": 12.602599955182523
+      }
+    }
+  ]
+}
+===== Q4: DAILY TREND =====
+{
+  "days": 31,
+  "busiest_day": {
+    "value": 260.0,
+    "keys": [
+      "2019-03-14"
+    ]
+  },
+  "top_revenue_day": {
+    "value": 4868.06,
+    "keys": [
+      "2019-03-13"
+    ]
+  }
+}
+===== Q5: HOURLY TIPS =====
+{
+  "hours": 24,
+  "best_hour": {
+    "value": 26.270156174898148,
+    "keys": [
+      "2"
+    ]
+  },
+  "hourly_results": [
+    {
+      "hour": 0,
+      "trips": 138,
+      "avg_tip": 24.14340575190558,
+      "avg_distance": 3.9877536190484744
+    },
+    {
+      "hour": 1,
+      "trips": 72,
+      "avg_tip": 25.865555504957836,
+      "avg_distance": 3.837083355834087
+    },
+    {
+      "hour": 2,
+      "trips": 64,
+      "avg_tip": 26.270156174898148,
+      "avg_distance": 2.79328124364838
+    },
+    {
+      "hour": 3,
+      "trips": 47,
+      "avg_tip": 21.246808544118355,
+      "avg_distance": 3.3325531964606427
+    },
+    {
+      "hour": 4,
+      "trips": 37,
+      "avg_tip": 24.475946001104408,
+      "avg_distance": 4.4494595157133565
+    },
+    {
+      "hour": 5,
+      "trips": 32,
+      "avg_tip": 23.60624986886978,
+      "avg_distance": 6.88218748383224
+    },
+    {
+      "hour": 6,
+      "trips": 106,
+      "avg_tip": 21.683962159561663,
+      "avg_distance": 3.7198113225541025
+    },
+    {
+      "hour": 7,
+      "trips": 156,
+      "avg_tip": 22.867563979747967,
+      "avg_distance": 3.8733333307198987
+    },
+    {
+      "hour": 8,
+      "trips": 229,
+      "avg_tip": 22.45510909651044,
+      "avg_distance": 2.8859825145990046
+    },
+    {
+      "hour": 9,
+      "trips": 241,
+      "avg_tip": 21.613858895183103,
+      "avg_distance": 2.8651452294832938
+    },
+    {
+      "hour": 10,
+      "trips": 233,
+      "avg_tip": 22.01952789608757,
+      "avg_distance": 2.929957081831576
+    },
+    {
+      "hour": 11,
+      "trips": 200,
+      "avg_tip": 22.63129996150732,
+      "avg_distance": 2.951250005066395
+    },
+    {
+      "hour": 12,
+      "trips": 231,
+      "avg_tip": 21.86831162005534,
+      "avg_distance": 3.454805209732804
+    },
+    {
+      "hour": 13,
+      "trips": 218,
+      "avg_tip": 24.37550451777397,
+      "avg_distance": 3.027706412068748
+    },
+    {
+      "hour": 14,
+      "trips": 239,
+      "avg_tip": 22.454309465683156,
+      "avg_distance": 3.110502090164807
+    },
+    {
+      "hour": 15,
+      "trips": 234,
+      "avg_tip": 22.892093933704828,
+      "avg_distance": 3.60025640252309
+    },
+    {
+      "hour": 16,
+      "trips": 236,
+      "avg_tip": 22.86966099072311,
+      "avg_distance": 3.62970338578699
+    },
+    {
+      "hour": 17,
+      "trips": 265,
+      "avg_tip": 24.3643396809416,
+      "avg_distance": 3.2596226438036506
+    },
+    {
+      "hour": 18,
+      "trips": 304,
+      "avg_tip": 25.59937504090761,
+      "avg_distance": 2.8675328925202943
+    },
+    {
+      "hour": 19,
+      "trips": 302,
+      "avg_tip": 25.758509880659595,
+      "avg_distance": 2.7256291389761382
+    },
+    {
+      "hour": 20,
+      "trips": 278,
+      "avg_tip": 24.28071936943548,
+      "avg_distance": 3.1103237376367447
+    },
+    {
+      "hour": 21,
+      "trips": 262,
+      "avg_tip": 24.618244222315553,
+      "avg_distance": 3.237709922644928
+    },
+    {
+      "hour": 22,
+      "trips": 249,
+      "avg_tip": 25.68465866980304,
+      "avg_distance": 3.0102811168475325
+    },
+    {
+      "hour": 23,
+      "trips": 204,
+      "avg_tip": 26.17774501735089,
+      "avg_distance": 3.210343134571232
+    }
+  ]
+}
+===== TASK 5 VERIFICATION =====
+PASS: borough totals = 6433
+PASS: no hidden borough buckets
+PASS: 31 daily buckets
+PASS: 24 hourly buckets
+===== EVIDENCE COMPLETE =====

@@ -1,0 +1,8 @@
+{
+  "data_view": {
+    "id": "taxi-zone-stats-dv",
+    "name": "Taxi Zone Statistics",
+    "title": "taxi-zone-stats"
+  },
+  "override": true
+}

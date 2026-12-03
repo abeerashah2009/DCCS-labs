@@ -1,0 +1,22 @@
+{
+  "source": {"index": ["taxi-trips"]},
+  "dest": {"index": "taxi-zone-stats"},
+  "pivot": {
+    "group_by": {
+      "pickup_zone": {"terms": {"field": "pickup_zone"}}
+    },
+    "aggregations": {
+      "trips": {"value_count": {"field": "trip_id"}},
+      "avg_fare": {"avg": {"field": "fare"}},
+      "avg_tip_pct": {"avg": {"field": "tip_pct"}},
+      "revenue": {"sum": {"field": "total"}},
+      "p90_duration": {
+        "percentiles": {
+          "field": "duration_min",
+          "percents": [90]
+        }
+      }
+    }
+  },
+  "description": "One document per pickup zone"
+}

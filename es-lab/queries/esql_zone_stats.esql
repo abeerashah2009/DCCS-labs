@@ -1,0 +1,6 @@
+FROM taxi-zone-stats
+| WHERE trips >= 20
+| EVAL avg_tip_pct_r = ROUND(avg_tip_pct, 2)
+| KEEP pickup_zone, trips, avg_fare, avg_tip_pct_r, revenue
+| SORT revenue DESC
+| LIMIT 10

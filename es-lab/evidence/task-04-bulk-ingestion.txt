@@ -1,0 +1,52 @@
+TASK 4: Bulk Ingestion, Idempotency and Rejected-Document Troubleshooting
+2026-12-03T03:48:44+00:00
+
+===== BULK INGESTION =====
+data/chunks/part-00.ndjson {"errors":false,"items":2000,"results":{"updated":2000}}
+data/chunks/part-01.ndjson {"errors":false,"items":2000,"results":{"updated":2000}}
+data/chunks/part-02.ndjson {"errors":false,"items":2000,"results":{"updated":2000}}
+data/chunks/part-03.ndjson {"errors":false,"items":433,"results":{"updated":433}}
+
+===== IDEMPOTENCY =====
+{"errors":false,"results":{"updated":2000},"version_of_first":4}
+
+===== REJECTED DOCUMENT DIAGNOSIS =====
+{
+  "errors": true,
+  "failures": [
+    {
+      "id": "bad-001",
+      "status": 400,
+      "type": "document_parsing_exception",
+      "reason": "[1:47] failed to parse field [passengers] of type [integer] in document with id 'bad-001'. Preview of field's value: 'two'"
+    },
+    {
+      "id": "bad-002",
+      "status": 400,
+      "type": "strict_dynamic_mapping_exception",
+      "reason": "[1:222] mapping set to strict, dynamic introduction of [driver_name] within [_doc] is not allowed"
+    },
+    {
+      "id": "bad-003",
+      "status": 400,
+      "type": "document_parsing_exception",
+      "reason": "[1:177] failed to parse field [dropoff] of type [date] in document with id 'bad-003'. Preview of field's value: '10/03/2019 12:30'"
+    }
+  ]
+}
+
+===== CORRECTED DOCUMENTS =====
+{"errors":false,"results":["created","created","created"]}
+
+===== DELETE TEST DOCUMENTS =====
+{
+  "deleted": 3,
+  "failures": []
+}
+
+===== FINAL VERIFICATION =====
+expected=6433 indexed=6433
+PASS
+{
+  "bad_docs_left": 0
+}

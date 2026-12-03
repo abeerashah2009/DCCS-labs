@@ -1,0 +1,6 @@
+{"index":{"_index":"taxi-trips-2019.03","_id":"bad-001"}}
+{"trip_id":"bad-001","pickup":"2019-03-10T10:00:00","dropoff":"2019-03-10T10:15:00","passengers":"two","distance":2.1,"fare":10.0,"tip":1.0,"tolls":0.0,"total":12.3,"color":"yellow","payment":"cash"}
+{"index":{"_index":"taxi-trips-2019.03","_id":"bad-002"}}
+{"trip_id":"bad-002","pickup":"2019-03-10T11:00:00","dropoff":"2019-03-10T11:20:00","passengers":1,"distance":3.4,"fare":15.0,"tip":3.0,"tolls":0.0,"total":19.3,"color":"yellow","payment":"credit card","driver_name":"J. Smith"}
+{"index":{"_index":"taxi-trips-2019.03","_id":"bad-003"}}
+{"trip_id":"bad-003","pickup":"10/03/2019 12:00","dropoff":"10/03/2019 12:30","passengers":1,"distance":5.0,"fare":20.0,"tip":0.0,"tolls":0.0,"total":21.3,"color":"green","payment":"cash"}

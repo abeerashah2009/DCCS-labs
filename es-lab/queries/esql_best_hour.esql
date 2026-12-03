@@ -1,0 +1,8 @@
+FROM taxi-trips-*
+| WHERE payment == "credit card"
+| EVAL hour = DATE_EXTRACT("hour_of_day", pickup)
+| STATS trips = COUNT(*), avg_tip = AVG(tip_pct) BY hour
+| SORT avg_tip DESC
+| EVAL avg_tip_r = ROUND(avg_tip, 2)
+| KEEP hour, trips, avg_tip_r
+| LIMIT 5

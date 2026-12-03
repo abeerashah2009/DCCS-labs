@@ -1,0 +1,9 @@
+{
+  "name": "cost_per_mile",
+  "runtimeField": {
+    "type": "double",
+    "script": {
+      "source": "if (doc['distance'].size() > 0 && doc['total'].size() > 0 && doc['distance'].value > 0.5) { emit(doc['total'].value / doc['distance'].value); }"
+    }
+  }
+}

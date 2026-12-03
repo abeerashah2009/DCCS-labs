@@ -1,0 +1,19 @@
+{
+  "size": 0,
+  "runtime_mappings": {
+    "cost_per_mile": {
+      "type": "double",
+      "script": {
+        "source": "if (doc['distance'].size() > 0 && doc['total'].size() > 0 && doc['distance'].value > 0.5) { emit(doc['total'].value / doc['distance'].value); }"
+      }
+    }
+  },
+  "aggs": {
+    "by_borough": {
+      "terms": {"field": "pickup_borough", "size": 10},
+      "aggs": {
+        "avg_cpm": {"avg": {"field": "cost_per_mile"}}
+      }
+    }
+  }
+}

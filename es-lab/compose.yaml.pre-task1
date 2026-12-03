@@ -1,0 +1,42 @@
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+    container_name: es-lab-elasticsearch
+    environment:
+      - node.name=es-lab-node
+      - cluster.name=es-lab-cluster
+      - discovery.type=single-node
+      - ELASTIC_PASSWORD=${ELASTIC_PASSWORD}
+      - xpack.security.enabled=true
+      - xpack.security.http.ssl.enabled=false
+      - xpack.security.transport.ssl.enabled=false
+      - xpack.license.self_generated.type=basic
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+    ports:
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    mem_limit: 1500m
+    restart: unless-stopped
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.15.3
+    container_name: es-lab-kibana
+    environment:
+      - SERVER_NAME=es-lab-kibana
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+      - ELASTICSEARCH_USERNAME=kibana_system
+      - ELASTICSEARCH_PASSWORD=${KIBANA_PASSWORD}
+      - XPACK_SECURITY_ENCRYPTIONKEY=es-lab-security-encryption-key-2026-123456789
+      - XPACK_ENCRYPTEDSAVEDOBJECTS_ENCRYPTIONKEY=es-lab-saved-objects-encryption-key-2026-123456789
+      - XPACK_REPORTING_ENCRYPTIONKEY=es-lab-reporting-encryption-key-2026-123456789
+      - NODE_OPTIONS=--max-old-space-size=512
+    ports:
+      - "127.0.0.1:5601:5601"
+    depends_on:
+      - elasticsearch
+    mem_limit: 900m
+    restart: unless-stopped
+
+volumes:
+  esdata:

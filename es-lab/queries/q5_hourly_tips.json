@@ -1,0 +1,26 @@
+{
+  "size": 0,
+  "query": {
+    "bool": {
+      "filter": [
+        {"term": {"payment": "credit card"}}
+      ]
+    }
+  },
+  "aggs": {
+    "by_hour": {
+      "terms": {
+        "field": "pickup_hour",
+        "size": 24,
+        "order": {"_key": "asc"}
+      },
+      "aggs": {
+        "avg_tip": {"avg": {"field": "tip_pct"}},
+        "avg_distance": {"avg": {"field": "distance"}}
+      }
+    },
+    "best_hour": {
+      "max_bucket": {"buckets_path": "by_hour>avg_tip"}
+    }
+  }
+}

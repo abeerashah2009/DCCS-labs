@@ -1,0 +1,7 @@
+FROM taxi-trips-*
+| EVAL day = DATE_TRUNC(1 day, pickup)
+| STATS trips = COUNT(*), revenue = SUM(total) BY day
+| EVAL revenue_r = ROUND(revenue, 0)
+| KEEP day, trips, revenue_r
+| SORT day
+| LIMIT 5

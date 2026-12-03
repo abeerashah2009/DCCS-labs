@@ -1,0 +1,29 @@
+{
+  "size": 0,
+  "track_total_hits": true,
+  "aggs": {
+    "distinct_pickup_zones": {"cardinality": {"field": "pickup_zone"}},
+    "by_borough": {
+      "terms": {"field": "pickup_borough", "size": 10, "missing": "UNKNOWN"},
+      "aggs": {
+        "avg_fare": {"avg": {"field": "fare"}},
+        "avg_distance": {"avg": {"field": "distance"}},
+        "revenue": {"sum": {"field": "total"}},
+        "tip_pct_pct": {"percentiles": {"field": "tip_pct", "percents": [50, 90]}},
+        "payment_mix": {"terms": {"field": "payment", "size": 3}}
+      }
+    },
+    "distance_bands": {
+      "range": {
+        "field": "distance",
+        "ranges": [
+          {"key": "short (<2 mi)", "to": 2},
+          {"key": "medium (2-5)", "from": 2, "to": 5},
+          {"key": "long (5-10)", "from": 5, "to": 10},
+          {"key": "very long (10+)", "from": 10}
+        ]
+      },
+      "aggs": {"avg_tip_pct": {"avg": {"field": "tip_pct"}}}
+    }
+  }
+}

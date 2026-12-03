@@ -1,0 +1,9 @@
+{
+  "docs": [
+    { "_source": { "trip_id": "sim-1", "pickup": "2019-03-23T20:21:09", "dropoff": "2019-03-23T20:27:24",
+                   "passengers": 1, "distance": 1.6, "fare": 7.0, "tip": 2.15, "tolls": 0.0, "total": 12.95,
+                   "color": "yellow", "payment": "Credit Card" } },
+    { "_source": { "trip_id": "sim-2", "pickup": "23/03/2019 20:21", "dropoff": "23/03/2019 20:40",
+                   "fare": 10.0, "tip": 0.0 } }
+  ]
+}

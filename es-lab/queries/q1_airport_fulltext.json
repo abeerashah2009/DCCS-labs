@@ -1,0 +1,9 @@
+{
+  "size": 2,
+  "_source": ["trip_id", "pickup", "pickup_zone", "dropoff_zone", "fare", "tip_pct"],
+  "query": {"match": {"pickup_zone.text": "airport"}},
+  "aggs": {
+    "zones": {"terms": {"field": "pickup_zone", "size": 10}},
+    "avg_fare": {"avg": {"field": "fare"}}
+  }
+}

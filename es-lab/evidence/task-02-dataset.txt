@@ -1,0 +1,77 @@
+TASK 2: Acquire, Profile and Clean Dataset with pandas
+2026-12-03T03:41:52+00:00
+
+===== SOURCE DATASET =====
+6434 data/taxis.csv
+pickup,dropoff,passengers,distance,fare,tip,tolls,total,color,payment,pickup_zone,dropoff_zone,pickup_borough,dropoff_borough
+2019-03-23 20:21:09,2019-03-23 20:27:24,1,1.6,7.0,2.15,0.0,12.95,yellow,credit card,Lenox Hill West,UN/Turtle Bay South,Manhattan,Manhattan
+
+===== DATA PROFILING AND CLEANING =====
+/home/ubuntu/DCCS-labs/es-lab/prepare.py:41: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  (df["dropoff"] - df["pickup"]) > pd.Timedelta(hours=6),
+Loaded 6433 rows x 14 columns from data/taxis.csv
+
+Column types:
+pickup              object
+dropoff             object
+passengers           int64
+distance           float64
+fare               float64
+tip                float64
+tolls              float64
+total              float64
+color               object
+payment             object
+pickup_zone         object
+dropoff_zone        object
+pickup_borough      object
+dropoff_borough     object
+
+Missing values (non-zero only):
+payment            44
+pickup_zone        26
+dropoff_zone       45
+pickup_borough     26
+dropoff_borough    45
+
+Numeric summary:
+       passengers  distance     fare      tip    tolls    total
+count     6433.00   6433.00  6433.00  6433.00  6433.00  6433.00
+mean         1.54      3.02    13.09     1.98     0.33    18.52
+std          1.20      3.83    11.55     2.45     1.42    13.82
+min          0.00      0.00     1.00     0.00     0.00     1.30
+25%          1.00      0.98     6.50     0.00     0.00    10.80
+50%          1.00      1.64     9.50     1.70     0.00    14.16
+75%          2.00      3.21    15.00     2.80     0.00    20.30
+max          6.00     36.70   150.00    33.20    24.02   174.82
+
+Trips by colour:
+color
+yellow    5451
+green      982
+
+Rule 'dropoff before pickup': 0 rows flagged
+Rule 'negative fare or total': 0 rows flagged
+Rule 'trip longer than 6 hours': 0 rows flagged
+
+Kept 6433 rows after cleaning
+Wrote data/taxis.ndjson (12866 lines), data/taxis_clean.csv and data/expected_count.txt
+
+===== BULK CHUNKS =====
+   4000 data/chunks/part-00.ndjson
+   4000 data/chunks/part-01.ndjson
+   4000 data/chunks/part-02.ndjson
+    866 data/chunks/part-03.ndjson
+  12866 total
+
+===== VERIFICATION =====
+Expected documents: 6433
+PASS: NDJSON line count
+PASS: valid JSON
+PASS: no NaN values
+
+===== OUTPUT FILES =====
+-rw------- 1 ubuntu ubuntu    5 Dec  3 03:41 data/expected_count.txt
+-rw------- 1 ubuntu ubuntu 849K Dec  3 03:41 data/taxis.csv
+-rw------- 1 ubuntu ubuntu 2.6M Dec  3 03:41 data/taxis.ndjson
+-rw------- 1 ubuntu ubuntu 919K Dec  3 03:41 data/taxis_clean.csv

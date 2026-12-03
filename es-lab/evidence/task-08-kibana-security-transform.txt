@@ -1,0 +1,183 @@
+TASK 8: KIBANA APIs, SECURITY AND TRANSFORM
+============================================
+Thu Dec  3 04:07:08 UTC 2026
+
+===== 1. MAIN DATA VIEW =====
+{
+  "id": "taxi-trips-dv",
+  "name": "NYC Taxi Trips (March 2019)",
+  "title": "taxi-trips",
+  "timeFieldName": "pickup",
+  "runtime_fields": [
+    "cost_per_mile"
+  ]
+}
+
+===== 2. RUNTIME COST PER MILE =====
+{
+  "borough": "Manhattan",
+  "avg_cost_per_mile": 9.28
+}
+{
+  "borough": "Queens",
+  "avg_cost_per_mile": 5.56
+}
+{
+  "borough": "Brooklyn",
+  "avg_cost_per_mile": 6.01
+}
+{
+  "borough": "Bronx",
+  "avg_cost_per_mile": 4.9
+}
+
+===== 3. SAVED SEARCH =====
+{
+  "id": "airport-trips",
+  "title": "Airport pickups",
+  "description": "All trips picked up at JFK or LaGuardia",
+  "columns": [
+    "pickup_zone",
+    "dropoff_borough",
+    "fare",
+    "tip_pct",
+    "duration_min"
+  ],
+  "references": [
+    "taxi-trips-dv"
+  ]
+}
+
+===== 4. SAVED SEARCH EXPORT =====
+2 kibana/export.ndjson
+{"type":"index-pattern","id":"taxi-trips-dv","exportedCount":null,"missingRefCount":null}
+{"type":"search","id":"airport-trips","exportedCount":null,"missingRefCount":null}
+{"type":null,"id":null,"exportedCount":2,"missingRefCount":0}
+
+===== 5. ANALYST ROLE =====
+{
+  "indices": [
+    {
+      "names": [
+        "taxi-trips*"
+      ],
+      "privileges": [
+        "read",
+        "view_index_metadata"
+      ],
+      "allow_restricted_indices": false
+    }
+  ],
+  "kibana": null
+}
+
+===== 6. ANALYST READ ACCESS =====
+{
+  "count": 6433,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  }
+}
+
+===== 7. ANALYST DELETE ACCESS (EXPECTED 403) =====
+{
+  "status": 403,
+  "error_type": "security_exception"
+}
+
+===== 8. ANALYST KIBANA READ ACCESS (EXPECTED 200) =====
+HTTP 200
+
+===== 9. ANALYST KIBANA CREATE DENIAL =====
+{
+  "statusCode": 400,
+  "error": "Bad Request",
+  "message": "Operation failed due to insufficient access, id: undefined"
+}
+
+===== 10. TRANSFORM STATUS =====
+{
+  "id": "taxi-zone-stats",
+  "state": "stopped",
+  "documents_indexed": 194
+}
+
+===== 11. TRANSFORM DESTINATION COUNT =====
+{
+  "count": 194,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  }
+}
+
+===== 12. DISTINCT PICKUP ZONES =====
+194
+
+===== 13. SECOND DATA VIEW =====
+{
+  "id": "taxi-zone-stats-dv",
+  "name": "Taxi Zone Statistics",
+  "title": "taxi-zone-stats",
+  "timeFieldName": null
+}
+
+===== 14. TOP 10 ZONES BY REVENUE =====
+        pickup_zone         |     trips     |     avg_fare     | avg_tip_pct_r |     revenue
+----------------------------+---------------+------------------+---------------+------------------
+JFK Airport                 |151            |44.45735099337749 |11.72          |8355.880000000001
+LaGuardia Airport           |146            |30.527397260273972|18.52          |6268.360000000001
+Midtown Center              |230            |12.480434782608695|19.5           |4240.38
+Penn Station/Madison Sq West|210            |11.714285714285714|19.58          |3652.63
+Times Sq/Theatre District   |184            |12.45413043478261 |17.74          |3428.1
+Midtown East                |198            |10.994949494949495|21.37          |3400.4900000000002
+Clinton East                |208            |10.48076923076923 |17.93          |3304.3700000000003
+Union Sq                    |180            |11.022222222222222|21.34          |3068.7000000000003
+Lincoln Square East         |177            |11.324858757062147|20.27          |3044.48
+Upper East Side South       |211            |8.710900473933648 |20.43          |2963.19
+
+===== 15. FULL KIBANA EXPORT =====
+{"type":"index-pattern","id":"taxi-trips-dv","exportedCount":null,"missingRefCount":null}
+{"type":"search","id":"airport-trips","exportedCount":null,"missingRefCount":null}
+{"type":"index-pattern","id":"taxi-zone-stats-dv","exportedCount":null,"missingRefCount":null}
+{"type":null,"id":null,"exportedCount":3,"missingRefCount":0}
+
+{
+  "excludedObjects": [],
+  "excludedObjectsCount": 0,
+  "exportedCount": 3,
+  "missingRefCount": 0,
+  "missingReferences": []
+}
+
+===== ROLE PRIVILEGES - CORRECTED API FIELDS =====
+{
+  "indices": [
+    {
+      "names": [
+        "taxi-trips*"
+      ],
+      "privileges": [
+        "read",
+        "view_index_metadata"
+      ],
+      "allow_restricted_indices": false
+    }
+  ],
+  "applications": [
+    {
+      "application": "kibana-.kibana",
+      "privileges": [
+        "read"
+      ],
+      "resources": [
+        "*"
+      ]
+    }
+  ]
+}
