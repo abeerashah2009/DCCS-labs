@@ -1,0 +1,28 @@
+[*] Processing /msf_read.rc for ERB directives.
+resource (/msf_read.rc)> use auxiliary/scanner/scada/modbusclient
+[*] Setting default action READ_HOLDING_REGISTERS - view all 9 actions with the show actions command
+resource (/msf_read.rc)> set RHOSTS 172.30.0.20
+RHOSTS => 172.30.0.20
+resource (/msf_read.rc)> set RPORT 502
+RPORT => 502
+resource (/msf_read.rc)> set UNIT_NUMBER 1
+UNIT_NUMBER => 1
+resource (/msf_read.rc)> set ACTION READ_REGISTERS
+ACTION => READ_REGISTERS
+resource (/msf_read.rc)> set DATA_ADDRESS 0
+DATA_ADDRESS => 0
+resource (/msf_read.rc)> set NUMBER 2
+NUMBER => 2
+resource (/msf_read.rc)> run
+[*] Running module against 172.30.0.20
+[-] 172.30.0.20:502 - Auxiliary failed: Rex::ConnectionTimeout The connection with (172.30.0.20:502) timed out.
+[-] 172.30.0.20:502 - Call stack:
+[-] 172.30.0.20:502 -   /usr/local/bundle/gems/rex-socket-0.1.71/lib/rex/socket/comm/local.rb:392:in 'Rex::Socket::Comm::Local.create_by_type'
+[-] 172.30.0.20:502 -   /usr/local/bundle/gems/rex-socket-0.1.71/lib/rex/socket/comm/local.rb:37:in 'Rex::Socket::Comm::Local.create'
+[-] 172.30.0.20:502 -   /usr/local/bundle/gems/rex-socket-0.1.71/lib/rex/socket.rb:52:in 'Rex::Socket.create_param'
+[-] 172.30.0.20:502 -   /usr/local/bundle/gems/rex-socket-0.1.71/lib/rex/socket/tcp.rb:37:in 'Rex::Socket::Tcp.create_param'
+[-] 172.30.0.20:502 -   /usr/local/bundle/gems/rex-socket-0.1.71/lib/rex/socket/tcp.rb:28:in 'Rex::Socket::Tcp.create'
+[-] 172.30.0.20:502 -   /usr/src/metasploit-framework/lib/msf/core/exploit/remote/tcp.rb:103:in 'Msf::Exploit::Remote::Tcp#connect'
+[-] 172.30.0.20:502 -   /usr/src/metasploit-framework/modules/auxiliary/scanner/scada/modbusclient.rb:432:in 'Msf::Modules::Auxiliary__Scanner__Scada__Modbusclient::MetasploitModule#run'
+[*] Auxiliary module execution completed
+resource (/msf_read.rc)> exit

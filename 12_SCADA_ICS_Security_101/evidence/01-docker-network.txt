@@ -1,0 +1,43 @@
+===== SCADA DOCKER NETWORK =====
+Thu Dec  3 04:27:01 UTC 2026
+[
+    {
+        "Name": "scadanet",
+        "Id": "5f6945881dda736f95ef7c92d2d36ed65a0bf71f5c6cd9bff9a6d3da72870e26",
+        "Created": "2026-12-03T04:26:52.760300039Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.30.0.0/24",
+                    "Gateway": "172.30.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {},
+        "Containers": {},
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.30.0.0/24": {
+                        "IPsInUse": 3,
+                        "DynamicIPsAvailable": 253
+                    }
+                }
+            }
+        }
+    }
+]

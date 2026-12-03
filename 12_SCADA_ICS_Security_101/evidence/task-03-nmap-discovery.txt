@@ -1,0 +1,48 @@
+===== TASK 3: NMAP MODBUS DISCOVERY =====
+Thu Dec  3 04:34:39 UTC 2026
+
+===== MODBUS NSE SCRIPT =====
+modbus-discover.nse
+
+===== HOST MODBUS SCAN =====
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-03 04:34 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00011s latency).
+
+PORT     STATE SERVICE
+502/tcp  open  mbap
+1502/tcp open  shivadiscovery
+
+Nmap done: 1 IP address (1 host up) scanned in 0.48 seconds
+
+===== INTERNAL DOCKER NETWORK SCAN =====
+Unable to find image 'instrumentisto/nmap:latest' locally
+latest: Pulling from instrumentisto/nmap
+78140f3b72aa: Pulling fs layer
+589002ba0eae: Pulling fs layer
+1f90445fda13: Pulling fs layer
+589002ba0eae: Download complete
+1f90445fda13: Download complete
+78140f3b72aa: Download complete
+589002ba0eae: Pull complete
+1f90445fda13: Pull complete
+78140f3b72aa: Pull complete
+Digest: sha256:96f6ed194519b62421a1a1c57809e65a7f94d2aa1c8c25676f247e5e148c0827
+Status: Downloaded newer image for instrumentisto/nmap:latest
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 04:34 +0000
+===== TARGETED INTERNAL MODBUS DISCOVERY =====
+Thu Dec  3 04:40:51 UTC 2026
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 04:40 +0000
+===== TASK 3: MODBUS DISCOVERY WITH TIMEOUT =====
+Thu Dec  3 04:43:36 UTC 2026
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 04:43 +0000
+Nmap scan report for 172.30.0.20
+Host is up (0.000016s latency).
+
+PORT    STATE SERVICE
+502/tcp open  mbap
+
+Nmap done: 1 IP address (1 host up) scanned in 5.59 seconds
+Connected: True
+Unit ID 1 response: ReadHoldingRegistersResponse (2)
+Holding registers: [1500, 40]

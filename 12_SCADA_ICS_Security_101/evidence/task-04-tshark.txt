@@ -1,0 +1,11 @@
+Thu Dec  3 04:44:56 UTC 2026
+read speed: [1500]
+write successful: True
+read back: [2200]
+
+===== CLEARtext WRITE VALUE VERIFICATION =====
+Function code: 6
+Register address: 0
+Payload: 08 98
+Decimal value: 2200
+Verified from frames 8 and 9

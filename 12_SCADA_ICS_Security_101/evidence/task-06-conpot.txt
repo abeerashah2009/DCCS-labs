@@ -1,0 +1,61 @@
+WARNING:scapy.runtime:No route found for IPv6 destination :: (no default route?)
+WARNING:root:--force option specified. Using testing configuration
+2026-12-03 04:52:49,944 --force option specified. Using testing configuration
+2026-12-03 04:52:49,945 Starting Conpot using template: /home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/templates/default
+2026-12-03 04:52:49,945 Starting Conpot using configuration found in: /home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/testing.cfg
+WARNING:conpot.core.virtual_fs:Using default FS path. tar:///home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/data.tar
+2026-12-03 04:52:49,950 Using default FS path. tar:///home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/data.tar
+2026-12-03 04:52:49,951 Initializing Virtual File System at /tmp/__conpot__82rkhcmp. Source specified : tar:///home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/data.tar
+ Please wait while the system copies all specified files
+2026-12-03 04:52:49,999 Fetched 34.203.214.97 as external ip.
+2026-12-03 04:52:50,003 Conpot modbus initialized
+2026-12-03 04:52:50,004 Found and enabled modbus protocol.
+2026-12-03 04:52:50,005 Conpot S7Comm initialized
+2026-12-03 04:52:50,006 Found and enabled s7comm protocol.
+2026-12-03 04:52:50,007 Found and enabled http protocol.
+2026-12-03 04:52:50,008 Found and enabled snmp protocol.
+2026-12-03 04:52:50,010 Conpot Bacnet initialized using the /home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/templates/default/bacnet/bacnet.xml template.
+2026-12-03 04:52:50,010 Found and enabled bacnet protocol.
+2026-12-03 04:52:50,011 IPMI BMC initialized.
+2026-12-03 04:52:50,012 Conpot IPMI initialized using /home/conpot/.local/lib/python3.6/site-packages/conpot-0.6.0-py3.6.egg/conpot/templates/default/ipmi/ipmi.xml template
+2026-12-03 04:52:50,012 Found and enabled ipmi protocol.
+2026-12-03 04:52:50,014 Class    22/0x0016, Instance   1, Attribute     1 <== [{'class': 22}, {'instance': 1}, {'attribute': 1}]
+2026-12-03 04:52:50,014 Class    22/0x0016, Instance   1, Attribute     2 <== [{'class': 22}, {'instance': 1}, {'attribute': 2}]
+2026-12-03 04:52:50,014 Class    22/0x0016, Instance   1, Attribute     1 <== [{'class': 22}, {'instance': 1}, {'attribute': 1}]
+2026-12-03 04:52:50,015 Class    22/0x0016, Instance   1, Attribute     3 <== [{'class': 22}, {'instance': 1}, {'attribute': 3}]
+2026-12-03 04:52:50,015 Class    22/0x0016, Instance   1, Attribute     1 <== [{'class': 22}, {'instance': 1}, {'attribute': 1}]
+2026-12-03 04:52:50,016 Class    22/0x0016, Instance   1, Attribute     2 <== [{'class': 22}, {'instance': 1}, {'attribute': 2}]
+2026-12-03 04:52:50,016 Found and enabled enip protocol.
+2026-12-03 04:52:50,019 Creating persistent data store for protocol: ftp
+2026-12-03 04:52:50,025 FTP Serving File System at /data/ftp/ in vfs. FTP data_fs sub directory: /ftp
+2026-12-03 04:52:50,034 Found and enabled ftp protocol.
+2026-12-03 04:52:50,035 Creating persistent data store for protocol: tftp
+2026-12-03 04:52:50,040 TFTP Serving File System at /data/tftp/ in vfs. TFTP data_fs sub directory: /tftp
+2026-12-03 04:52:50,042 Found and enabled tftp protocol.
+2026-12-03 04:52:50,043 No proxy template found. Service will remain unconfigured/stopped.
+2026-12-03 04:52:50,043 Modbus server started on: ('0.0.0.0', 5020)
+2026-12-03 04:52:50,044 S7Comm server started on: ('0.0.0.0', 10201)
+2026-12-03 04:52:50,044 HTTP server started on: ('0.0.0.0', 8800)
+2026-12-03 04:52:50,299 SNMP server started on: ('0.0.0.0', 16100)
+2026-12-03 04:52:50,301 Bacnet server started on: ('0.0.0.0', 47808)
+2026-12-03 04:52:50,302 IPMI server started on: ('0.0.0.0', 6230)
+2026-12-03 04:52:50,302 handle server PID [    1] running on ('0.0.0.0', 44818)
+2026-12-03 04:52:50,302 handle server PID [    1] responding to external done/disable signal in object 130325677443208
+2026-12-03 04:52:50,303 FTP server started on: ('0.0.0.0', 2121)
+2026-12-03 04:52:50,303 Starting TFTP server at ('0.0.0.0', 6969)
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 04:53 +0000
+Nmap scan report for 172.30.0.30
+Host is up (0.000016s latency).
+
+PORT     STATE SERVICE
+5020/tcp open  zenginkyo-1
+
+Nmap done: 1 IP address (1 host up) scanned in 0.36 seconds
+2026-12-03 04:52:50,003 Conpot modbus initialized
+2026-12-03 04:52:50,004 Found and enabled modbus protocol.
+2026-12-03 04:52:50,043 Modbus server started on: ('0.0.0.0', 5020)
+2026-12-03 04:53:25,646 New modbus session from 172.30.0.2 (23765892-2543-445e-81a7-a710bbba943c)
+2026-12-03 04:53:25,648 New Modbus connection from 172.30.0.2:55414. (23765892-2543-445e-81a7-a710bbba943c)
+ERROR:conpot.protocols.modbus.modbus_server:Exception occurred in ModbusServer.handle() at sock.recv(): [Errno 104] Connection reset by peer
+2026-12-03 04:53:25,651 Exception occurred in ModbusServer.handle() at sock.recv(): [Errno 104] Connection reset by peer
+2026-12-03 04:53:25,653 Modbus client disconnected. (23765892-2543-445e-81a7-a710bbba943c)
