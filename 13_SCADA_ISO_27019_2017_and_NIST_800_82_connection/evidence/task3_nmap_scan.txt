@@ -1,0 +1,41 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-03 06:16 +0000
+Nmap scan report for plc.ot_lan (172.30.0.10)
+Host is up (0.000014s latency).
+
+PORT      STATE  SERVICE     VERSION
+102/tcp   open   iso-tsap    Siemens S7 PLC
+| fingerprint-strings:
+|   TerminalServerCookie:
+|_    Cookie: mstshash=nmap
+| s7-info:
+|   Module: 6ES7 315-2EH14-0AB0
+|   Basic Hardware: 6ES7 315-2EH14-0AB0
+|   Version: 3.2.6
+|   System Name: SNAP7-SERVER
+|   Module Type: CPU 315-2 PN/DP
+|   Serial Number: S C-C2UR28922012
+|_  Copyright: Original Siemens Equipment
+502/tcp   open   modbus      Modbus TCP
+| modbus-discover:
+|   sid 0x1:
+|_    error: ILLEGAL FUNCTION
+5020/tcp  closed zenginkyo-1
+8080/tcp  open   http        Werkzeug httpd 2.3.7 (Python 3.13.5)
+|_http-server-header: Werkzeug/2.3.7 Python/3.13.5
+10201/tcp closed rsms
+MAC Address: FE:B2:C8:90:CA:A2 (Unknown)
+Service Info: Device: specialized
+
+Nmap scan report for conpot.ot_lan (172.30.0.20)
+Host is up (0.000055s latency).
+
+PORT      STATE  SERVICE      VERSION
+102/tcp   closed iso-tsap
+502/tcp   closed mbap
+5020/tcp  open   zenginkyo-1?
+8080/tcp  closed http-proxy
+10201/tcp open   rsms?
+MAC Address: 3E:26:45:01:19:1B (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 2 IP addresses (2 hosts up) scanned in 151.80 seconds

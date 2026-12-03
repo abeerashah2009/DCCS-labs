@@ -1,0 +1,18 @@
+TASK 6 - HARDENING CONTROLS
+
+PLC container: openplc:v3
+PLC OT IP: 172.30.0.10
+HMI networks: hmi_zone and ot_lan
+HMI IP on OT network: 172.30.0.2
+
+Host Modbus access:
+127.0.0.1:502 - DENIED (Connection refused)
+
+Authorised HMI:
+172.30.0.2 -> 172.30.0.10:502 - CONNECTED
+
+Unauthorised HMI:
+hmi_zone-only container -> 172.30.0.10:502 - DENIED
+
+Controls inventory:
+inventory/controls.json

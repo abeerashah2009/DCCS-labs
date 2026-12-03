@@ -1,0 +1,8 @@
+Task 5 - Modbus Write Flood Detection
+Capture: attack.pcap
+Function code 5: 120
+Function code 6: 120
+Total write packets: 240
+
+ALERT modbus write flood COUNT=240
+Expected alert exit code: 1

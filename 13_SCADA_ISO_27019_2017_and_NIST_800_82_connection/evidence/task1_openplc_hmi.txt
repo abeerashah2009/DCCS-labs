@@ -1,0 +1,19 @@
+TASK 1 - OpenPLC PLC and HMI Verification
+Thu Dec  3 06:11:15 UTC 2026
+
+===== CONTAINER STATUS =====
+CONTAINER ID   IMAGE        COMMAND                CREATED          STATUS          PORTS                                              NAMES
+c2301b964e08   openplc:v3   "./start_openplc.sh"   15 minutes ago   Up 15 minutes   127.0.0.1:502->502/tcp, 127.0.0.1:8080->8080/tcp   plc
+
+===== HMI MODBUS READ TEST =====
+coils[0-7]  : [False, False, False, False, False, False, False, False]
+holdreg[0-7]: [0, 0, 0, 0, 0, 0, 0, 0]
+
+===== PLC RUNTIME PROCESS =====
+root           1       0  0 05:55 ?        00:00:00 /bin/bash ./start_openplc.sh
+root         391      14  0 06:10 ?        00:00:00 ./core/openplc
+
+FINAL-STATE NOTE:
+This was the initial deployment snapshot. Task 6 later removed the host
+Modbus port mapping; final host access is denied. See task6_hardening.txt
+and final_validation.txt for the final hardened state.

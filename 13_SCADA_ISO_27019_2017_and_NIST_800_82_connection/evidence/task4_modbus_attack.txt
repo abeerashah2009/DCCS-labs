@@ -1,0 +1,8 @@
+Task 4 - Unauthenticated Modbus Write Test
+PLC target: 127.0.0.1:502
+writes_attempted=50 writes_ok=50
+Result: PLC accepted unauthenticated coil and register writes.
+
+Post-attack PLC poll:
+coils[0-7]  : [True, False, False, False, False, False, False, False]
+holdreg[0-7]: [1337, 0, 0, 0, 0, 0, 0, 0]

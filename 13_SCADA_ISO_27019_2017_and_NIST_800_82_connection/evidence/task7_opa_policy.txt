@@ -1,0 +1,10 @@
+TASK 7 - OPA / REGO POLICY VALIDATION
+
+OPA VERSION:
+Version: 0.68.0
+
+CLEAN INVENTORY:
+[]
+
+BROKEN INVENTORY:
+["control C-SEG-01 missing NIST 800-82 mapping"]

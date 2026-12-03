@@ -1,0 +1,11 @@
+PASS - T1 PLC running
+PASS - T2 Conpot running
+PASS - T2 Conpot modbus
+PASS - T3 discovery inventory
+PASS - T5 detection alerts
+PASS - T6 authorised HMI reaches PLC
+PASS - T6 host cannot reach 502
+PASS - T7 OPA clean inventory compliant
+PASS - T7 OPA catches violation
+-----
+ALL CHECKS PASSED

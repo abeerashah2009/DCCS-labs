@@ -1,0 +1,19 @@
+{
+  "scan_date": "2026-12-03",
+  "assets": [
+    {
+      "ip": "172.30.0.10",
+      "role": "PLC",
+      "software": "OpenPLC",
+      "modbus_tcp_open": true,
+      "auth_required": false
+    },
+    {
+      "ip": "172.30.0.20",
+      "role": "honeypot",
+      "software": "Conpot",
+      "modbus_tcp_open": true,
+      "auth_required": false
+    }
+  ]
+}
