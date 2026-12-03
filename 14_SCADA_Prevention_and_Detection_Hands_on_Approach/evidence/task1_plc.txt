@@ -1,0 +1,8 @@
+Task 1 - Modbus/TCP PLC Simulator
+Network: scada-net
+PLC IP: 172.30.0.10
+Port: 5020
+CONTAINER ID   IMAGE              COMMAND                  CREATED         STATUS          PORTS     NAMES
+3695d29bdfd4   python:3.11-slim   "bash -c 'pip instal…"   2 minutes ago   Up 36 seconds             plc
+coils  : [True, False, False, False, False, False, False, False, False, False]
+hregs  : [42, 80, 0, 0, 0, 0, 0, 0, 0, 0]

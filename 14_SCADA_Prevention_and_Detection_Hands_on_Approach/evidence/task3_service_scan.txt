@@ -1,0 +1,13 @@
+# Nmap 7.94SVN scan initiated Thu Dec  3 09:51:41 2026 as: nmap -sV -p 5020 -oN evidence/task3_service_scan.txt 172.30.0.10
+Nmap scan report for ip-172-30-0-10.ec2.internal (172.30.0.10)
+Host is up (0.000027s latency).
+
+PORT     STATE SERVICE      VERSION
+5020/tcp open  zenginkyo-1?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5020-TCP:V=7.94SVN%I=7%D=12/3%Time=6B113C3F%P=x86_64-pc-linux-gnu%r
+SF:(afp,9,"\0\0\0\0\0\x03\0\x80\x01");
+MAC Address: E6:7A:F5:8D:84:0F (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec  3 09:54:13 2026 -- 1 IP address (1 host up) scanned in 152.49 seconds

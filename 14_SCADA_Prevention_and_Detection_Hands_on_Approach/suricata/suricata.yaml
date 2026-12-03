@@ -1,0 +1,19 @@
+%YAML 1.1
+---
+default-log-dir: /tmp/suricata-lab
+outputs:
+  - eve-log:
+      enabled: yes
+      filetype: regular
+      filename: eve.json
+      types:
+        - alert
+app-layer:
+  protocols:
+    modbus:
+      enabled: yes
+      detection-ports:
+        dp: 5020
+default-rule-path: /home/ubuntu/DCCS-labs/14_SCADA_Prevention_and_Detection_Hands_on_Approach/suricata/rules
+rule-files:
+  - scada.rules

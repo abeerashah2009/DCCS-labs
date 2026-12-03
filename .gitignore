@@ -33,3 +33,7 @@ dist/
 .env.*
 !.env.example
 lab.env
+
+# SCADA lab runtime files
+14_SCADA_Prevention_and_Detection_Hands_on_Approach/hmi.log
+14_SCADA_Prevention_and_Detection_Hands_on_Approach/hmi.pid

@@ -1,0 +1,16 @@
+SCADA Lab Environment Setup
+2026-12-03T09:40:58+00:00
+Ubuntu:
+Ubuntu 24.04.5 LTS
+Python:
+Python 3.12.3
+PyModbus:
+3.6.9
+Docker:
+29.9.0
+Network:
+scada-net bridge 172.30.0.0/24
+Tools:
+Nmap version 7.94SVN ( https://nmap.org )
+TShark (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3).
+tcpdump version 4.99.4

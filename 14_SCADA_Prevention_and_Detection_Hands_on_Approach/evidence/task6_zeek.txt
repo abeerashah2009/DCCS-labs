@@ -1,0 +1,5 @@
+Task 6 - Zeek Modbus Protocol Hunting
+zeek version 8.0.12
+Write operations:
+      2 WRITE_SINGLE_COIL
+      2 WRITE_SINGLE_REGISTER

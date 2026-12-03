@@ -1,0 +1,9 @@
+Task 2 - Legitimate HMI Baseline Traffic
+PLC: 172.30.0.10:5020
+  49264 python
+nohup: ignoring input
+HMI polling 172.30.0.10:5020 (Ctrl-C to stop)
+tank_level=42  pump_on=True
+tank_level=42  pump_on=True
+tank_level=42  pump_on=True
+tank_level=42  pump_on=True

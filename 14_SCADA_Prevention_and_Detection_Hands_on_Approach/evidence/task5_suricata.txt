@@ -1,0 +1,8 @@
+Task 5 - Suricata Modbus Attack Detection
+Suricata version:
+This is Suricata version 7.0.3 RELEASE
+
+Rules loaded: 5
+Detected alerts:
+1000001 SCADA Modbus Write Single Coil (FC5)
+1000002 SCADA Modbus Write Single Register (FC6)

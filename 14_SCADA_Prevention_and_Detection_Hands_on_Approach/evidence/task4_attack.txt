@@ -1,0 +1,10 @@
+Task 4 - Unauthorized Modbus Write Attack
+PLC: 172.30.0.10:5020
+Network: scada-net
+Coil 0 write: False (FC 5)
+Holding register 1 write: 999 (FC 6)
+Verified PLC coils: [False, False]
+Verified PLC holding registers: [42, 999]
+PCAP: pcaps/attack.pcap
+Captured packets: 76
+Verified function codes: FC 5 and FC 6
