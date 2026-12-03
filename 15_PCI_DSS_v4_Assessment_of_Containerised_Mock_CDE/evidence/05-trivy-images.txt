@@ -1,0 +1,33 @@
+Task 5 - Trivy Container Image Vulnerability Assessment
+
+Assessment date: 2026-12-03
+Scanner: Trivy 0.69.3
+Database: Successfully downloaded and initialized
+Severity filter: HIGH, CRITICAL
+
+Scanned images:
+1. postgres:15-alpine
+   HIGH: 39 | CRITICAL: 1 | Total: 40
+
+2. nginx:1.27-alpine
+   HIGH: 77 | CRITICAL: 3 | Total: 80
+
+3. python:3.11-alpine
+   HIGH: 25 | CRITICAL: 0 | Total: 25
+
+Combined findings:
+HIGH: 141
+CRITICAL: 4
+Total: 145
+
+Detailed table reports:
+- 05-trivy-postgres.txt
+- 05-trivy-nginx.txt
+- 05-trivy-python.txt
+
+Machine-readable PostgreSQL report:
+- 05-trivy-postgres.json
+- JSON validation: Passed
+
+Findings are recorded for remediation. These results do not
+represent a clean scan or PCI DSS certification.

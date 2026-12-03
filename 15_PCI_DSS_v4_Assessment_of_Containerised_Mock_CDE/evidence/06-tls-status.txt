@@ -1,0 +1,29 @@
+Task 6 - TLS and Cryptography Assessment
+Assessment date: 2026-12-03
+Target: Mock CDE Nginx frontend, host port 18443
+
+Tools: sslscan and testssl.sh
+
+BEFORE:
+- TLS 1.0: Disabled
+- TLS 1.1: Disabled
+- TLS 1.2: Enabled
+- TLS 1.3: Not offered
+
+REMEDIATION:
+- Configured TLS 1.2 and TLS 1.3 only.
+- Restricted TLS 1.2 cipher list to ECDHE-RSA AES-GCM suites.
+- Nginx configuration test passed.
+- Recreated only the web container to apply the updated bind-mounted configuration.
+- Effective running configuration verified.
+
+AFTER:
+- TLS 1.0: Disabled
+- TLS 1.1: Disabled
+- TLS 1.2: Enabled
+- TLS 1.3: Enabled
+- Strong TLS 1.2 and TLS 1.3 cipher suites observed.
+- HTTPS endpoint returned HTTP 200.
+
+Both scanners confirmed TLS 1.0 and TLS 1.1 are not offered.
+TLS 1.3 is now successfully offered.

@@ -1,0 +1,18 @@
+Task 1 - Mock CDE build verification
+2026-12-03T14:49:15+00:00
+
+NAME            IMAGE                COMMAND                  SERVICE     CREATED              STATUS          PORTS
+cde-api         python:3.11-alpine   "sh -c 'mkdir -p /lo…"   api         About a minute ago   Up 37 seconds   
+cde-db          postgres:15-alpine   "docker-entrypoint.s…"   db          38 seconds ago       Up 36 seconds   0.0.0.0:15432->5432/tcp, [::]:15432->5432/tcp
+cde-web         nginx:1.27-alpine    "/docker-entrypoint.…"   web         38 seconds ago       Up 37 seconds   80/tcp, 0.0.0.0:18443->8443/tcp, [::]:18443->8443/tcp
+oos-marketing   nginx:1.27-alpine    "/docker-entrypoint.…"   marketing   About a minute ago   Up 36 seconds   80/tcp
+
+Web response:
+mock payment page
+
+Database customer count:
+ count 
+-------
+     3
+(1 row)
+

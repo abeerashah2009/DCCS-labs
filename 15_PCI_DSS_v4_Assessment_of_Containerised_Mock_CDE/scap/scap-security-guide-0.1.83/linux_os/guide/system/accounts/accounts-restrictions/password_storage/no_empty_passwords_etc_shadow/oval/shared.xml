@@ -1,0 +1,21 @@
+<def-group>
+  <definition class="compliance" id="{{{ rule_id }}}" version="1">
+    {{{ oval_metadata("The file /etc/shadow shows that there aren't empty passwords", rule_title=rule_title) }}}
+    <criteria>
+      <criterion comment="make sure there aren't blank or null passwords in /etc/shadow"
+      test_ref="test_no_empty_passwords_etc_shadow" />
+    </criteria>
+  </definition>
+  <unix:shadow_test check="all" check_existence="none_exist" version="1"
+  id="test_no_empty_passwords_etc_shadow"
+  comment="make sure there aren't blank or null passwords in /etc/shadow">
+    <unix:object object_ref="obj_no_empty_passwords_etc_shadow" />
+  </unix:shadow_test>
+  <unix:shadow_object id="obj_no_empty_passwords_etc_shadow" version="1">
+    <unix:username operation="pattern match">.*</unix:username>
+    <filter action="exclude">state_no_empty_passwords_etc_shadow_nonempty</filter>
+  </unix:shadow_object>
+  <unix:shadow_state id="state_no_empty_passwords_etc_shadow_nonempty" version="1">
+    <unix:password operation="pattern match">.+</unix:password>
+  </unix:shadow_state>
+</def-group>

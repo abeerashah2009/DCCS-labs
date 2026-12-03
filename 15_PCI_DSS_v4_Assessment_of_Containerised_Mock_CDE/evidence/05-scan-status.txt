@@ -1,0 +1,20 @@
+Task 5 - Requirement 11.3 Vulnerability Scanning
+
+Trivy 0.69.3 successfully scanned all three local CDE images
+using the HIGH and CRITICAL severity filter.
+
+PostgreSQL: 39 HIGH, 1 CRITICAL
+Nginx:      77 HIGH, 3 CRITICAL
+Python:     25 HIGH, 0 CRITICAL
+
+Combined: 141 HIGH, 4 CRITICAL, 145 total findings.
+
+PostgreSQL JSON report was generated and validated.
+Detailed text reports are saved for all three images.
+
+Greenbone/OpenVAS:
+Optional live scan was skipped. Feed synchronisation and
+scanner configuration were not completed.
+
+Remediation is required for identified image vulnerabilities.
+No clean scan or PCI DSS certification is claimed.

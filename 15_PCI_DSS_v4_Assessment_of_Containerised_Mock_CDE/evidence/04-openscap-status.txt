@@ -1,0 +1,32 @@
+Task 4 - OpenSCAP CIS Level 1 Server Assessment
+
+Assessment date: 2026-12-03
+Host OS: Ubuntu 24.04.5 LTS
+Benchmark: SCAP Security Guide 0.1.83
+Profile: CIS Ubuntu Linux 24.04 LTS Benchmark - Level 1 Server
+Profile ID: xccdf_org.ssgproject.content_profile_cis_level1_server
+
+Assessment result:
+Score: 59.644066%
+Pass: 224
+Fail: 143
+Not applicable: 41
+Not selected: 240
+Total rule results: 648
+
+OpenSCAP exit code: 2
+Interpretation: Assessment completed with failed security checks.
+This result is not a PCI DSS compliance certification.
+
+Evidence:
+- 04-oscap-console.txt
+- 04-oscap-results.xml
+- 04-oscap-report.html
+
+Lynis:
+Hardening index: 63
+Detailed report: 04-lynis-report.dat
+
+Platform note:
+The assessment used the Ubuntu 24.04 CIS profile because the host
+runs Ubuntu 24.04.5 LTS. The Ubuntu 22.04 benchmark was not applied.

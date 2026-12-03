@@ -1,0 +1,6 @@
+===== postgres:15-alpine =====
+Image=[postgres:15-alpine] ID=sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875 OS=linux Architecture=amd64
+===== nginx:1.27-alpine =====
+Image=[nginx:1.27-alpine] ID=sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10 OS=linux Architecture=amd64
+===== python:3.11-alpine =====
+Image=[python:3.11-alpine] ID=sha256:7fbad8e4652eae0186429a6f26cf5b23e27e8c6fd7ac4d0cfd7a6988cdeea1e1 OS=linux Architecture=amd64

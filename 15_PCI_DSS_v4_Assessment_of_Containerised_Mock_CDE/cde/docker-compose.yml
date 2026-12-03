@@ -1,0 +1,45 @@
+services:
+  web:
+    image: nginx:1.27-alpine
+    container_name: cde-web
+    ports:
+      - "18443:8443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    networks:
+      - cde-net
+
+  api:
+    image: python:3.11-alpine
+    container_name: cde-api
+    command: sh -c "mkdir -p /logs && cp /seed/app-transactions.log /logs/ && tail -f /dev/null"
+    volumes:
+      - ./app-transactions.log:/seed/app-transactions.log:ro
+    networks:
+      - cde-net
+
+  db:
+    image: postgres:15-alpine
+    container_name: cde-db
+    environment:
+      POSTGRES_PASSWORD: changeit
+      POSTGRES_DB: payments
+    volumes:
+      - ./initdb.sql:/docker-entrypoint-initdb.d/initdb.sql:ro
+    ports:
+      - "15432:5432"
+    networks:
+      - cde-net
+
+  marketing:
+    image: nginx:1.27-alpine
+    container_name: oos-marketing
+    networks:
+      - oos-net
+
+networks:
+  cde-net:
+    driver: bridge
+  oos-net:
+    driver: bridge

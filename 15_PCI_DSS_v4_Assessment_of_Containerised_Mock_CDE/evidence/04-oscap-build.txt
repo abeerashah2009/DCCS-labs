@@ -1,0 +1,10 @@
+OpenSCAP benchmark preparation
+
+SCAP Security Guide release: 0.1.83
+Source archive: scap-security-guide-0.1.83.tar.bz2
+Source archive SHA-512 verification: OK
+Product built: ubuntu2404
+Datastream: build/ssg-ubuntu2404-ds.xml
+Profile used: cis_level1_server
+Assessment results: evidence/04-oscap-results.xml
+HTML report: evidence/04-oscap-report.html

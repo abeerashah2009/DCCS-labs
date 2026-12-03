@@ -1,0 +1,102 @@
+product: fedora
+full_name: Fedora
+type: platform
+
+benchmark_id: FEDORA
+benchmark_root: "../../linux_os/guide"
+components_root: "../../components"
+
+profiles_root: "./profiles"
+
+pkg_manager: "dnf"
+
+init_system: "systemd"
+
+groups:
+  dedicated_ssh_keyowner:
+    name: ssh_keys
+
+sshd_distributed_config: "true"
+
+dconf_gdm_dir: "distro.d"
+
+cpes_root: "../../shared/applicability"
+cpes:
+  - fedora_45:
+      name: "cpe:/o:fedoraproject:fedora:45"
+      title: "Fedora 45"
+      check_id: installed_OS_is_fedora
+
+  - fedora_44:
+      name: "cpe:/o:fedoraproject:fedora:44"
+      title: "Fedora 44"
+      check_id: installed_OS_is_fedora
+
+  - fedora_43:
+      name: "cpe:/o:fedoraproject:fedora:43"
+      title: "Fedora 43"
+      check_id: installed_OS_is_fedora
+
+  - fedora_42:
+      name: "cpe:/o:fedoraproject:fedora:42"
+      title: "Fedora 42"
+      check_id: installed_OS_is_fedora
+
+  - fedora_41:
+      name: "cpe:/o:fedoraproject:fedora:41"
+      title: "Fedora 41"
+      check_id: installed_OS_is_fedora
+
+  - fedora_40:
+      name: "cpe:/o:fedoraproject:fedora:40"
+      title: "Fedora 40"
+      check_id: installed_OS_is_fedora
+
+  - fedora_39:
+      name: "cpe:/o:fedoraproject:fedora:39"
+      title: "Fedora 39"
+      check_id: installed_OS_is_fedora
+
+# Retrieve the fingerprint as follows:
+#   gpg --show-keys --with-fingerprint --with-colons "/etc/pki/rpm-gpg/RPM-GPG-KEY-fedora-<version>-primary" | grep '^fpr' | cut -d ":" -f 10
+# For current supported releases, this can be verified by comparing it to the keys published on:
+#   https://getfedora.org/keys/
+rawhide_version: 46
+rawhide_release_fingerprint: "D924B10D3E810DABDD8B56B596E7E91491211FCE"
+# The shortened version of the key, to be used for the pkg_version variable can be derived as follows:
+#   gpg --show-keys --keyid-format short "/etc/pki/rpm-gpg/RPM-GPG-KEY-fedora-<version>-primary" | grep 'rsa' | cut -d "/" -f 2 | awk '{print $1}'
+# Alternatively, you can simply take the last 8 digits of the fingerprint above.
+# For currently supported releases, this can also be verified by comparing it to the keyid values published on:
+#   https://getfedora.org/keys/
+rawhide_pkg_version: "91211fce"
+# The pkg_release can be derived as follows:
+#   rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-fedora-<version>-primary
+#   rpm -q gpg-pubkey --qf '%{VERSION}-%{RELEASE}-%{SUMMARY}\n' | grep -i <pkg_version> | cut -f 2 -d -
+# rpm 4 sets the package's version to pkg_version, rpm 6 to the fingerprint in lower case.
+rawhide_pkg_release: "697c9899"
+
+future_version: 45
+future_release_fingerprint: "4F50A6114CD5C6976A7F1179655A4B02F577861E"
+future_pkg_version: "f577861e"
+future_pkg_release: "6888bc98"
+
+latest_version: 44
+latest_release_fingerprint: "36F612DCF27F7D1A48A835E4DBFCF71C6D9F90A6"
+latest_pkg_version: "6d9f90a6"
+latest_pkg_release: "6786af3b"
+
+previous_version: 43
+previous_release_fingerprint: "C6E7F081CF80E13146676E88829B606631645531"
+previous_pkg_version: "31645531"
+previous_pkg_release: "66b6dccf"
+
+# Mapping of CPE platform to package
+platform_package_overrides:
+  login_defs: "shadow-utils"
+  linux-base: "kernel-core"
+
+reference_uris:
+  cis: 'https://workbench.cisecurity.org/communities/101'
+
+journald_conf_dir_path: /etc/systemd/journald.conf.d
+rsyslog_cafile: /etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem

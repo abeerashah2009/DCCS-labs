@@ -1,0 +1,3 @@
+-w /etc/shadow -p rwa -k pci_auth
+-w /etc/passwd -p wa -k pci_auth
+-w /home -p wa -k pci_files

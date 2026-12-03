@@ -1,0 +1,19 @@
+# Offline mode disables installation of requirements.yml and schema refreshing
+# We can run parallel and runs can take long time, so avoid timeouts and failed
+# tests.
+offline: true
+
+skip_list:
+  - '204' # Lines should be no longer than 160 chars
+  - no-tabs # Rule permissions_local_var_log uses explicit \t character
+  - yaml # There is no use of using ansible-lint to run yamllint as yamllint has own test
+  - fqcn[action-core] # Most playbooks use old format currently, so skip for now.
+  - fqcn[action] # ditto
+  - jinja[spacing] # Too numerous now
+  - key-order[task] # Too numerous now
+  - no-free-form # Too numerous now
+  - name[template] # Style choice to skip this rule
+  - command-instead-of-module # Raw command tasks are rewritten to the ssg_hardening module during Ansible collection assembly
+
+kinds:
+  - playbook: "**/*.yml"

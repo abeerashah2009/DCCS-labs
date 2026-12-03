@@ -1,0 +1,9 @@
+Task 5 - Greenbone / OpenVAS Scanner
+
+A full Greenbone scan was not performed.
+The optional Greenbone community scanner was skipped because
+feed synchronisation is large and time-consuming.
+
+A full network vulnerability assessment requires a configured
+scanner and synchronised vulnerability feeds.
+Scanner availability and scan results are not claimed.

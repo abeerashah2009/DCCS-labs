@@ -1,0 +1,14 @@
+# Sensitive assessment exports - retain locally, never publish
+evidence/07-api-log.txt
+evidence/07-db-dump.sql
+
+# Private TLS material
+cde/certs/server.key
+
+# Python generated files
+__pycache__/
+scripts/__pycache__/
+*.py[cod]
+
+# Local validation helper
+validate.sh

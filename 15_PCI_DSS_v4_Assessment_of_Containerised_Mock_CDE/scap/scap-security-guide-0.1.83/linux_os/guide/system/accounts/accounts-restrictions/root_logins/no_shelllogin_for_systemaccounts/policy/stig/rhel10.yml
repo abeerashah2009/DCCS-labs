@@ -1,0 +1,23 @@
+srg_requirement: |-
+    {{{ full_name }}} must not assign an interactive login shell for system accounts.
+
+fixtext: |-
+    Configure {{{ full_name }}} so that all noninteractive accounts on the system do not have an interactive shell assigned to them.
+
+    If the system account needs a shell assigned for mission operations, document the need with the information system security officer (ISSO).
+
+    Run the following command to disable the interactive shell for a specific noninteractive user account:
+
+    $ sudo usermod --shell /usr/sbin/nologin &lt;user&gt;
+
+checktext: |-
+    Verify that {{{ full_name }}} system accounts do not have an interactive login shell.
+
+    Run the following command to list any system account (UID &lt; 1000) that has an interactive shell, excluding authorized system utility accounts (root, sync, shutdown, halt):
+
+    $ awk -F: '(($3 &gt; 0 &amp;&amp; $3 &lt; 1000) &amp;&amp; $1 !~ /^(halt|sync|shutdown)$/ &amp;&amp; $7 !~ /(nologin|false)$/) {print $1 ":" $3 ":" $7}' /etc/passwd
+
+    If the command returns any output, this is a finding.
+
+vuldiscussion: |-
+    Ensuring shells are not given to system accounts upon login makes it more difficult for attackers to use system accounts.

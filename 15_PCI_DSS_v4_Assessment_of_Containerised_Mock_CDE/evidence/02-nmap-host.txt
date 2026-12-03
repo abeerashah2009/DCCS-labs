@@ -1,0 +1,12 @@
+# Nmap 7.94SVN scan initiated Thu Dec  3 14:51:07 2026 as: nmap -sT -p 1-10000 -oN evidence/02-nmap-host.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00014s latency).
+Not shown: 9995 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+6010/tcp open  x11
+8097/tcp open  sac
+8443/tcp open  https-alt
+9999/tcp open  abyss
+
+# Nmap done at Thu Dec  3 14:51:07 2026 -- 1 IP address (1 host up) scanned in 0.29 seconds
