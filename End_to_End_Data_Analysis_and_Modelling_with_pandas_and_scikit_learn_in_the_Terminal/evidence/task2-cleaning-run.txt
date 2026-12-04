@@ -1,0 +1,27 @@
+Rows: 891  Columns: 21
+Remaining missing values: 0
+
+Title counts:
+Title
+Mr        517
+Miss      185
+Mrs       126
+Master     40
+Rare       23
+
+Embarked counts:
+Embarked
+S    646
+C    168
+Q     77
+
+Median age by Title:
+Title
+Master     3.5
+Miss      21.0
+Mr        30.0
+Mrs       35.0
+Rare      48.5
+
+Travelling alone: 537  With cabin record: 204
+Wrote data/processed/titanic_clean.csv

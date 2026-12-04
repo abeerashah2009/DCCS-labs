@@ -1,0 +1,4 @@
+p_sex < 1e-50: True
+Cramer's V: 0.541
+Embarked test complete: True
+Embarked significant: True

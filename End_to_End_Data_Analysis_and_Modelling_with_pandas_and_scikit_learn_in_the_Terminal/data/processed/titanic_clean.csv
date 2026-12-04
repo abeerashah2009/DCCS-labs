@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked,Title,FamilySize,IsAlone,HasCabin,Deck,AgeBand,LogFare,port_name,country,latitude,longitude
+1,0,3,"Braund, Mr. Owen Harris",male,22.0,1,0,7.25,S,Mr,2,0,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",female,38.0,1,0,71.2833,C,Mrs,2,0,1,C,adult,4.2805931204649,Cherbourg,France,49.6337,-1.6221
+3,1,3,"Heikkinen, Miss. Laina",female,26.0,0,0,7.925,S,Miss,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",female,35.0,1,0,53.1,S,Mrs,2,0,1,C,young_adult,3.9908341858524357,Southampton,England,50.9097,-1.4044
+5,0,3,"Allen, Mr. William Henry",male,35.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+6,0,3,"Moran, Mr. James",male,30.0,0,0,8.4583,Q,Mr,1,1,0,U,young_adult,2.246892662898172,Queenstown,Ireland,51.8503,-8.2967
+7,0,1,"McCarthy, Mr. Timothy J",male,54.0,0,0,51.8625,S,Mr,1,1,1,E,adult,3.967694202798607,Southampton,England,50.9097,-1.4044
+8,0,3,"Palsson, Master. Gosta Leonard",male,2.0,3,1,21.075,S,Master,5,0,0,U,child,3.0944457464900235,Southampton,England,50.9097,-1.4044
+9,1,3,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",female,27.0,0,2,11.1333,S,Mrs,3,0,0,U,young_adult,2.495953738718064,Southampton,England,50.9097,-1.4044
+10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",female,14.0,1,0,30.0708,C,Mrs,2,0,0,U,teen,3.436268471383741,Cherbourg,France,49.6337,-1.6221
+11,1,3,"Sandstrom, Miss. Marguerite Rut",female,4.0,1,1,16.7,S,Miss,3,0,1,G,child,2.8735646395797834,Southampton,England,50.9097,-1.4044
+12,1,1,"Bonnell, Miss. Elizabeth",female,58.0,0,0,26.55,S,Miss,1,1,1,C,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+13,0,3,"Saundercock, Mr. William Henry",male,20.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+14,0,3,"Andersson, Mr. Anders Johan",male,39.0,1,5,31.275,S,Mr,7,0,0,U,adult,3.4742929367327062,Southampton,England,50.9097,-1.4044
+15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",female,14.0,0,0,7.8542,S,Miss,1,1,0,U,teen,2.180891922715322,Southampton,England,50.9097,-1.4044
+16,1,2,"Hewlett, Mrs. (Mary D Kingcome) ",female,55.0,0,0,16.0,S,Mrs,1,1,0,U,adult,2.833213344056216,Southampton,England,50.9097,-1.4044
+17,0,3,"Rice, Master. Eugene",male,2.0,4,1,29.125,Q,Master,6,0,0,U,child,3.405355391810819,Queenstown,Ireland,51.8503,-8.2967
+18,1,2,"Williams, Mr. Charles Eugene",male,30.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+19,0,3,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",female,31.0,1,0,18.0,S,Mrs,2,0,0,U,young_adult,2.9444389791664403,Southampton,England,50.9097,-1.4044
+20,1,3,"Masselmani, Mrs. Fatima",female,35.0,0,0,7.225,C,Mrs,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+21,0,2,"Fynney, Mr. Joseph J",male,35.0,0,0,26.0,S,Mr,1,1,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+22,1,2,"Beesley, Mr. Lawrence",male,34.0,0,0,13.0,S,Mr,1,1,1,D,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+23,1,3,"McGowan, Miss. Anna ""Annie""",female,15.0,0,0,8.0292,Q,Miss,1,1,0,U,teen,2.2004637699272855,Queenstown,Ireland,51.8503,-8.2967
+24,1,1,"Sloper, Mr. William Thompson",male,28.0,0,0,35.5,S,Mr,1,1,1,A,young_adult,3.597312260588446,Southampton,England,50.9097,-1.4044
+25,0,3,"Palsson, Miss. Torborg Danira",female,8.0,3,1,21.075,S,Miss,5,0,0,U,child,3.0944457464900235,Southampton,England,50.9097,-1.4044
+26,1,3,"Asplund, Mrs. Carl Oscar (Selma Augusta Emilia Johansson)",female,38.0,1,5,31.3875,S,Mrs,7,0,0,U,adult,3.4777725458882283,Southampton,England,50.9097,-1.4044
+27,0,3,"Emir, Mr. Farred Chehab",male,30.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+28,0,1,"Fortune, Mr. Charles Alexander",male,19.0,3,2,263.0,S,Mr,6,0,1,C,young_adult,5.575949103146316,Southampton,England,50.9097,-1.4044
+29,1,3,"O'Dwyer, Miss. Ellen ""Nellie""",female,21.0,0,0,7.8792,Q,Miss,1,1,0,U,young_adult,2.1837114628556327,Queenstown,Ireland,51.8503,-8.2967
+30,0,3,"Todoroff, Mr. Lalio",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+31,0,1,"Uruchurtu, Don. Manuel E",male,40.0,0,0,27.7208,C,Rare,1,1,0,U,adult,3.357621598945279,Cherbourg,France,49.6337,-1.6221
+32,1,1,"Spencer, Mrs. William Augustus (Marie Eugenie)",female,35.0,1,0,146.5208,C,Mrs,2,0,1,B,young_adult,4.993969182787072,Cherbourg,France,49.6337,-1.6221
+33,1,3,"Glynn, Miss. Mary Agatha",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+34,0,2,"Wheadon, Mr. Edward H",male,66.0,0,0,10.5,S,Mr,1,1,0,U,senior,2.4423470353692043,Southampton,England,50.9097,-1.4044
+35,0,1,"Meyer, Mr. Edgar Joseph",male,28.0,1,0,82.1708,C,Mr,2,0,0,U,young_adult,4.420896324687287,Cherbourg,France,49.6337,-1.6221
+36,0,1,"Holverson, Mr. Alexander Oskar",male,42.0,1,0,52.0,S,Mr,2,0,0,U,adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+37,1,3,"Mamee, Mr. Hanna",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+38,0,3,"Cann, Mr. Ernest Charles",male,21.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+39,0,3,"Vander Planke, Miss. Augusta Maria",female,18.0,2,0,18.0,S,Miss,3,0,0,U,teen,2.9444389791664403,Southampton,England,50.9097,-1.4044
+40,1,3,"Nicola-Yarred, Miss. Jamila",female,14.0,1,0,11.2417,C,Miss,2,0,0,U,teen,2.5048481563289,Cherbourg,France,49.6337,-1.6221
+41,0,3,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",female,40.0,1,0,9.475,S,Mrs,2,0,0,U,adult,2.348991465808201,Southampton,England,50.9097,-1.4044
+42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",female,27.0,1,0,21.0,S,Mrs,2,0,0,U,young_adult,3.091042453358316,Southampton,England,50.9097,-1.4044
+43,0,3,"Kraeff, Mr. Theodor",male,30.0,0,0,7.8958,C,Mr,1,1,0,U,young_adult,2.1855792552411137,Cherbourg,France,49.6337,-1.6221
+44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",female,3.0,1,2,41.5792,C,Miss,4,0,0,U,child,3.7513658711253766,Cherbourg,France,49.6337,-1.6221
+45,1,3,"Devaney, Miss. Margaret Delia",female,19.0,0,0,7.8792,Q,Miss,1,1,0,U,young_adult,2.1837114628556327,Queenstown,Ireland,51.8503,-8.2967
+46,0,3,"Rogers, Mr. William John",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+47,0,3,"Lennon, Mr. Denis",male,30.0,1,0,15.5,Q,Mr,2,0,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+48,1,3,"O'Driscoll, Miss. Bridget",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+49,0,3,"Samaan, Mr. Youssef",male,30.0,2,0,21.6792,C,Mr,3,0,0,U,young_adult,3.1214482048688246,Cherbourg,France,49.6337,-1.6221
+50,0,3,"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",female,18.0,1,0,17.8,S,Mrs,2,0,0,U,teen,2.9338568698359038,Southampton,England,50.9097,-1.4044
+51,0,3,"Panula, Master. Juha Niilo",male,7.0,4,1,39.6875,S,Master,6,0,0,U,child,3.705920919968788,Southampton,England,50.9097,-1.4044
+52,0,3,"Nosworthy, Mr. Richard Cater",male,21.0,0,0,7.8,S,Mr,1,1,0,U,young_adult,2.174751721484161,Southampton,England,50.9097,-1.4044
+53,1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",female,49.0,1,0,76.7292,C,Mrs,2,0,1,D,adult,4.353230991152628,Cherbourg,France,49.6337,-1.6221
+54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",female,29.0,1,0,26.0,S,Mrs,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+55,0,1,"Ostby, Mr. Engelhart Cornelius",male,65.0,0,1,61.9792,C,Mr,2,0,1,B,senior,4.142804513146981,Cherbourg,France,49.6337,-1.6221
+56,1,1,"Woolner, Mr. Hugh",male,30.0,0,0,35.5,S,Mr,1,1,1,C,young_adult,3.597312260588446,Southampton,England,50.9097,-1.4044
+57,1,2,"Rugg, Miss. Emily",female,21.0,0,0,10.5,S,Miss,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+58,0,3,"Novel, Mr. Mansouer",male,28.5,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+59,1,2,"West, Miss. Constance Mirium",female,5.0,1,2,27.75,S,Miss,4,0,0,U,child,3.3586377672433594,Southampton,England,50.9097,-1.4044
+60,0,3,"Goodwin, Master. William Frederick",male,11.0,5,2,46.9,S,Master,8,0,0,U,child,3.8691155044168695,Southampton,England,50.9097,-1.4044
+61,0,3,"Sirayanian, Mr. Orsen",male,22.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+62,1,1,"Icard, Miss. Amelie",female,38.0,0,0,80.0,S,Miss,1,1,1,B,adult,4.394449154672439,Southampton,England,50.9097,-1.4044
+63,0,1,"Harris, Mr. Henry Birkhardt",male,45.0,1,0,83.475,S,Mr,2,0,1,C,adult,4.436455632600354,Southampton,England,50.9097,-1.4044
+64,0,3,"Skoog, Master. Harald",male,4.0,3,2,27.9,S,Master,6,0,0,U,child,3.3638415951183864,Southampton,England,50.9097,-1.4044
+65,0,1,"Stewart, Mr. Albert A",male,30.0,0,0,27.7208,C,Mr,1,1,0,U,young_adult,3.357621598945279,Cherbourg,France,49.6337,-1.6221
+66,1,3,"Moubarek, Master. Gerios",male,3.5,1,1,15.2458,C,Master,3,0,0,U,child,2.7878344138303452,Cherbourg,France,49.6337,-1.6221
+67,1,2,"Nye, Mrs. (Elizabeth Ramell)",female,29.0,0,0,10.5,S,Mrs,1,1,1,F,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+68,0,3,"Crease, Mr. Ernest James",male,19.0,0,0,8.1583,S,Mr,1,1,0,U,young_adult,2.2146605719425225,Southampton,England,50.9097,-1.4044
+69,1,3,"Andersson, Miss. Erna Alexandra",female,17.0,4,2,7.925,S,Miss,7,0,0,U,teen,2.188856327665703,Southampton,England,50.9097,-1.4044
+70,0,3,"Kink, Mr. Vincenz",male,26.0,2,0,8.6625,S,Mr,3,0,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+71,0,2,"Jenkin, Mr. Stephen Curnow",male,32.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+72,0,3,"Goodwin, Miss. Lillian Amy",female,16.0,5,2,46.9,S,Miss,8,0,0,U,teen,3.8691155044168695,Southampton,England,50.9097,-1.4044
+73,0,2,"Hood, Mr. Ambrose Jr",male,21.0,0,0,73.5,S,Mr,1,1,0,U,young_adult,4.310799125385514,Southampton,England,50.9097,-1.4044
+74,0,3,"Chronopoulos, Mr. Apostolos",male,26.0,1,0,14.4542,C,Mr,2,0,0,U,young_adult,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+75,1,3,"Bing, Mr. Lee",male,32.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+76,0,3,"Moen, Mr. Sigurd Hansen",male,25.0,0,0,7.65,S,Mr,1,1,1,F,young_adult,2.157559320943788,Southampton,England,50.9097,-1.4044
+77,0,3,"Staneff, Mr. Ivan",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+78,0,3,"Moutal, Mr. Rahamin Haim",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+79,1,2,"Caldwell, Master. Alden Gates",male,0.83,0,2,29.0,S,Master,3,0,0,U,child,3.4011973816621555,Southampton,England,50.9097,-1.4044
+80,1,3,"Dowdell, Miss. Elizabeth",female,30.0,0,0,12.475,S,Miss,1,1,0,U,young_adult,2.600836116795061,Southampton,England,50.9097,-1.4044
+81,0,3,"Waelens, Mr. Achille",male,22.0,0,0,9.0,S,Mr,1,1,0,U,young_adult,2.302585092994046,Southampton,England,50.9097,-1.4044
+82,1,3,"Sheerlinck, Mr. Jan Baptist",male,29.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+83,1,3,"McDermott, Miss. Brigdet Delia",female,21.0,0,0,7.7875,Q,Miss,1,1,0,U,young_adult,2.1733302571367834,Queenstown,Ireland,51.8503,-8.2967
+84,0,1,"Carrau, Mr. Francisco M",male,28.0,0,0,47.1,S,Mr,1,1,0,U,young_adult,3.8732821771117156,Southampton,England,50.9097,-1.4044
+85,1,2,"Ilett, Miss. Bertha",female,17.0,0,0,10.5,S,Miss,1,1,0,U,teen,2.4423470353692043,Southampton,England,50.9097,-1.4044
+86,1,3,"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",female,33.0,3,0,15.85,S,Mrs,4,0,0,U,young_adult,2.8243506567983707,Southampton,England,50.9097,-1.4044
+87,0,3,"Ford, Mr. William Neal",male,16.0,1,3,34.375,S,Mr,5,0,0,U,teen,3.5660053559634015,Southampton,England,50.9097,-1.4044
+88,0,3,"Slocovski, Mr. Selman Francis",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+89,1,1,"Fortune, Miss. Mabel Helen",female,23.0,3,2,263.0,S,Miss,6,0,1,C,young_adult,5.575949103146316,Southampton,England,50.9097,-1.4044
+90,0,3,"Celotti, Mr. Francesco",male,24.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+91,0,3,"Christmann, Mr. Emil",male,29.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+92,0,3,"Andreasson, Mr. Paul Edvin",male,20.0,0,0,7.8542,S,Mr,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+93,0,1,"Chaffee, Mr. Herbert Fuller",male,46.0,1,0,61.175,S,Mr,2,0,1,E,adult,4.1299529896894684,Southampton,England,50.9097,-1.4044
+94,0,3,"Dean, Mr. Bertram Frank",male,26.0,1,2,20.575,S,Mr,4,0,0,U,young_adult,3.0715352369694915,Southampton,England,50.9097,-1.4044
+95,0,3,"Coxon, Mr. Daniel",male,59.0,0,0,7.25,S,Mr,1,1,0,U,adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+96,0,3,"Shorney, Mr. Charles Joseph",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+97,0,1,"Goldschmidt, Mr. George B",male,71.0,0,0,34.6542,C,Mr,1,1,1,A,senior,3.57386695198272,Cherbourg,France,49.6337,-1.6221
+98,1,1,"Greenfield, Mr. William Bertram",male,23.0,0,1,63.3583,C,Mr,2,0,1,D,young_adult,4.164465907853638,Cherbourg,France,49.6337,-1.6221
+99,1,2,"Doling, Mrs. John T (Ada Julia Bone)",female,34.0,0,1,23.0,S,Mrs,2,0,0,U,young_adult,3.1780538303479458,Southampton,England,50.9097,-1.4044
+100,0,2,"Kantor, Mr. Sinai",male,34.0,1,0,26.0,S,Mr,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+101,0,3,"Petranec, Miss. Matilda",female,28.0,0,0,7.8958,S,Miss,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+102,0,3,"Petroff, Mr. Pastcho (""Pentcho"")",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+103,0,1,"White, Mr. Richard Frasar",male,21.0,0,1,77.2875,S,Mr,2,0,1,D,young_adult,4.360387947851531,Southampton,England,50.9097,-1.4044
+104,0,3,"Johansson, Mr. Gustaf Joel",male,33.0,0,0,8.6542,S,Mr,1,1,0,U,young_adult,2.267393053825037,Southampton,England,50.9097,-1.4044
+105,0,3,"Gustafsson, Mr. Anders Vilhelm",male,37.0,2,0,7.925,S,Mr,3,0,0,U,adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+106,0,3,"Mionoff, Mr. Stoytcho",male,28.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+107,1,3,"Salkjelsvik, Miss. Anna Kristine",female,21.0,0,0,7.65,S,Miss,1,1,0,U,young_adult,2.157559320943788,Southampton,England,50.9097,-1.4044
+108,1,3,"Moss, Mr. Albert Johan",male,30.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+109,0,3,"Rekic, Mr. Tido",male,38.0,0,0,7.8958,S,Mr,1,1,0,U,adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+110,1,3,"Moran, Miss. Bertha",female,21.0,1,0,24.15,Q,Miss,2,0,0,U,young_adult,3.224857896545748,Queenstown,Ireland,51.8503,-8.2967
+111,0,1,"Porter, Mr. Walter Chamberlain",male,47.0,0,0,52.0,S,Mr,1,1,1,C,adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+112,0,3,"Zabour, Miss. Hileni",female,14.5,1,0,14.4542,C,Miss,2,0,0,U,teen,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+113,0,3,"Barton, Mr. David John",male,22.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+114,0,3,"Jussila, Miss. Katriina",female,20.0,1,0,9.825,S,Miss,2,0,0,U,young_adult,2.3818582738885534,Southampton,England,50.9097,-1.4044
+115,0,3,"Attalah, Miss. Malake",female,17.0,0,0,14.4583,C,Miss,1,1,0,U,teen,2.738146075922933,Cherbourg,France,49.6337,-1.6221
+116,0,3,"Pekoniemi, Mr. Edvard",male,21.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+117,0,3,"Connors, Mr. Patrick",male,70.5,0,0,7.75,Q,Mr,1,1,0,U,senior,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+118,0,2,"Turpin, Mr. William John Robert",male,29.0,1,0,21.0,S,Mr,2,0,0,U,young_adult,3.091042453358316,Southampton,England,50.9097,-1.4044
+119,0,1,"Baxter, Mr. Quigg Edmond",male,24.0,0,1,247.5208,C,Mr,2,0,1,B,young_adult,5.515526544247129,Cherbourg,France,49.6337,-1.6221
+120,0,3,"Andersson, Miss. Ellis Anna Maria",female,2.0,4,2,31.275,S,Miss,7,0,0,U,child,3.4742929367327062,Southampton,England,50.9097,-1.4044
+121,0,2,"Hickman, Mr. Stanley George",male,21.0,2,0,73.5,S,Mr,3,0,0,U,young_adult,4.310799125385514,Southampton,England,50.9097,-1.4044
+122,0,3,"Moore, Mr. Leonard Charles",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+123,0,2,"Nasser, Mr. Nicholas",male,32.5,1,0,30.0708,C,Mr,2,0,0,U,young_adult,3.436268471383741,Cherbourg,France,49.6337,-1.6221
+124,1,2,"Webber, Miss. Susan",female,32.5,0,0,13.0,S,Miss,1,1,1,E,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+125,0,1,"White, Mr. Percival Wayland",male,54.0,0,1,77.2875,S,Mr,2,0,1,D,adult,4.360387947851531,Southampton,England,50.9097,-1.4044
+126,1,3,"Nicola-Yarred, Master. Elias",male,12.0,1,0,11.2417,C,Master,2,0,0,U,child,2.5048481563289,Cherbourg,France,49.6337,-1.6221
+127,0,3,"McMahon, Mr. Martin",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+128,1,3,"Madsen, Mr. Fridtjof Arne",male,24.0,0,0,7.1417,S,Mr,1,1,0,U,young_adult,2.0969990034181696,Southampton,England,50.9097,-1.4044
+129,1,3,"Peter, Miss. Anna",female,21.0,1,1,22.3583,C,Miss,3,0,1,F,young_adult,3.1509523813392697,Cherbourg,France,49.6337,-1.6221
+130,0,3,"Ekstrom, Mr. Johan",male,45.0,0,0,6.975,S,Mr,1,1,0,U,adult,2.076311648670908,Southampton,England,50.9097,-1.4044
+131,0,3,"Drazenoic, Mr. Jozef",male,33.0,0,0,7.8958,C,Mr,1,1,0,U,young_adult,2.1855792552411137,Cherbourg,France,49.6337,-1.6221
+132,0,3,"Coelho, Mr. Domingos Fernandeo",male,20.0,0,0,7.05,S,Mr,1,1,0,U,young_adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+133,0,3,"Robins, Mrs. Alexander A (Grace Charity Laury)",female,47.0,1,0,14.5,S,Mrs,2,0,0,U,adult,2.740840023925201,Southampton,England,50.9097,-1.4044
+134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",female,29.0,1,0,26.0,S,Mrs,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+135,0,2,"Sobey, Mr. Samuel James Hayden",male,25.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+136,0,2,"Richard, Mr. Emile",male,23.0,0,0,15.0458,C,Mr,1,1,0,U,young_adult,2.775447133088262,Cherbourg,France,49.6337,-1.6221
+137,1,1,"Newsom, Miss. Helen Monypeny",female,19.0,0,2,26.2833,S,Miss,3,0,1,D,young_adult,3.3062747934011893,Southampton,England,50.9097,-1.4044
+138,0,1,"Futrelle, Mr. Jacques Heath",male,37.0,1,0,53.1,S,Mr,2,0,1,C,adult,3.9908341858524357,Southampton,England,50.9097,-1.4044
+139,0,3,"Osen, Mr. Olaf Elon",male,16.0,0,0,9.2167,S,Mr,1,1,0,U,teen,2.3240236363515288,Southampton,England,50.9097,-1.4044
+140,0,1,"Giglio, Mr. Victor",male,24.0,0,0,79.2,C,Mr,1,1,1,B,young_adult,4.384523514872469,Cherbourg,France,49.6337,-1.6221
+141,0,3,"Boulos, Mrs. Joseph (Sultana)",female,35.0,0,2,15.2458,C,Mrs,3,0,0,U,young_adult,2.7878344138303452,Cherbourg,France,49.6337,-1.6221
+142,1,3,"Nysten, Miss. Anna Sofia",female,22.0,0,0,7.75,S,Miss,1,1,0,U,young_adult,2.169053700369523,Southampton,England,50.9097,-1.4044
+143,1,3,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",female,24.0,1,0,15.85,S,Mrs,2,0,0,U,young_adult,2.8243506567983707,Southampton,England,50.9097,-1.4044
+144,0,3,"Burke, Mr. Jeremiah",male,19.0,0,0,6.75,Q,Mr,1,1,0,U,young_adult,2.0476928433652555,Queenstown,Ireland,51.8503,-8.2967
+145,0,2,"Andrew, Mr. Edgardo Samuel",male,18.0,0,0,11.5,S,Mr,1,1,0,U,teen,2.5257286443082556,Southampton,England,50.9097,-1.4044
+146,0,2,"Nicholls, Mr. Joseph Charles",male,19.0,1,1,36.75,S,Mr,3,0,0,U,young_adult,3.6309854756950335,Southampton,England,50.9097,-1.4044
+147,1,3,"Andersson, Mr. August Edvard (""Wennerstrom"")",male,27.0,0,0,7.7958,S,Mr,1,1,0,U,young_adult,2.174274334826008,Southampton,England,50.9097,-1.4044
+148,0,3,"Ford, Miss. Robina Maggie ""Ruby""",female,9.0,2,2,34.375,S,Miss,5,0,0,U,child,3.5660053559634015,Southampton,England,50.9097,-1.4044
+149,0,2,"Navratil, Mr. Michel (""Louis M Hoffman"")",male,36.5,0,2,26.0,S,Mr,3,0,1,F,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+150,0,2,"Byles, Rev. Thomas Roussel Davids",male,42.0,0,0,13.0,S,Rare,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+151,0,2,"Bateman, Rev. Robert James",male,51.0,0,0,12.525,S,Rare,1,1,0,U,adult,2.6045398247325453,Southampton,England,50.9097,-1.4044
+152,1,1,"Pears, Mrs. Thomas (Edith Wearne)",female,22.0,1,0,66.6,S,Mrs,2,0,1,C,young_adult,4.213607983048918,Southampton,England,50.9097,-1.4044
+153,0,3,"Meo, Mr. Alfonzo",male,55.5,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+154,0,3,"van Billiard, Mr. Austin Blyler",male,40.5,0,2,14.5,S,Mr,3,0,0,U,adult,2.740840023925201,Southampton,England,50.9097,-1.4044
+155,0,3,"Olsen, Mr. Ole Martin",male,30.0,0,0,7.3125,S,Mr,1,1,0,U,young_adult,2.1177604059819726,Southampton,England,50.9097,-1.4044
+156,0,1,"Williams, Mr. Charles Duane",male,51.0,0,1,61.3792,C,Mr,2,0,0,U,adult,4.133231886474144,Cherbourg,France,49.6337,-1.6221
+157,1,3,"Gilnagh, Miss. Katherine ""Katie""",female,16.0,0,0,7.7333,Q,Miss,1,1,0,U,teen,2.167143305297764,Queenstown,Ireland,51.8503,-8.2967
+158,0,3,"Corn, Mr. Harry",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+159,0,3,"Smiljanic, Mr. Mile",male,30.0,0,0,8.6625,S,Mr,1,1,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+160,0,3,"Sage, Master. Thomas Henry",male,3.5,8,2,69.55,S,Master,11,0,0,U,child,4.256321678298823,Southampton,England,50.9097,-1.4044
+161,0,3,"Cribb, Mr. John Hatfield",male,44.0,0,1,16.1,S,Mr,2,0,0,U,adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",female,40.0,0,0,15.75,S,Mrs,1,1,0,U,adult,2.8183982582710754,Southampton,England,50.9097,-1.4044
+163,0,3,"Bengtsson, Mr. John Viktor",male,26.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+164,0,3,"Calic, Mr. Jovo",male,17.0,0,0,8.6625,S,Mr,1,1,0,U,teen,2.2682524139135403,Southampton,England,50.9097,-1.4044
+165,0,3,"Panula, Master. Eino Viljami",male,1.0,4,1,39.6875,S,Master,6,0,0,U,child,3.705920919968788,Southampton,England,50.9097,-1.4044
+166,1,3,"Goldsmith, Master. Frank John William ""Frankie""",male,9.0,0,2,20.525,S,Master,3,0,0,U,child,3.0692150503137943,Southampton,England,50.9097,-1.4044
+167,1,1,"Chibnall, Mrs. (Edith Martha Bowerman)",female,35.0,0,1,55.0,S,Mrs,2,0,1,E,young_adult,4.02535169073515,Southampton,England,50.9097,-1.4044
+168,0,3,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",female,45.0,1,4,27.9,S,Mrs,6,0,0,U,adult,3.3638415951183864,Southampton,England,50.9097,-1.4044
+169,0,1,"Baumann, Mr. John D",male,30.0,0,0,25.925,S,Mr,1,1,0,U,young_adult,3.2930552230424524,Southampton,England,50.9097,-1.4044
+170,0,3,"Ling, Mr. Lee",male,28.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+171,0,1,"Van der hoef, Mr. Wyckoff",male,61.0,0,0,33.5,S,Mr,1,1,1,B,senior,3.5409593240373143,Southampton,England,50.9097,-1.4044
+172,0,3,"Rice, Master. Arthur",male,4.0,4,1,29.125,Q,Master,6,0,0,U,child,3.405355391810819,Queenstown,Ireland,51.8503,-8.2967
+173,1,3,"Johnson, Miss. Eleanor Ileen",female,1.0,1,1,11.1333,S,Miss,3,0,0,U,child,2.495953738718064,Southampton,England,50.9097,-1.4044
+174,0,3,"Sivola, Mr. Antti Wilhelm",male,21.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+175,0,1,"Smith, Mr. James Clinch",male,56.0,0,0,30.6958,C,Mr,1,1,1,A,adult,3.4561841799918147,Cherbourg,France,49.6337,-1.6221
+176,0,3,"Klasen, Mr. Klas Albin",male,18.0,1,1,7.8542,S,Mr,3,0,0,U,teen,2.180891922715322,Southampton,England,50.9097,-1.4044
+177,0,3,"Lefebre, Master. Henry Forbes",male,3.5,3,1,25.4667,S,Master,5,0,0,U,child,3.275887339030031,Southampton,England,50.9097,-1.4044
+178,0,1,"Isham, Miss. Ann Elizabeth",female,50.0,0,0,28.7125,C,Miss,1,1,1,C,adult,3.391567832686312,Cherbourg,France,49.6337,-1.6221
+179,0,2,"Hale, Mr. Reginald",male,30.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+180,0,3,"Leonard, Mr. Lionel",male,36.0,0,0,0.0,S,Mr,1,1,0,U,adult,0.0,Southampton,England,50.9097,-1.4044
+181,0,3,"Sage, Miss. Constance Gladys",female,21.0,8,2,69.55,S,Miss,11,0,0,U,young_adult,4.256321678298823,Southampton,England,50.9097,-1.4044
+182,0,2,"Pernot, Mr. Rene",male,30.0,0,0,15.05,C,Mr,1,1,0,U,young_adult,2.775708849576025,Cherbourg,France,49.6337,-1.6221
+183,0,3,"Asplund, Master. Clarence Gustaf Hugo",male,9.0,4,2,31.3875,S,Master,7,0,0,U,child,3.4777725458882283,Southampton,England,50.9097,-1.4044
+184,1,2,"Becker, Master. Richard F",male,1.0,2,1,39.0,S,Master,4,0,1,F,child,3.6888794541139363,Southampton,England,50.9097,-1.4044
+185,1,3,"Kink-Heilmann, Miss. Luise Gretchen",female,4.0,0,2,22.025,S,Miss,3,0,0,U,child,3.1365805821413706,Southampton,England,50.9097,-1.4044
+186,0,1,"Rood, Mr. Hugh Roscoe",male,30.0,0,0,50.0,S,Mr,1,1,1,A,young_adult,3.9318256327243257,Southampton,England,50.9097,-1.4044
+187,1,3,"O'Brien, Mrs. Thomas (Johanna ""Hannah"" Godfrey)",female,35.0,1,0,15.5,Q,Mrs,2,0,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+188,1,1,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",male,45.0,0,0,26.55,S,Mr,1,1,0,U,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+189,0,3,"Bourke, Mr. John",male,40.0,1,1,15.5,Q,Mr,3,0,0,U,adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+190,0,3,"Turcin, Mr. Stjepan",male,36.0,0,0,7.8958,S,Mr,1,1,0,U,adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+191,1,2,"Pinsky, Mrs. (Rosa)",female,32.0,0,0,13.0,S,Mrs,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+192,0,2,"Carbines, Mr. William",male,19.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+193,1,3,"Andersen-Jensen, Miss. Carla Christine Nielsine",female,19.0,1,0,7.8542,S,Miss,2,0,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+194,1,2,"Navratil, Master. Michel M",male,3.0,1,1,26.0,S,Master,3,0,1,F,child,3.295836866004329,Southampton,England,50.9097,-1.4044
+195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",female,44.0,0,0,27.7208,C,Mrs,1,1,1,B,adult,3.357621598945279,Cherbourg,France,49.6337,-1.6221
+196,1,1,"Lurette, Miss. Elise",female,58.0,0,0,146.5208,C,Miss,1,1,1,B,adult,4.993969182787072,Cherbourg,France,49.6337,-1.6221
+197,0,3,"Mernagh, Mr. Robert",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+198,0,3,"Olsen, Mr. Karl Siegwart Andreas",male,42.0,0,1,8.4042,S,Mr,2,0,0,U,adult,2.2411563979973974,Southampton,England,50.9097,-1.4044
+199,1,3,"Madigan, Miss. Margaret ""Maggie""",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",female,24.0,0,0,13.0,S,Miss,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+201,0,3,"Vande Walle, Mr. Nestor Cyriel",male,28.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+202,0,3,"Sage, Mr. Frederick",male,30.0,8,2,69.55,S,Mr,11,0,0,U,young_adult,4.256321678298823,Southampton,England,50.9097,-1.4044
+203,0,3,"Johanson, Mr. Jakob Alfred",male,34.0,0,0,6.4958,S,Mr,1,1,0,U,young_adult,2.0143428636837015,Southampton,England,50.9097,-1.4044
+204,0,3,"Youseff, Mr. Gerious",male,45.5,0,0,7.225,C,Mr,1,1,0,U,adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+205,1,3,"Cohen, Mr. Gurshon ""Gus""",male,18.0,0,0,8.05,S,Mr,1,1,0,U,teen,2.2027647577118348,Southampton,England,50.9097,-1.4044
+206,0,3,"Strom, Miss. Telma Matilda",female,2.0,0,1,10.4625,S,Miss,2,0,1,G,child,2.4390808375825834,Southampton,England,50.9097,-1.4044
+207,0,3,"Backstrom, Mr. Karl Alfred",male,32.0,1,0,15.85,S,Mr,2,0,0,U,young_adult,2.8243506567983707,Southampton,England,50.9097,-1.4044
+208,1,3,"Albimona, Mr. Nassef Cassem",male,26.0,0,0,18.7875,C,Mr,1,1,0,U,young_adult,2.9850504252071306,Cherbourg,France,49.6337,-1.6221
+209,1,3,"Carr, Miss. Helen ""Ellen""",female,16.0,0,0,7.75,Q,Miss,1,1,0,U,teen,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+210,1,1,"Blank, Mr. Henry",male,40.0,0,0,31.0,C,Mr,1,1,1,A,adult,3.4657359027997265,Cherbourg,France,49.6337,-1.6221
+211,0,3,"Ali, Mr. Ahmed",male,24.0,0,0,7.05,S,Mr,1,1,0,U,young_adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+212,1,2,"Cameron, Miss. Clear Annie",female,35.0,0,0,21.0,S,Miss,1,1,0,U,young_adult,3.091042453358316,Southampton,England,50.9097,-1.4044
+213,0,3,"Perkin, Mr. John Henry",male,22.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+214,0,2,"Givard, Mr. Hans Kristensen",male,30.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+215,0,3,"Kiernan, Mr. Philip",male,30.0,1,0,7.75,Q,Mr,2,0,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+216,1,1,"Newell, Miss. Madeleine",female,31.0,1,0,113.275,C,Miss,2,0,1,D,young_adult,4.738607824217808,Cherbourg,France,49.6337,-1.6221
+217,1,3,"Honkanen, Miss. Eliina",female,27.0,0,0,7.925,S,Miss,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+218,0,2,"Jacobsohn, Mr. Sidney Samuel",male,42.0,1,0,27.0,S,Mr,2,0,0,U,adult,3.332204510175204,Southampton,England,50.9097,-1.4044
+219,1,1,"Bazzani, Miss. Albina",female,32.0,0,0,76.2917,C,Miss,1,1,1,D,young_adult,4.347586575960343,Cherbourg,France,49.6337,-1.6221
+220,0,2,"Harris, Mr. Walter",male,30.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+221,1,3,"Sunderland, Mr. Victor Francis",male,16.0,0,0,8.05,S,Mr,1,1,0,U,teen,2.2027647577118348,Southampton,England,50.9097,-1.4044
+222,0,2,"Bracken, Mr. James H",male,27.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+223,0,3,"Green, Mr. George Henry",male,51.0,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+224,0,3,"Nenkoff, Mr. Christo",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+225,1,1,"Hoyt, Mr. Frederick Maxfield",male,38.0,1,0,90.0,S,Mr,2,0,1,C,adult,4.51085950651685,Southampton,England,50.9097,-1.4044
+226,0,3,"Berglund, Mr. Karl Ivar Sven",male,22.0,0,0,9.35,S,Mr,1,1,0,U,young_adult,2.336986519711378,Southampton,England,50.9097,-1.4044
+227,1,2,"Mellors, Mr. William John",male,19.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+228,0,3,"Lovell, Mr. John Hall (""Henry"")",male,20.5,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+229,0,2,"Fahlstrom, Mr. Arne Jonas",male,18.0,0,0,13.0,S,Mr,1,1,0,U,teen,2.6390573296152584,Southampton,England,50.9097,-1.4044
+230,0,3,"Lefebre, Miss. Mathilde",female,21.0,3,1,25.4667,S,Miss,5,0,0,U,young_adult,3.275887339030031,Southampton,England,50.9097,-1.4044
+231,1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",female,35.0,1,0,83.475,S,Mrs,2,0,1,C,young_adult,4.436455632600354,Southampton,England,50.9097,-1.4044
+232,0,3,"Larsson, Mr. Bengt Edvin",male,29.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+233,0,2,"Sjostedt, Mr. Ernst Adolf",male,59.0,0,0,13.5,S,Mr,1,1,0,U,adult,2.6741486494265287,Southampton,England,50.9097,-1.4044
+234,1,3,"Asplund, Miss. Lillian Gertrud",female,5.0,4,2,31.3875,S,Miss,7,0,0,U,child,3.4777725458882283,Southampton,England,50.9097,-1.4044
+235,0,2,"Leyson, Mr. Robert William Norman",male,24.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+236,0,3,"Harknett, Miss. Alice Phoebe",female,21.0,0,0,7.55,S,Miss,1,1,0,U,young_adult,2.145931282948669,Southampton,England,50.9097,-1.4044
+237,0,2,"Hold, Mr. Stephen",male,44.0,1,0,26.0,S,Mr,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+238,1,2,"Collyer, Miss. Marjorie ""Lottie""",female,8.0,0,2,26.25,S,Miss,3,0,0,U,child,3.305053521109253,Southampton,England,50.9097,-1.4044
+239,0,2,"Pengelly, Mr. Frederick William",male,19.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+240,0,2,"Hunt, Mr. George Henry",male,33.0,0,0,12.275,S,Mr,1,1,0,U,young_adult,2.5858825671280026,Southampton,England,50.9097,-1.4044
+241,0,3,"Zabour, Miss. Thamine",female,21.0,1,0,14.4542,C,Miss,2,0,0,U,young_adult,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+242,1,3,"Murphy, Miss. Katherine ""Kate""",female,21.0,1,0,15.5,Q,Miss,2,0,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+243,0,2,"Coleridge, Mr. Reginald Charles",male,29.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+244,0,3,"Maenpaa, Mr. Matti Alexanteri",male,22.0,0,0,7.125,S,Mr,1,1,0,U,young_adult,2.094945728215801,Southampton,England,50.9097,-1.4044
+245,0,3,"Attalah, Mr. Sleiman",male,30.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+246,0,1,"Minahan, Dr. William Edward",male,44.0,2,0,90.0,Q,Rare,3,0,1,C,adult,4.51085950651685,Queenstown,Ireland,51.8503,-8.2967
+247,0,3,"Lindahl, Miss. Agda Thorilda Viktoria",female,25.0,0,0,7.775,S,Miss,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+248,1,2,"Hamalainen, Mrs. William (Anna)",female,24.0,0,2,14.5,S,Mrs,3,0,0,U,young_adult,2.740840023925201,Southampton,England,50.9097,-1.4044
+249,1,1,"Beckwith, Mr. Richard Leonard",male,37.0,1,1,52.5542,S,Mr,3,0,1,D,adult,3.9806942251907276,Southampton,England,50.9097,-1.4044
+250,0,2,"Carter, Rev. Ernest Courtenay",male,54.0,1,0,26.0,S,Rare,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+251,0,3,"Reed, Mr. James George",male,30.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+252,0,3,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",female,29.0,1,1,10.4625,S,Mrs,3,0,1,G,young_adult,2.4390808375825834,Southampton,England,50.9097,-1.4044
+253,0,1,"Stead, Mr. William Thomas",male,62.0,0,0,26.55,S,Mr,1,1,1,C,senior,3.3160025355989236,Southampton,England,50.9097,-1.4044
+254,0,3,"Lobb, Mr. William Arthur",male,30.0,1,0,16.1,S,Mr,2,0,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+255,0,3,"Rosblom, Mrs. Viktor (Helena Wilhelmina)",female,41.0,0,2,20.2125,S,Mrs,3,0,0,U,adult,3.0545906305603445,Southampton,England,50.9097,-1.4044
+256,1,3,"Touma, Mrs. Darwis (Hanne Youssef Razi)",female,29.0,0,2,15.2458,C,Mrs,3,0,0,U,young_adult,2.7878344138303452,Cherbourg,France,49.6337,-1.6221
+257,1,1,"Thorne, Mrs. Gertrude Maybelle",female,35.0,0,0,79.2,C,Mrs,1,1,0,U,young_adult,4.384523514872469,Cherbourg,France,49.6337,-1.6221
+258,1,1,"Cherry, Miss. Gladys",female,30.0,0,0,86.5,S,Miss,1,1,1,B,young_adult,4.471638793363569,Southampton,England,50.9097,-1.4044
+259,1,1,"Ward, Miss. Anna",female,35.0,0,0,512.3292,C,Miss,1,1,0,U,young_adult,6.240917354759096,Cherbourg,France,49.6337,-1.6221
+260,1,2,"Parrish, Mrs. (Lutie Davis)",female,50.0,0,1,26.0,S,Mrs,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+261,0,3,"Smith, Mr. Thomas",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+262,1,3,"Asplund, Master. Edvin Rojj Felix",male,3.0,4,2,31.3875,S,Master,7,0,0,U,child,3.4777725458882283,Southampton,England,50.9097,-1.4044
+263,0,1,"Taussig, Mr. Emil",male,52.0,1,1,79.65,S,Mr,3,0,1,E,adult,4.390118804571218,Southampton,England,50.9097,-1.4044
+264,0,1,"Harrison, Mr. William",male,40.0,0,0,0.0,S,Mr,1,1,1,B,adult,0.0,Southampton,England,50.9097,-1.4044
+265,0,3,"Henry, Miss. Delia",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+266,0,2,"Reeves, Mr. David",male,36.0,0,0,10.5,S,Mr,1,1,0,U,adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+267,0,3,"Panula, Mr. Ernesti Arvid",male,16.0,4,1,39.6875,S,Mr,6,0,0,U,teen,3.705920919968788,Southampton,England,50.9097,-1.4044
+268,1,3,"Persson, Mr. Ernst Ulrik",male,25.0,1,0,7.775,S,Mr,2,0,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+269,1,1,"Graham, Mrs. William Thompson (Edith Junkins)",female,58.0,0,1,153.4625,S,Mrs,2,0,1,C,adult,5.039951348430309,Southampton,England,50.9097,-1.4044
+270,1,1,"Bissette, Miss. Amelia",female,35.0,0,0,135.6333,S,Miss,1,1,1,C,young_adult,4.91730069488021,Southampton,England,50.9097,-1.4044
+271,0,1,"Cairns, Mr. Alexander",male,30.0,0,0,31.0,S,Mr,1,1,0,U,young_adult,3.4657359027997265,Southampton,England,50.9097,-1.4044
+272,1,3,"Tornquist, Mr. William Henry",male,25.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+273,1,2,"Mellinger, Mrs. (Elizabeth Anne Maidment)",female,41.0,0,1,19.5,S,Mrs,2,0,0,U,adult,3.0204248861443626,Southampton,England,50.9097,-1.4044
+274,0,1,"Natsch, Mr. Charles H",male,37.0,0,1,29.7,C,Mr,2,0,1,C,adult,3.4242626545931514,Cherbourg,France,49.6337,-1.6221
+275,1,3,"Healy, Miss. Hanora ""Nora""",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+276,1,1,"Andrews, Miss. Kornelia Theodosia",female,63.0,1,0,77.9583,S,Miss,2,0,1,D,senior,4.368919865004903,Southampton,England,50.9097,-1.4044
+277,0,3,"Lindblom, Miss. Augusta Charlotta",female,45.0,0,0,7.75,S,Miss,1,1,0,U,adult,2.169053700369523,Southampton,England,50.9097,-1.4044
+278,0,2,"Parkes, Mr. Francis ""Frank""",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+279,0,3,"Rice, Master. Eric",male,7.0,4,1,29.125,Q,Master,6,0,0,U,child,3.405355391810819,Queenstown,Ireland,51.8503,-8.2967
+280,1,3,"Abbott, Mrs. Stanton (Rosa Hunt)",female,35.0,1,1,20.25,S,Mrs,3,0,0,U,young_adult,3.056356895370426,Southampton,England,50.9097,-1.4044
+281,0,3,"Duane, Mr. Frank",male,65.0,0,0,7.75,Q,Mr,1,1,0,U,senior,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+282,0,3,"Olsson, Mr. Nils Johan Goransson",male,28.0,0,0,7.8542,S,Mr,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+283,0,3,"de Pelsmaeker, Mr. Alfons",male,16.0,0,0,9.5,S,Mr,1,1,0,U,teen,2.3513752571634776,Southampton,England,50.9097,-1.4044
+284,1,3,"Dorking, Mr. Edward Arthur",male,19.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+285,0,1,"Smith, Mr. Richard William",male,30.0,0,0,26.0,S,Mr,1,1,1,A,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+286,0,3,"Stankovic, Mr. Ivan",male,33.0,0,0,8.6625,C,Mr,1,1,0,U,young_adult,2.2682524139135403,Cherbourg,France,49.6337,-1.6221
+287,1,3,"de Mulder, Mr. Theodore",male,30.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+288,0,3,"Naidenoff, Mr. Penko",male,22.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+289,1,2,"Hosono, Mr. Masabumi",male,42.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+290,1,3,"Connolly, Miss. Kate",female,22.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+291,1,1,"Barber, Miss. Ellen ""Nellie""",female,26.0,0,0,78.85,S,Miss,1,1,0,U,young_adult,4.380149874661021,Southampton,England,50.9097,-1.4044
+292,1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",female,19.0,1,0,91.0792,C,Mrs,2,0,1,B,young_adult,4.5226490762785785,Cherbourg,France,49.6337,-1.6221
+293,0,2,"Levy, Mr. Rene Jacques",male,36.0,0,0,12.875,C,Mr,1,1,1,D,adult,2.630088659632498,Cherbourg,France,49.6337,-1.6221
+294,0,3,"Haas, Miss. Aloisia",female,24.0,0,0,8.85,S,Miss,1,1,0,U,young_adult,2.2874714551839976,Southampton,England,50.9097,-1.4044
+295,0,3,"Mineff, Mr. Ivan",male,24.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+296,0,1,"Lewy, Mr. Ervin G",male,30.0,0,0,27.7208,C,Mr,1,1,0,U,young_adult,3.357621598945279,Cherbourg,France,49.6337,-1.6221
+297,0,3,"Hanna, Mr. Mansour",male,23.5,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+298,0,1,"Allison, Miss. Helen Loraine",female,2.0,1,2,151.55,S,Miss,4,0,1,C,child,5.027492411162679,Southampton,England,50.9097,-1.4044
+299,1,1,"Saalfeld, Mr. Adolphe",male,30.0,0,0,30.5,S,Mr,1,1,1,C,young_adult,3.449987545831587,Southampton,England,50.9097,-1.4044
+300,1,1,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",female,50.0,0,1,247.5208,C,Mrs,2,0,1,B,adult,5.515526544247129,Cherbourg,France,49.6337,-1.6221
+301,1,3,"Kelly, Miss. Anna Katherine ""Annie Kate""",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+302,1,3,"McCoy, Mr. Bernard",male,30.0,2,0,23.25,Q,Mr,3,0,0,U,young_adult,3.188416617383492,Queenstown,Ireland,51.8503,-8.2967
+303,0,3,"Johnson, Mr. William Cahoone Jr",male,19.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+304,1,2,"Keane, Miss. Nora A",female,21.0,0,0,12.35,Q,Miss,1,1,1,E,young_adult,2.5915163848462583,Queenstown,Ireland,51.8503,-8.2967
+305,0,3,"Williams, Mr. Howard Hugh ""Harry""",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+306,1,1,"Allison, Master. Hudson Trevor",male,0.92,1,2,151.55,S,Master,4,0,1,C,child,5.027492411162679,Southampton,England,50.9097,-1.4044
+307,1,1,"Fleming, Miss. Margaret",female,21.0,0,0,110.8833,C,Miss,1,1,0,U,young_adult,4.717456363787216,Cherbourg,France,49.6337,-1.6221
+308,1,1,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",female,17.0,1,0,108.9,C,Mrs,2,0,1,C,teen,4.699570861409576,Cherbourg,France,49.6337,-1.6221
+309,0,2,"Abelson, Mr. Samuel",male,30.0,1,0,24.0,C,Mr,2,0,0,U,young_adult,3.2188758248682006,Cherbourg,France,49.6337,-1.6221
+310,1,1,"Francatelli, Miss. Laura Mabel",female,30.0,0,0,56.9292,C,Miss,1,1,1,E,young_adult,4.0592215752427645,Cherbourg,France,49.6337,-1.6221
+311,1,1,"Hays, Miss. Margaret Bechstein",female,24.0,0,0,83.1583,C,Miss,1,1,1,C,young_adult,4.432699549165613,Cherbourg,France,49.6337,-1.6221
+312,1,1,"Ryerson, Miss. Emily Borie",female,18.0,2,2,262.375,C,Miss,5,0,1,B,teen,5.5735788721243535,Cherbourg,France,49.6337,-1.6221
+313,0,2,"Lahtinen, Mrs. William (Anna Sylfven)",female,26.0,1,1,26.0,S,Mrs,3,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+314,0,3,"Hendekovic, Mr. Ignjac",male,28.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+315,0,2,"Hart, Mr. Benjamin",male,43.0,1,1,26.25,S,Mr,3,0,0,U,adult,3.305053521109253,Southampton,England,50.9097,-1.4044
+316,1,3,"Nilsson, Miss. Helmina Josefina",female,26.0,0,0,7.8542,S,Miss,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",female,24.0,1,0,26.0,S,Mrs,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+318,0,2,"Moraweck, Dr. Ernest",male,54.0,0,0,14.0,S,Rare,1,1,0,U,adult,2.70805020110221,Southampton,England,50.9097,-1.4044
+319,1,1,"Wick, Miss. Mary Natalie",female,31.0,0,2,164.8667,S,Miss,3,0,1,C,young_adult,5.11118445372147,Southampton,England,50.9097,-1.4044
+320,1,1,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",female,40.0,1,1,134.5,C,Mrs,3,0,1,E,adult,4.908971640319756,Cherbourg,France,49.6337,-1.6221
+321,0,3,"Dennis, Mr. Samuel",male,22.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+322,0,3,"Danoff, Mr. Yoto",male,27.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+323,1,2,"Slayter, Miss. Hilda Mary",female,30.0,0,0,12.35,Q,Miss,1,1,0,U,young_adult,2.5915163848462583,Queenstown,Ireland,51.8503,-8.2967
+324,1,2,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",female,22.0,1,1,29.0,S,Mrs,3,0,0,U,young_adult,3.4011973816621555,Southampton,England,50.9097,-1.4044
+325,0,3,"Sage, Mr. George John Jr",male,30.0,8,2,69.55,S,Mr,11,0,0,U,young_adult,4.256321678298823,Southampton,England,50.9097,-1.4044
+326,1,1,"Young, Miss. Marie Grice",female,36.0,0,0,135.6333,C,Miss,1,1,1,C,adult,4.91730069488021,Cherbourg,France,49.6337,-1.6221
+327,0,3,"Nysveen, Mr. Johan Hansen",male,61.0,0,0,6.2375,S,Mr,1,1,0,U,senior,1.9792758428991135,Southampton,England,50.9097,-1.4044
+328,1,2,"Ball, Mrs. (Ada E Hall)",female,36.0,0,0,13.0,S,Mrs,1,1,1,D,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+329,1,3,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",female,31.0,1,1,20.525,S,Mrs,3,0,0,U,young_adult,3.0692150503137943,Southampton,England,50.9097,-1.4044
+330,1,1,"Hippach, Miss. Jean Gertrude",female,16.0,0,1,57.9792,C,Miss,2,0,1,B,teen,4.077184839375167,Cherbourg,France,49.6337,-1.6221
+331,1,3,"McCoy, Miss. Agnes",female,21.0,2,0,23.25,Q,Miss,3,0,0,U,young_adult,3.188416617383492,Queenstown,Ireland,51.8503,-8.2967
+332,0,1,"Partner, Mr. Austen",male,45.5,0,0,28.5,S,Mr,1,1,1,C,adult,3.3843902633457743,Southampton,England,50.9097,-1.4044
+333,0,1,"Graham, Mr. George Edward",male,38.0,0,1,153.4625,S,Mr,2,0,1,C,adult,5.039951348430309,Southampton,England,50.9097,-1.4044
+334,0,3,"Vander Planke, Mr. Leo Edmondus",male,16.0,2,0,18.0,S,Mr,3,0,0,U,teen,2.9444389791664403,Southampton,England,50.9097,-1.4044
+335,1,1,"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",female,35.0,1,0,133.65,S,Mrs,2,0,0,U,young_adult,4.902678819257608,Southampton,England,50.9097,-1.4044
+336,0,3,"Denkoff, Mr. Mitto",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+337,0,1,"Pears, Mr. Thomas Clinton",male,29.0,1,0,66.6,S,Mr,2,0,1,C,young_adult,4.213607983048918,Southampton,England,50.9097,-1.4044
+338,1,1,"Burns, Miss. Elizabeth Margaret",female,41.0,0,0,134.5,C,Miss,1,1,1,E,adult,4.908971640319756,Cherbourg,France,49.6337,-1.6221
+339,1,3,"Dahl, Mr. Karl Edwart",male,45.0,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+340,0,1,"Blackwell, Mr. Stephen Weart",male,45.0,0,0,35.5,S,Mr,1,1,1,T,adult,3.597312260588446,Southampton,England,50.9097,-1.4044
+341,1,2,"Navratil, Master. Edmond Roger",male,2.0,1,1,26.0,S,Master,3,0,1,F,child,3.295836866004329,Southampton,England,50.9097,-1.4044
+342,1,1,"Fortune, Miss. Alice Elizabeth",female,24.0,3,2,263.0,S,Miss,6,0,1,C,young_adult,5.575949103146316,Southampton,England,50.9097,-1.4044
+343,0,2,"Collander, Mr. Erik Gustaf",male,28.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+344,0,2,"Sedgwick, Mr. Charles Frederick Waddington",male,25.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+345,0,2,"Fox, Mr. Stanley Hubert",male,36.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+346,1,2,"Brown, Miss. Amelia ""Mildred""",female,24.0,0,0,13.0,S,Miss,1,1,1,F,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+347,1,2,"Smith, Miss. Marion Elsie",female,40.0,0,0,13.0,S,Miss,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+348,1,3,"Davison, Mrs. Thomas Henry (Mary E Finck)",female,35.0,1,0,16.1,S,Mrs,2,0,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+349,1,3,"Coutts, Master. William Loch ""William""",male,3.0,1,1,15.9,S,Master,3,0,0,U,child,2.827313621929028,Southampton,England,50.9097,-1.4044
+350,0,3,"Dimic, Mr. Jovan",male,42.0,0,0,8.6625,S,Mr,1,1,0,U,adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+351,0,3,"Odahl, Mr. Nils Martin",male,23.0,0,0,9.225,S,Mr,1,1,0,U,young_adult,2.3248357019288655,Southampton,England,50.9097,-1.4044
+352,0,1,"Williams-Lambert, Mr. Fletcher Fellows",male,30.0,0,0,35.0,S,Mr,1,1,1,C,young_adult,3.58351893845611,Southampton,England,50.9097,-1.4044
+353,0,3,"Elias, Mr. Tannous",male,15.0,1,1,7.2292,C,Mr,3,0,0,U,teen,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+354,0,3,"Arnold-Franchi, Mr. Josef",male,25.0,1,0,17.8,S,Mr,2,0,0,U,young_adult,2.9338568698359038,Southampton,England,50.9097,-1.4044
+355,0,3,"Yousif, Mr. Wazli",male,30.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+356,0,3,"Vanden Steen, Mr. Leo Peter",male,28.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+357,1,1,"Bowerman, Miss. Elsie Edith",female,22.0,0,1,55.0,S,Miss,2,0,1,E,young_adult,4.02535169073515,Southampton,England,50.9097,-1.4044
+358,0,2,"Funk, Miss. Annie Clemmer",female,38.0,0,0,13.0,S,Miss,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+359,1,3,"McGovern, Miss. Mary",female,21.0,0,0,7.8792,Q,Miss,1,1,0,U,young_adult,2.1837114628556327,Queenstown,Ireland,51.8503,-8.2967
+360,1,3,"Mockler, Miss. Helen Mary ""Ellie""",female,21.0,0,0,7.8792,Q,Miss,1,1,0,U,young_adult,2.1837114628556327,Queenstown,Ireland,51.8503,-8.2967
+361,0,3,"Skoog, Mr. Wilhelm",male,40.0,1,4,27.9,S,Mr,6,0,0,U,adult,3.3638415951183864,Southampton,England,50.9097,-1.4044
+362,0,2,"del Carlo, Mr. Sebastiano",male,29.0,1,0,27.7208,C,Mr,2,0,0,U,young_adult,3.357621598945279,Cherbourg,France,49.6337,-1.6221
+363,0,3,"Barbara, Mrs. (Catherine David)",female,45.0,0,1,14.4542,C,Mrs,2,0,0,U,adult,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+364,0,3,"Asim, Mr. Adola",male,35.0,0,0,7.05,S,Mr,1,1,0,U,young_adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+365,0,3,"O'Brien, Mr. Thomas",male,30.0,1,0,15.5,Q,Mr,2,0,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+366,0,3,"Adahl, Mr. Mauritz Nils Martin",male,30.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+367,1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",female,60.0,1,0,75.25,C,Mrs,2,0,1,D,adult,4.334017415487521,Cherbourg,France,49.6337,-1.6221
+368,1,3,"Moussa, Mrs. (Mantoura Boulos)",female,35.0,0,0,7.2292,C,Mrs,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+369,1,3,"Jermyn, Miss. Annie",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+370,1,1,"Aubart, Mme. Leontine Pauline",female,24.0,0,0,69.3,C,Mrs,1,1,1,B,young_adult,4.252771798816619,Cherbourg,France,49.6337,-1.6221
+371,1,1,"Harder, Mr. George Achilles",male,25.0,1,0,55.4417,C,Mr,2,0,1,E,young_adult,4.0332082470129285,Cherbourg,France,49.6337,-1.6221
+372,0,3,"Wiklund, Mr. Jakob Alfred",male,18.0,1,0,6.4958,S,Mr,2,0,0,U,teen,2.0143428636837015,Southampton,England,50.9097,-1.4044
+373,0,3,"Beavan, Mr. William Thomas",male,19.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+374,0,1,"Ringhini, Mr. Sante",male,22.0,0,0,135.6333,C,Mr,1,1,0,U,young_adult,4.91730069488021,Cherbourg,France,49.6337,-1.6221
+375,0,3,"Palsson, Miss. Stina Viola",female,3.0,3,1,21.075,S,Miss,5,0,0,U,child,3.0944457464900235,Southampton,England,50.9097,-1.4044
+376,1,1,"Meyer, Mrs. Edgar Joseph (Leila Saks)",female,35.0,1,0,82.1708,C,Mrs,2,0,0,U,young_adult,4.420896324687287,Cherbourg,France,49.6337,-1.6221
+377,1,3,"Landergren, Miss. Aurora Adelia",female,22.0,0,0,7.25,S,Miss,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+378,0,1,"Widener, Mr. Harry Elkins",male,27.0,0,2,211.5,C,Mr,3,0,1,C,young_adult,5.358941988364472,Cherbourg,France,49.6337,-1.6221
+379,0,3,"Betros, Mr. Tannous",male,20.0,0,0,4.0125,C,Mr,1,1,0,U,young_adult,1.6119347926326877,Cherbourg,France,49.6337,-1.6221
+380,0,3,"Gustafsson, Mr. Karl Gideon",male,19.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+381,1,1,"Bidois, Miss. Rosalie",female,42.0,0,0,227.525,C,Miss,1,1,0,U,adult,5.4316456135398825,Cherbourg,France,49.6337,-1.6221
+382,1,3,"Nakid, Miss. Maria (""Mary"")",female,1.0,0,2,15.7417,C,Miss,3,0,0,U,child,2.817902613071225,Cherbourg,France,49.6337,-1.6221
+383,0,3,"Tikkanen, Mr. Juho",male,32.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",female,35.0,1,0,52.0,S,Mrs,2,0,0,U,young_adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+385,0,3,"Plotcharsky, Mr. Vasil",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+386,0,2,"Davies, Mr. Charles Henry",male,18.0,0,0,73.5,S,Mr,1,1,0,U,teen,4.310799125385514,Southampton,England,50.9097,-1.4044
+387,0,3,"Goodwin, Master. Sidney Leonard",male,1.0,5,2,46.9,S,Master,8,0,0,U,child,3.8691155044168695,Southampton,England,50.9097,-1.4044
+388,1,2,"Buss, Miss. Kate",female,36.0,0,0,13.0,S,Miss,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+389,0,3,"Sadlier, Mr. Matthew",male,30.0,0,0,7.7292,Q,Mr,1,1,0,U,young_adult,2.1666737276227077,Queenstown,Ireland,51.8503,-8.2967
+390,1,2,"Lehmann, Miss. Bertha",female,17.0,0,0,12.0,C,Miss,1,1,0,U,teen,2.5649493574615367,Cherbourg,France,49.6337,-1.6221
+391,1,1,"Carter, Mr. William Ernest",male,36.0,1,2,120.0,S,Mr,4,0,1,B,adult,4.795790545596741,Southampton,England,50.9097,-1.4044
+392,1,3,"Jansson, Mr. Carl Olof",male,21.0,0,0,7.7958,S,Mr,1,1,0,U,young_adult,2.174274334826008,Southampton,England,50.9097,-1.4044
+393,0,3,"Gustafsson, Mr. Johan Birger",male,28.0,2,0,7.925,S,Mr,3,0,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+394,1,1,"Newell, Miss. Marjorie",female,23.0,1,0,113.275,C,Miss,2,0,1,D,young_adult,4.738607824217808,Cherbourg,France,49.6337,-1.6221
+395,1,3,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",female,24.0,0,2,16.7,S,Mrs,3,0,1,G,young_adult,2.8735646395797834,Southampton,England,50.9097,-1.4044
+396,0,3,"Johansson, Mr. Erik",male,22.0,0,0,7.7958,S,Mr,1,1,0,U,young_adult,2.174274334826008,Southampton,England,50.9097,-1.4044
+397,0,3,"Olsson, Miss. Elina",female,31.0,0,0,7.8542,S,Miss,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+398,0,2,"McKane, Mr. Peter David",male,46.0,0,0,26.0,S,Mr,1,1,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+399,0,2,"Pain, Dr. Alfred",male,23.0,0,0,10.5,S,Rare,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+400,1,2,"Trout, Mrs. William H (Jessie L)",female,28.0,0,0,12.65,S,Mrs,1,1,0,U,young_adult,2.613739521630969,Southampton,England,50.9097,-1.4044
+401,1,3,"Niskanen, Mr. Juha",male,39.0,0,0,7.925,S,Mr,1,1,0,U,adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+402,0,3,"Adams, Mr. John",male,26.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+403,0,3,"Jussila, Miss. Mari Aina",female,21.0,1,0,9.825,S,Miss,2,0,0,U,young_adult,2.3818582738885534,Southampton,England,50.9097,-1.4044
+404,0,3,"Hakkarainen, Mr. Pekka Pietari",male,28.0,1,0,15.85,S,Mr,2,0,0,U,young_adult,2.8243506567983707,Southampton,England,50.9097,-1.4044
+405,0,3,"Oreskovic, Miss. Marija",female,20.0,0,0,8.6625,S,Miss,1,1,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+406,0,2,"Gale, Mr. Shadrach",male,34.0,1,0,21.0,S,Mr,2,0,0,U,young_adult,3.091042453358316,Southampton,England,50.9097,-1.4044
+407,0,3,"Widegren, Mr. Carl/Charles Peter",male,51.0,0,0,7.75,S,Mr,1,1,0,U,adult,2.169053700369523,Southampton,England,50.9097,-1.4044
+408,1,2,"Richards, Master. William Rowe",male,3.0,1,1,18.75,S,Master,3,0,0,U,child,2.9831534913471307,Southampton,England,50.9097,-1.4044
+409,0,3,"Birkeland, Mr. Hans Martin Monsen",male,21.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+410,0,3,"Lefebre, Miss. Ida",female,21.0,3,1,25.4667,S,Miss,5,0,0,U,young_adult,3.275887339030031,Southampton,England,50.9097,-1.4044
+411,0,3,"Sdycoff, Mr. Todor",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+412,0,3,"Hart, Mr. Henry",male,30.0,0,0,6.8583,Q,Mr,1,1,0,U,young_adult,2.061570298060867,Queenstown,Ireland,51.8503,-8.2967
+413,1,1,"Minahan, Miss. Daisy E",female,33.0,1,0,90.0,Q,Miss,2,0,1,C,young_adult,4.51085950651685,Queenstown,Ireland,51.8503,-8.2967
+414,0,2,"Cunningham, Mr. Alfred Fleming",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+415,1,3,"Sundman, Mr. Johan Julian",male,44.0,0,0,7.925,S,Mr,1,1,0,U,adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+416,0,3,"Meek, Mrs. Thomas (Annie Louise Rowley)",female,35.0,0,0,8.05,S,Mrs,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+417,1,2,"Drew, Mrs. James Vivian (Lulu Thorne Christian)",female,34.0,1,1,32.5,S,Mrs,3,0,0,U,young_adult,3.5115454388310208,Southampton,England,50.9097,-1.4044
+418,1,2,"Silven, Miss. Lyyli Karoliina",female,18.0,0,2,13.0,S,Miss,3,0,0,U,teen,2.6390573296152584,Southampton,England,50.9097,-1.4044
+419,0,2,"Matthews, Mr. William John",male,30.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+420,0,3,"Van Impe, Miss. Catharina",female,10.0,0,2,24.15,S,Miss,3,0,0,U,child,3.224857896545748,Southampton,England,50.9097,-1.4044
+421,0,3,"Gheorgheff, Mr. Stanio",male,30.0,0,0,7.8958,C,Mr,1,1,0,U,young_adult,2.1855792552411137,Cherbourg,France,49.6337,-1.6221
+422,0,3,"Charters, Mr. David",male,21.0,0,0,7.7333,Q,Mr,1,1,0,U,young_adult,2.167143305297764,Queenstown,Ireland,51.8503,-8.2967
+423,0,3,"Zimmerman, Mr. Leo",male,29.0,0,0,7.875,S,Mr,1,1,0,U,young_adult,2.1832383353614797,Southampton,England,50.9097,-1.4044
+424,0,3,"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",female,28.0,1,1,14.4,S,Mrs,3,0,0,U,young_adult,2.7343675094195836,Southampton,England,50.9097,-1.4044
+425,0,3,"Rosblom, Mr. Viktor Richard",male,18.0,1,1,20.2125,S,Mr,3,0,0,U,teen,3.0545906305603445,Southampton,England,50.9097,-1.4044
+426,0,3,"Wiseman, Mr. Phillippe",male,30.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+427,1,2,"Clarke, Mrs. Charles V (Ada Maria Winfield)",female,28.0,1,0,26.0,S,Mrs,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",female,19.0,0,0,26.0,S,Miss,1,1,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+429,0,3,"Flynn, Mr. James",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+430,1,3,"Pickard, Mr. Berk (Berk Trembisky)",male,32.0,0,0,8.05,S,Mr,1,1,1,E,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+431,1,1,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",male,28.0,0,0,26.55,S,Mr,1,1,1,C,young_adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+432,1,3,"Thorneycroft, Mrs. Percival (Florence Kate White)",female,35.0,1,0,16.1,S,Mrs,2,0,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",female,42.0,1,0,26.0,S,Mrs,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+434,0,3,"Kallio, Mr. Nikolai Erland",male,17.0,0,0,7.125,S,Mr,1,1,0,U,teen,2.094945728215801,Southampton,England,50.9097,-1.4044
+435,0,1,"Silvey, Mr. William Baird",male,50.0,1,0,55.9,S,Mr,2,0,1,E,adult,4.041295341132285,Southampton,England,50.9097,-1.4044
+436,1,1,"Carter, Miss. Lucile Polk",female,14.0,1,2,120.0,S,Miss,4,0,1,B,teen,4.795790545596741,Southampton,England,50.9097,-1.4044
+437,0,3,"Ford, Miss. Doolina Margaret ""Daisy""",female,21.0,2,2,34.375,S,Miss,5,0,0,U,young_adult,3.5660053559634015,Southampton,England,50.9097,-1.4044
+438,1,2,"Richards, Mrs. Sidney (Emily Hocking)",female,24.0,2,3,18.75,S,Mrs,6,0,0,U,young_adult,2.9831534913471307,Southampton,England,50.9097,-1.4044
+439,0,1,"Fortune, Mr. Mark",male,64.0,1,4,263.0,S,Mr,6,0,1,C,senior,5.575949103146316,Southampton,England,50.9097,-1.4044
+440,0,2,"Kvillner, Mr. Johan Henrik Johannesson",male,31.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+441,1,2,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",female,45.0,1,1,26.25,S,Mrs,3,0,0,U,adult,3.305053521109253,Southampton,England,50.9097,-1.4044
+442,0,3,"Hampe, Mr. Leon",male,20.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+443,0,3,"Petterson, Mr. Johan Emil",male,25.0,1,0,7.775,S,Mr,2,0,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+444,1,2,"Reynaldo, Ms. Encarnacion",female,28.0,0,0,13.0,S,Miss,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+445,1,3,"Johannesen-Bratthammer, Mr. Bernt",male,30.0,0,0,8.1125,S,Mr,1,1,0,U,young_adult,2.2096470973347766,Southampton,England,50.9097,-1.4044
+446,1,1,"Dodge, Master. Washington",male,4.0,0,2,81.8583,S,Master,3,0,1,A,child,4.417131919904876,Southampton,England,50.9097,-1.4044
+447,1,2,"Mellinger, Miss. Madeleine Violet",female,13.0,0,1,19.5,S,Miss,2,0,0,U,teen,3.0204248861443626,Southampton,England,50.9097,-1.4044
+448,1,1,"Seward, Mr. Frederic Kimber",male,34.0,0,0,26.55,S,Mr,1,1,0,U,young_adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+449,1,3,"Baclini, Miss. Marie Catherine",female,5.0,2,1,19.2583,C,Miss,4,0,0,U,child,3.0085645861193133,Cherbourg,France,49.6337,-1.6221
+450,1,1,"Peuchen, Major. Arthur Godfrey",male,52.0,0,0,30.5,S,Rare,1,1,1,C,adult,3.449987545831587,Southampton,England,50.9097,-1.4044
+451,0,2,"West, Mr. Edwy Arthur",male,36.0,1,2,27.75,S,Mr,4,0,0,U,adult,3.3586377672433594,Southampton,England,50.9097,-1.4044
+452,0,3,"Hagland, Mr. Ingvald Olai Olsen",male,30.0,1,0,19.9667,S,Mr,2,0,0,U,young_adult,3.0429354648621407,Southampton,England,50.9097,-1.4044
+453,0,1,"Foreman, Mr. Benjamin Laventall",male,30.0,0,0,27.75,C,Mr,1,1,1,C,young_adult,3.3586377672433594,Cherbourg,France,49.6337,-1.6221
+454,1,1,"Goldenberg, Mr. Samuel L",male,49.0,1,0,89.1042,C,Mr,2,0,1,C,adult,4.500966778400217,Cherbourg,France,49.6337,-1.6221
+455,0,3,"Peduzzi, Mr. Joseph",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+456,1,3,"Jalsevac, Mr. Ivan",male,29.0,0,0,7.8958,C,Mr,1,1,0,U,young_adult,2.1855792552411137,Cherbourg,France,49.6337,-1.6221
+457,0,1,"Millet, Mr. Francis Davis",male,65.0,0,0,26.55,S,Mr,1,1,1,E,senior,3.3160025355989236,Southampton,England,50.9097,-1.4044
+458,1,1,"Kenyon, Mrs. Frederick R (Marion)",female,35.0,1,0,51.8625,S,Mrs,2,0,1,D,young_adult,3.967694202798607,Southampton,England,50.9097,-1.4044
+459,1,2,"Toomey, Miss. Ellen",female,50.0,0,0,10.5,S,Miss,1,1,0,U,adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+460,0,3,"O'Connor, Mr. Maurice",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+461,1,1,"Anderson, Mr. Harry",male,48.0,0,0,26.55,S,Mr,1,1,1,E,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+462,0,3,"Morley, Mr. William",male,34.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+463,0,1,"Gee, Mr. Arthur H",male,47.0,0,0,38.5,S,Mr,1,1,1,E,adult,3.676300671907076,Southampton,England,50.9097,-1.4044
+464,0,2,"Milling, Mr. Jacob Christian",male,48.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+465,0,3,"Maisner, Mr. Simon",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+466,0,3,"Goncalves, Mr. Manuel Estanslas",male,38.0,0,0,7.05,S,Mr,1,1,0,U,adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+467,0,2,"Campbell, Mr. William",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+468,0,1,"Smart, Mr. John Montgomery",male,56.0,0,0,26.55,S,Mr,1,1,0,U,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+469,0,3,"Scanlan, Mr. James",male,30.0,0,0,7.725,Q,Mr,1,1,0,U,young_adult,2.1661924680884908,Queenstown,Ireland,51.8503,-8.2967
+470,1,3,"Baclini, Miss. Helene Barbara",female,0.75,2,1,19.2583,C,Miss,4,0,0,U,child,3.0085645861193133,Cherbourg,France,49.6337,-1.6221
+471,0,3,"Keefe, Mr. Arthur",male,30.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+472,0,3,"Cacic, Mr. Luka",male,38.0,0,0,8.6625,S,Mr,1,1,0,U,adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+473,1,2,"West, Mrs. Edwy Arthur (Ada Mary Worth)",female,33.0,1,2,27.75,S,Mrs,4,0,0,U,young_adult,3.3586377672433594,Southampton,England,50.9097,-1.4044
+474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",female,23.0,0,0,13.7917,C,Mrs,1,1,1,D,young_adult,2.694066212646058,Cherbourg,France,49.6337,-1.6221
+475,0,3,"Strandberg, Miss. Ida Sofia",female,22.0,0,0,9.8375,S,Miss,1,1,0,U,young_adult,2.3830123421066602,Southampton,England,50.9097,-1.4044
+476,0,1,"Clifford, Mr. George Quincy",male,30.0,0,0,52.0,S,Mr,1,1,1,A,young_adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+477,0,2,"Renouf, Mr. Peter Henry",male,34.0,1,0,21.0,S,Mr,2,0,0,U,young_adult,3.091042453358316,Southampton,England,50.9097,-1.4044
+478,0,3,"Braund, Mr. Lewis Richard",male,29.0,1,0,7.0458,S,Mr,2,0,0,U,young_adult,2.0851502161468174,Southampton,England,50.9097,-1.4044
+479,0,3,"Karlsson, Mr. Nils August",male,22.0,0,0,7.5208,S,Mr,1,1,0,U,young_adult,2.142510233146819,Southampton,England,50.9097,-1.4044
+480,1,3,"Hirvonen, Miss. Hildur E",female,2.0,0,1,12.2875,S,Miss,2,0,0,U,child,2.586823743668066,Southampton,England,50.9097,-1.4044
+481,0,3,"Goodwin, Master. Harold Victor",male,9.0,5,2,46.9,S,Master,8,0,0,U,child,3.8691155044168695,Southampton,England,50.9097,-1.4044
+482,0,2,"Frost, Mr. Anthony Wood ""Archie""",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+483,0,3,"Rouse, Mr. Richard Henry",male,50.0,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+484,1,3,"Turkula, Mrs. (Hedwig)",female,63.0,0,0,9.5875,S,Mrs,1,1,0,U,senior,2.3596740599781727,Southampton,England,50.9097,-1.4044
+485,1,1,"Bishop, Mr. Dickinson H",male,25.0,1,0,91.0792,C,Mr,2,0,1,B,young_adult,4.5226490762785785,Cherbourg,France,49.6337,-1.6221
+486,0,3,"Lefebre, Miss. Jeannie",female,21.0,3,1,25.4667,S,Miss,5,0,0,U,young_adult,3.275887339030031,Southampton,England,50.9097,-1.4044
+487,1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",female,35.0,1,0,90.0,S,Mrs,2,0,1,C,young_adult,4.51085950651685,Southampton,England,50.9097,-1.4044
+488,0,1,"Kent, Mr. Edward Austin",male,58.0,0,0,29.7,C,Mr,1,1,1,B,adult,3.4242626545931514,Cherbourg,France,49.6337,-1.6221
+489,0,3,"Somerton, Mr. Francis William",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+490,1,3,"Coutts, Master. Eden Leslie ""Neville""",male,9.0,1,1,15.9,S,Master,3,0,0,U,child,2.827313621929028,Southampton,England,50.9097,-1.4044
+491,0,3,"Hagland, Mr. Konrad Mathias Reiersen",male,30.0,1,0,19.9667,S,Mr,2,0,0,U,young_adult,3.0429354648621407,Southampton,England,50.9097,-1.4044
+492,0,3,"Windelov, Mr. Einar",male,21.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+493,0,1,"Molson, Mr. Harry Markland",male,55.0,0,0,30.5,S,Mr,1,1,1,C,adult,3.449987545831587,Southampton,England,50.9097,-1.4044
+494,0,1,"Artagaveytia, Mr. Ramon",male,71.0,0,0,49.5042,C,Mr,1,1,0,U,senior,3.922056501139853,Cherbourg,France,49.6337,-1.6221
+495,0,3,"Stanley, Mr. Edward Roland",male,21.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+496,0,3,"Yousseff, Mr. Gerious",male,30.0,0,0,14.4583,C,Mr,1,1,0,U,young_adult,2.738146075922933,Cherbourg,France,49.6337,-1.6221
+497,1,1,"Eustis, Miss. Elizabeth Mussey",female,54.0,1,0,78.2667,C,Miss,2,0,1,D,adult,4.37281811610993,Cherbourg,France,49.6337,-1.6221
+498,0,3,"Shellard, Mr. Frederick William",male,30.0,0,0,15.1,S,Mr,1,1,0,U,young_adult,2.7788192719904172,Southampton,England,50.9097,-1.4044
+499,0,1,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",female,25.0,1,2,151.55,S,Mrs,4,0,1,C,young_adult,5.027492411162679,Southampton,England,50.9097,-1.4044
+500,0,3,"Svensson, Mr. Olof",male,24.0,0,0,7.7958,S,Mr,1,1,0,U,young_adult,2.174274334826008,Southampton,England,50.9097,-1.4044
+501,0,3,"Calic, Mr. Petar",male,17.0,0,0,8.6625,S,Mr,1,1,0,U,teen,2.2682524139135403,Southampton,England,50.9097,-1.4044
+502,0,3,"Canavan, Miss. Mary",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+503,0,3,"O'Sullivan, Miss. Bridget Mary",female,21.0,0,0,7.6292,Q,Miss,1,1,0,U,young_adult,2.155151800914312,Queenstown,Ireland,51.8503,-8.2967
+504,0,3,"Laitinen, Miss. Kristina Sofia",female,37.0,0,0,9.5875,S,Miss,1,1,0,U,adult,2.3596740599781727,Southampton,England,50.9097,-1.4044
+505,1,1,"Maioni, Miss. Roberta",female,16.0,0,0,86.5,S,Miss,1,1,1,B,teen,4.471638793363569,Southampton,England,50.9097,-1.4044
+506,0,1,"Penasco y Castellana, Mr. Victor de Satode",male,18.0,1,0,108.9,C,Mr,2,0,1,C,teen,4.699570861409576,Cherbourg,France,49.6337,-1.6221
+507,1,2,"Quick, Mrs. Frederick Charles (Jane Richards)",female,33.0,0,2,26.0,S,Mrs,3,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+508,1,1,"Bradley, Mr. George (""George Arthur Brayton"")",male,30.0,0,0,26.55,S,Mr,1,1,0,U,young_adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+509,0,3,"Olsen, Mr. Henry Margido",male,28.0,0,0,22.525,S,Mr,1,1,0,U,young_adult,3.1580636854714434,Southampton,England,50.9097,-1.4044
+510,1,3,"Lang, Mr. Fang",male,26.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+511,1,3,"Daly, Mr. Eugene Patrick",male,29.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+512,0,3,"Webber, Mr. James",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+513,1,1,"McGough, Mr. James Robert",male,36.0,0,0,26.2875,S,Mr,1,1,1,E,adult,3.3064287218760624,Southampton,England,50.9097,-1.4044
+514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",female,54.0,1,0,59.4,C,Mrs,2,0,0,U,adult,4.100989104940769,Cherbourg,France,49.6337,-1.6221
+515,0,3,"Coleff, Mr. Satio",male,24.0,0,0,7.4958,S,Mr,1,1,0,U,young_adult,2.139571923732859,Southampton,England,50.9097,-1.4044
+516,0,1,"Walker, Mr. William Anderson",male,47.0,0,0,34.0208,S,Mr,1,1,1,D,adult,3.5559421706858756,Southampton,England,50.9097,-1.4044
+517,1,2,"Lemore, Mrs. (Amelia Milley)",female,34.0,0,0,10.5,S,Mrs,1,1,1,F,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+518,0,3,"Ryan, Mr. Patrick",male,30.0,0,0,24.15,Q,Mr,1,1,0,U,young_adult,3.224857896545748,Queenstown,Ireland,51.8503,-8.2967
+519,1,2,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",female,36.0,1,0,26.0,S,Mrs,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+520,0,3,"Pavlovic, Mr. Stefo",male,32.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+521,1,1,"Perreault, Miss. Anne",female,30.0,0,0,93.5,S,Miss,1,1,1,B,young_adult,4.548599834499697,Southampton,England,50.9097,-1.4044
+522,0,3,"Vovk, Mr. Janko",male,22.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+523,0,3,"Lahoud, Mr. Sarkis",male,30.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+524,1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",female,44.0,0,1,57.9792,C,Mrs,2,0,1,B,adult,4.077184839375167,Cherbourg,France,49.6337,-1.6221
+525,0,3,"Kassem, Mr. Fared",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+526,0,3,"Farrell, Mr. James",male,40.5,0,0,7.75,Q,Mr,1,1,0,U,adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+527,1,2,"Ridsdale, Miss. Lucy",female,50.0,0,0,10.5,S,Miss,1,1,0,U,adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+528,0,1,"Farthing, Mr. John",male,30.0,0,0,221.7792,S,Mr,1,1,1,C,young_adult,5.406181146423973,Southampton,England,50.9097,-1.4044
+529,0,3,"Salonen, Mr. Johan Werner",male,39.0,0,0,7.925,S,Mr,1,1,0,U,adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+530,0,2,"Hocking, Mr. Richard George",male,23.0,2,1,11.5,S,Mr,4,0,0,U,young_adult,2.5257286443082556,Southampton,England,50.9097,-1.4044
+531,1,2,"Quick, Miss. Phyllis May",female,2.0,1,1,26.0,S,Miss,3,0,0,U,child,3.295836866004329,Southampton,England,50.9097,-1.4044
+532,0,3,"Toufik, Mr. Nakli",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+533,0,3,"Elias, Mr. Joseph Jr",male,17.0,1,1,7.2292,C,Mr,3,0,0,U,teen,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+534,1,3,"Peter, Mrs. Catherine (Catherine Rizk)",female,35.0,0,2,22.3583,C,Mrs,3,0,0,U,young_adult,3.1509523813392697,Cherbourg,France,49.6337,-1.6221
+535,0,3,"Cacic, Miss. Marija",female,30.0,0,0,8.6625,S,Miss,1,1,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+536,1,2,"Hart, Miss. Eva Miriam",female,7.0,0,2,26.25,S,Miss,3,0,0,U,child,3.305053521109253,Southampton,England,50.9097,-1.4044
+537,0,1,"Butt, Major. Archibald Willingham",male,45.0,0,0,26.55,S,Rare,1,1,1,B,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+538,1,1,"LeRoy, Miss. Bertha",female,30.0,0,0,106.425,C,Miss,1,1,0,U,young_adult,4.676792929661059,Cherbourg,France,49.6337,-1.6221
+539,0,3,"Risien, Mr. Samuel Beard",male,30.0,0,0,14.5,S,Mr,1,1,0,U,young_adult,2.740840023925201,Southampton,England,50.9097,-1.4044
+540,1,1,"Frolicher, Miss. Hedwig Margaritha",female,22.0,0,2,49.5,C,Miss,3,0,1,B,young_adult,3.9219733362813143,Cherbourg,France,49.6337,-1.6221
+541,1,1,"Crosby, Miss. Harriet R",female,36.0,0,2,71.0,S,Miss,3,0,1,B,adult,4.276666119016055,Southampton,England,50.9097,-1.4044
+542,0,3,"Andersson, Miss. Ingeborg Constanzia",female,9.0,4,2,31.275,S,Miss,7,0,0,U,child,3.4742929367327062,Southampton,England,50.9097,-1.4044
+543,0,3,"Andersson, Miss. Sigrid Elisabeth",female,11.0,4,2,31.275,S,Miss,7,0,0,U,child,3.4742929367327062,Southampton,England,50.9097,-1.4044
+544,1,2,"Beane, Mr. Edward",male,32.0,1,0,26.0,S,Mr,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+545,0,1,"Douglas, Mr. Walter Donald",male,50.0,1,0,106.425,C,Mr,2,0,1,C,adult,4.676792929661059,Cherbourg,France,49.6337,-1.6221
+546,0,1,"Nicholson, Mr. Arthur Ernest",male,64.0,0,0,26.0,S,Mr,1,1,0,U,senior,3.295836866004329,Southampton,England,50.9097,-1.4044
+547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",female,19.0,1,0,26.0,S,Mrs,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+548,1,2,"Padro y Manent, Mr. Julian",male,30.0,0,0,13.8625,C,Mr,1,1,0,U,young_adult,2.6988412620169004,Cherbourg,France,49.6337,-1.6221
+549,0,3,"Goldsmith, Mr. Frank John",male,33.0,1,1,20.525,S,Mr,3,0,0,U,young_adult,3.0692150503137943,Southampton,England,50.9097,-1.4044
+550,1,2,"Davies, Master. John Morgan Jr",male,8.0,1,1,36.75,S,Master,3,0,0,U,child,3.6309854756950335,Southampton,England,50.9097,-1.4044
+551,1,1,"Thayer, Mr. John Borland Jr",male,17.0,0,2,110.8833,C,Mr,3,0,1,C,teen,4.717456363787216,Cherbourg,France,49.6337,-1.6221
+552,0,2,"Sharp, Mr. Percival James R",male,27.0,0,0,26.0,S,Mr,1,1,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+553,0,3,"O'Brien, Mr. Timothy",male,30.0,0,0,7.8292,Q,Mr,1,1,0,U,young_adult,2.17806441028492,Queenstown,Ireland,51.8503,-8.2967
+554,1,3,"Leeni, Mr. Fahim (""Philip Zenni"")",male,22.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+555,1,3,"Ohman, Miss. Velin",female,22.0,0,0,7.775,S,Miss,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+556,0,1,"Wright, Mr. George",male,62.0,0,0,26.55,S,Mr,1,1,0,U,senior,3.3160025355989236,Southampton,England,50.9097,-1.4044
+557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",female,48.0,1,0,39.6,C,Rare,2,0,1,A,adult,3.703768066607687,Cherbourg,France,49.6337,-1.6221
+558,0,1,"Robbins, Mr. Victor",male,30.0,0,0,227.525,C,Mr,1,1,0,U,young_adult,5.4316456135398825,Cherbourg,France,49.6337,-1.6221
+559,1,1,"Taussig, Mrs. Emil (Tillie Mandelbaum)",female,39.0,1,1,79.65,S,Mrs,3,0,1,E,adult,4.390118804571218,Southampton,England,50.9097,-1.4044
+560,1,3,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",female,36.0,1,0,17.4,S,Mrs,2,0,0,U,adult,2.91235066461494,Southampton,England,50.9097,-1.4044
+561,0,3,"Morrow, Mr. Thomas Rowan",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+562,0,3,"Sivic, Mr. Husein",male,40.0,0,0,7.8958,S,Mr,1,1,0,U,adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+563,0,2,"Norman, Mr. Robert Douglas",male,28.0,0,0,13.5,S,Mr,1,1,0,U,young_adult,2.6741486494265287,Southampton,England,50.9097,-1.4044
+564,0,3,"Simmons, Mr. John",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+565,0,3,"Meanwell, Miss. (Marion Ogden)",female,21.0,0,0,8.05,S,Miss,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+566,0,3,"Davies, Mr. Alfred J",male,24.0,2,0,24.15,S,Mr,3,0,0,U,young_adult,3.224857896545748,Southampton,England,50.9097,-1.4044
+567,0,3,"Stoytcheff, Mr. Ilia",male,19.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+568,0,3,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",female,29.0,0,4,21.075,S,Mrs,5,0,0,U,young_adult,3.0944457464900235,Southampton,England,50.9097,-1.4044
+569,0,3,"Doharr, Mr. Tannous",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+570,1,3,"Jonsson, Mr. Carl",male,32.0,0,0,7.8542,S,Mr,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+571,1,2,"Harris, Mr. George",male,62.0,0,0,10.5,S,Mr,1,1,0,U,senior,2.4423470353692043,Southampton,England,50.9097,-1.4044
+572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",female,53.0,2,0,51.4792,S,Mrs,3,0,1,C,adult,3.960416900617205,Southampton,England,50.9097,-1.4044
+573,1,1,"Flynn, Mr. John Irwin (""Irving"")",male,36.0,0,0,26.3875,S,Mr,1,1,1,E,adult,3.3100867049215847,Southampton,England,50.9097,-1.4044
+574,1,3,"Kelly, Miss. Mary",female,21.0,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+575,0,3,"Rush, Mr. Alfred George John",male,16.0,0,0,8.05,S,Mr,1,1,0,U,teen,2.2027647577118348,Southampton,England,50.9097,-1.4044
+576,0,3,"Patchett, Mr. George",male,19.0,0,0,14.5,S,Mr,1,1,0,U,young_adult,2.740840023925201,Southampton,England,50.9097,-1.4044
+577,1,2,"Garside, Miss. Ethel",female,34.0,0,0,13.0,S,Miss,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",female,39.0,1,0,55.9,S,Mrs,2,0,1,E,adult,4.041295341132285,Southampton,England,50.9097,-1.4044
+579,0,3,"Caram, Mrs. Joseph (Maria Elias)",female,35.0,1,0,14.4583,C,Mrs,2,0,0,U,young_adult,2.738146075922933,Cherbourg,France,49.6337,-1.6221
+580,1,3,"Jussila, Mr. Eiriik",male,32.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+581,1,2,"Christy, Miss. Julie Rachel",female,25.0,1,1,30.0,S,Miss,3,0,0,U,young_adult,3.4339872044851463,Southampton,England,50.9097,-1.4044
+582,1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",female,39.0,1,1,110.8833,C,Mrs,3,0,1,C,adult,4.717456363787216,Cherbourg,France,49.6337,-1.6221
+583,0,2,"Downton, Mr. William James",male,54.0,0,0,26.0,S,Mr,1,1,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+584,0,1,"Ross, Mr. John Hugo",male,36.0,0,0,40.125,C,Mr,1,1,1,A,adult,3.716616209085536,Cherbourg,France,49.6337,-1.6221
+585,0,3,"Paulner, Mr. Uscher",male,30.0,0,0,8.7125,C,Mr,1,1,0,U,young_adult,2.2734137156937657,Cherbourg,France,49.6337,-1.6221
+586,1,1,"Taussig, Miss. Ruth",female,18.0,0,2,79.65,S,Miss,3,0,1,E,teen,4.390118804571218,Southampton,England,50.9097,-1.4044
+587,0,2,"Jarvis, Mr. John Denzil",male,47.0,0,0,15.0,S,Mr,1,1,0,U,adult,2.772588722239781,Southampton,England,50.9097,-1.4044
+588,1,1,"Frolicher-Stehli, Mr. Maxmillian",male,60.0,1,1,79.2,C,Mr,3,0,1,B,adult,4.384523514872469,Cherbourg,France,49.6337,-1.6221
+589,0,3,"Gilinski, Mr. Eliezer",male,22.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+590,0,3,"Murdlin, Mr. Joseph",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+591,0,3,"Rintamaki, Mr. Matti",male,35.0,0,0,7.125,S,Mr,1,1,0,U,young_adult,2.094945728215801,Southampton,England,50.9097,-1.4044
+592,1,1,"Stephenson, Mrs. Walter Bertram (Martha Eustis)",female,52.0,1,0,78.2667,C,Mrs,2,0,1,D,adult,4.37281811610993,Cherbourg,France,49.6337,-1.6221
+593,0,3,"Elsbury, Mr. William James",male,47.0,0,0,7.25,S,Mr,1,1,0,U,adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+594,0,3,"Bourke, Miss. Mary",female,21.0,0,2,7.75,Q,Miss,3,0,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+595,0,2,"Chapman, Mr. John Henry",male,37.0,1,0,26.0,S,Mr,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+596,0,3,"Van Impe, Mr. Jean Baptiste",male,36.0,1,1,24.15,S,Mr,3,0,0,U,adult,3.224857896545748,Southampton,England,50.9097,-1.4044
+597,1,2,"Leitch, Miss. Jessie Wills",female,21.0,0,0,33.0,S,Miss,1,1,0,U,young_adult,3.5263605246161616,Southampton,England,50.9097,-1.4044
+598,0,3,"Johnson, Mr. Alfred",male,49.0,0,0,0.0,S,Mr,1,1,0,U,adult,0.0,Southampton,England,50.9097,-1.4044
+599,0,3,"Boulos, Mr. Hanna",male,30.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+600,1,1,"Duff Gordon, Sir. Cosmo Edmund (""Mr Morgan"")",male,49.0,1,0,56.9292,C,Rare,2,0,1,A,adult,4.0592215752427645,Cherbourg,France,49.6337,-1.6221
+601,1,2,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",female,24.0,2,1,27.0,S,Mrs,4,0,0,U,young_adult,3.332204510175204,Southampton,England,50.9097,-1.4044
+602,0,3,"Slabenoff, Mr. Petco",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+603,0,1,"Harrington, Mr. Charles H",male,30.0,0,0,42.4,S,Mr,1,1,0,U,young_adult,3.770459441106359,Southampton,England,50.9097,-1.4044
+604,0,3,"Torber, Mr. Ernst William",male,44.0,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+605,1,1,"Homer, Mr. Harry (""Mr E Haven"")",male,35.0,0,0,26.55,C,Mr,1,1,0,U,young_adult,3.3160025355989236,Cherbourg,France,49.6337,-1.6221
+606,0,3,"Lindell, Mr. Edvard Bengtsson",male,36.0,1,0,15.55,S,Mr,2,0,0,U,adult,2.806386101823072,Southampton,England,50.9097,-1.4044
+607,0,3,"Karaic, Mr. Milan",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+608,1,1,"Daniel, Mr. Robert Williams",male,27.0,0,0,30.5,S,Mr,1,1,0,U,young_adult,3.449987545831587,Southampton,England,50.9097,-1.4044
+609,1,2,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",female,22.0,1,2,41.5792,C,Mrs,4,0,0,U,young_adult,3.7513658711253766,Cherbourg,France,49.6337,-1.6221
+610,1,1,"Shutes, Miss. Elizabeth W",female,40.0,0,0,153.4625,S,Miss,1,1,1,C,adult,5.039951348430309,Southampton,England,50.9097,-1.4044
+611,0,3,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",female,39.0,1,5,31.275,S,Mrs,7,0,0,U,adult,3.4742929367327062,Southampton,England,50.9097,-1.4044
+612,0,3,"Jardin, Mr. Jose Neto",male,30.0,0,0,7.05,S,Mr,1,1,0,U,young_adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+613,1,3,"Murphy, Miss. Margaret Jane",female,21.0,1,0,15.5,Q,Miss,2,0,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+614,0,3,"Horgan, Mr. John",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+615,0,3,"Brocklebank, Mr. William Alfred",male,35.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+616,1,2,"Herman, Miss. Alice",female,24.0,1,2,65.0,S,Miss,4,0,0,U,young_adult,4.189654742026425,Southampton,England,50.9097,-1.4044
+617,0,3,"Danbom, Mr. Ernst Gilbert",male,34.0,1,1,14.4,S,Mr,3,0,0,U,young_adult,2.7343675094195836,Southampton,England,50.9097,-1.4044
+618,0,3,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",female,26.0,1,0,16.1,S,Mrs,2,0,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+619,1,2,"Becker, Miss. Marion Louise",female,4.0,2,1,39.0,S,Miss,4,0,1,F,child,3.6888794541139363,Southampton,England,50.9097,-1.4044
+620,0,2,"Gavey, Mr. Lawrence",male,26.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+621,0,3,"Yasbeck, Mr. Antoni",male,27.0,1,0,14.4542,C,Mr,2,0,0,U,young_adult,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+622,1,1,"Kimball, Mr. Edwin Nelson Jr",male,42.0,1,0,52.5542,S,Mr,2,0,1,D,adult,3.9806942251907276,Southampton,England,50.9097,-1.4044
+623,1,3,"Nakid, Mr. Sahid",male,20.0,1,1,15.7417,C,Mr,3,0,0,U,young_adult,2.817902613071225,Cherbourg,France,49.6337,-1.6221
+624,0,3,"Hansen, Mr. Henry Damsgaard",male,21.0,0,0,7.8542,S,Mr,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+625,0,3,"Bowen, Mr. David John ""Dai""",male,21.0,0,0,16.1,S,Mr,1,1,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+626,0,1,"Sutton, Mr. Frederick",male,61.0,0,0,32.3208,S,Mr,1,1,1,D,senior,3.5061818266142577,Southampton,England,50.9097,-1.4044
+627,0,2,"Kirkland, Rev. Charles Leonard",male,57.0,0,0,12.35,Q,Rare,1,1,0,U,adult,2.5915163848462583,Queenstown,Ireland,51.8503,-8.2967
+628,1,1,"Longley, Miss. Gretchen Fiske",female,21.0,0,0,77.9583,S,Miss,1,1,1,D,young_adult,4.368919865004903,Southampton,England,50.9097,-1.4044
+629,0,3,"Bostandyeff, Mr. Guentcho",male,26.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+630,0,3,"O'Connell, Mr. Patrick D",male,30.0,0,0,7.7333,Q,Mr,1,1,0,U,young_adult,2.167143305297764,Queenstown,Ireland,51.8503,-8.2967
+631,1,1,"Barkworth, Mr. Algernon Henry Wilson",male,80.0,0,0,30.0,S,Mr,1,1,1,A,senior,3.4339872044851463,Southampton,England,50.9097,-1.4044
+632,0,3,"Lundahl, Mr. Johan Svensson",male,51.0,0,0,7.0542,S,Mr,1,1,0,U,adult,2.086193694502369,Southampton,England,50.9097,-1.4044
+633,1,1,"Stahelin-Maeglin, Dr. Max",male,32.0,0,0,30.5,C,Rare,1,1,1,B,young_adult,3.449987545831587,Cherbourg,France,49.6337,-1.6221
+634,0,1,"Parr, Mr. William Henry Marsh",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+635,0,3,"Skoog, Miss. Mabel",female,9.0,3,2,27.9,S,Miss,6,0,0,U,child,3.3638415951183864,Southampton,England,50.9097,-1.4044
+636,1,2,"Davis, Miss. Mary",female,28.0,0,0,13.0,S,Miss,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+637,0,3,"Leinonen, Mr. Antti Gustaf",male,32.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+638,0,2,"Collyer, Mr. Harvey",male,31.0,1,1,26.25,S,Mr,3,0,0,U,young_adult,3.305053521109253,Southampton,England,50.9097,-1.4044
+639,0,3,"Panula, Mrs. Juha (Maria Emilia Ojala)",female,41.0,0,5,39.6875,S,Mrs,6,0,0,U,adult,3.705920919968788,Southampton,England,50.9097,-1.4044
+640,0,3,"Thorneycroft, Mr. Percival",male,30.0,1,0,16.1,S,Mr,2,0,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+641,0,3,"Jensen, Mr. Hans Peder",male,20.0,0,0,7.8542,S,Mr,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+642,1,1,"Sagesser, Mlle. Emma",female,24.0,0,0,69.3,C,Miss,1,1,1,B,young_adult,4.252771798816619,Cherbourg,France,49.6337,-1.6221
+643,0,3,"Skoog, Miss. Margit Elizabeth",female,2.0,3,2,27.9,S,Miss,6,0,0,U,child,3.3638415951183864,Southampton,England,50.9097,-1.4044
+644,1,3,"Foo, Mr. Choong",male,30.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+645,1,3,"Baclini, Miss. Eugenie",female,0.75,2,1,19.2583,C,Miss,4,0,0,U,child,3.0085645861193133,Cherbourg,France,49.6337,-1.6221
+646,1,1,"Harper, Mr. Henry Sleeper",male,48.0,1,0,76.7292,C,Mr,2,0,1,D,adult,4.353230991152628,Cherbourg,France,49.6337,-1.6221
+647,0,3,"Cor, Mr. Liudevit",male,19.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+648,1,1,"Simonius-Blumer, Col. Oberst Alfons",male,56.0,0,0,35.5,C,Rare,1,1,1,A,adult,3.597312260588446,Cherbourg,France,49.6337,-1.6221
+649,0,3,"Willey, Mr. Edward",male,30.0,0,0,7.55,S,Mr,1,1,0,U,young_adult,2.145931282948669,Southampton,England,50.9097,-1.4044
+650,1,3,"Stanley, Miss. Amy Zillah Elsie",female,23.0,0,0,7.55,S,Miss,1,1,0,U,young_adult,2.145931282948669,Southampton,England,50.9097,-1.4044
+651,0,3,"Mitkoff, Mr. Mito",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+652,1,2,"Doling, Miss. Elsie",female,18.0,0,1,23.0,S,Miss,2,0,0,U,teen,3.1780538303479458,Southampton,England,50.9097,-1.4044
+653,0,3,"Kalvik, Mr. Johannes Halvorsen",male,21.0,0,0,8.4333,S,Mr,1,1,0,U,young_adult,2.2442459824059346,Southampton,England,50.9097,-1.4044
+654,1,3,"O'Leary, Miss. Hanora ""Norah""",female,21.0,0,0,7.8292,Q,Miss,1,1,0,U,young_adult,2.17806441028492,Queenstown,Ireland,51.8503,-8.2967
+655,0,3,"Hegarty, Miss. Hanora ""Nora""",female,18.0,0,0,6.75,Q,Miss,1,1,0,U,teen,2.0476928433652555,Queenstown,Ireland,51.8503,-8.2967
+656,0,2,"Hickman, Mr. Leonard Mark",male,24.0,2,0,73.5,S,Mr,3,0,0,U,young_adult,4.310799125385514,Southampton,England,50.9097,-1.4044
+657,0,3,"Radeff, Mr. Alexander",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+658,0,3,"Bourke, Mrs. John (Catherine)",female,32.0,1,1,15.5,Q,Mrs,3,0,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+659,0,2,"Eitemiller, Mr. George Floyd",male,23.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+660,0,1,"Newell, Mr. Arthur Webster",male,58.0,0,2,113.275,C,Mr,3,0,1,D,adult,4.738607824217808,Cherbourg,France,49.6337,-1.6221
+661,1,1,"Frauenthal, Dr. Henry William",male,50.0,2,0,133.65,S,Rare,3,0,0,U,adult,4.902678819257608,Southampton,England,50.9097,-1.4044
+662,0,3,"Badt, Mr. Mohamed",male,40.0,0,0,7.225,C,Mr,1,1,0,U,adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+663,0,1,"Colley, Mr. Edward Pomeroy",male,47.0,0,0,25.5875,S,Mr,1,1,1,E,adult,3.2804411805263554,Southampton,England,50.9097,-1.4044
+664,0,3,"Coleff, Mr. Peju",male,36.0,0,0,7.4958,S,Mr,1,1,0,U,adult,2.139571923732859,Southampton,England,50.9097,-1.4044
+665,1,3,"Lindqvist, Mr. Eino William",male,20.0,1,0,7.925,S,Mr,2,0,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+666,0,2,"Hickman, Mr. Lewis",male,32.0,2,0,73.5,S,Mr,3,0,0,U,young_adult,4.310799125385514,Southampton,England,50.9097,-1.4044
+667,0,2,"Butler, Mr. Reginald Fenton",male,25.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+668,0,3,"Rommetvedt, Mr. Knud Paust",male,30.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+669,0,3,"Cook, Mr. Jacob",male,43.0,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+670,1,1,"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",female,35.0,1,0,52.0,S,Mrs,2,0,1,C,young_adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+671,1,2,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",female,40.0,1,1,39.0,S,Mrs,3,0,0,U,adult,3.6888794541139363,Southampton,England,50.9097,-1.4044
+672,0,1,"Davidson, Mr. Thornton",male,31.0,1,0,52.0,S,Mr,2,0,1,B,young_adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+673,0,2,"Mitchell, Mr. Henry Michael",male,70.0,0,0,10.5,S,Mr,1,1,0,U,senior,2.4423470353692043,Southampton,England,50.9097,-1.4044
+674,1,2,"Wilhelms, Mr. Charles",male,31.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+675,0,2,"Watson, Mr. Ennis Hastings",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+676,0,3,"Edvardsson, Mr. Gustaf Hjalmar",male,18.0,0,0,7.775,S,Mr,1,1,0,U,teen,2.1719067693519296,Southampton,England,50.9097,-1.4044
+677,0,3,"Sawyer, Mr. Frederick Charles",male,24.5,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+678,1,3,"Turja, Miss. Anna Sofia",female,18.0,0,0,9.8417,S,Miss,1,1,0,U,teen,2.3833998102837652,Southampton,England,50.9097,-1.4044
+679,0,3,"Goodwin, Mrs. Frederick (Augusta Tyler)",female,43.0,1,6,46.9,S,Mrs,8,0,0,U,adult,3.8691155044168695,Southampton,England,50.9097,-1.4044
+680,1,1,"Cardeza, Mr. Thomas Drake Martinez",male,36.0,0,1,512.3292,C,Mr,2,0,1,B,adult,6.240917354759096,Cherbourg,France,49.6337,-1.6221
+681,0,3,"Peters, Miss. Katie",female,21.0,0,0,8.1375,Q,Miss,1,1,0,U,young_adult,2.212386825075897,Queenstown,Ireland,51.8503,-8.2967
+682,1,1,"Hassab, Mr. Hammad",male,27.0,0,0,76.7292,C,Mr,1,1,1,D,young_adult,4.353230991152628,Cherbourg,France,49.6337,-1.6221
+683,0,3,"Olsvigen, Mr. Thor Anderson",male,20.0,0,0,9.225,S,Mr,1,1,0,U,young_adult,2.3248357019288655,Southampton,England,50.9097,-1.4044
+684,0,3,"Goodwin, Mr. Charles Edward",male,14.0,5,2,46.9,S,Mr,8,0,0,U,teen,3.8691155044168695,Southampton,England,50.9097,-1.4044
+685,0,2,"Brown, Mr. Thomas William Solomon",male,60.0,1,1,39.0,S,Mr,3,0,0,U,adult,3.6888794541139363,Southampton,England,50.9097,-1.4044
+686,0,2,"Laroche, Mr. Joseph Philippe Lemercier",male,25.0,1,2,41.5792,C,Mr,4,0,0,U,young_adult,3.7513658711253766,Cherbourg,France,49.6337,-1.6221
+687,0,3,"Panula, Mr. Jaako Arnold",male,14.0,4,1,39.6875,S,Mr,6,0,0,U,teen,3.705920919968788,Southampton,England,50.9097,-1.4044
+688,0,3,"Dakic, Mr. Branko",male,19.0,0,0,10.1708,S,Mr,1,1,0,U,young_adult,2.4133032309283076,Southampton,England,50.9097,-1.4044
+689,0,3,"Fischer, Mr. Eberhard Thelander",male,18.0,0,0,7.7958,S,Mr,1,1,0,U,teen,2.174274334826008,Southampton,England,50.9097,-1.4044
+690,1,1,"Madill, Miss. Georgette Alexandra",female,15.0,0,1,211.3375,S,Miss,2,0,1,B,teen,5.35817698994543,Southampton,England,50.9097,-1.4044
+691,1,1,"Dick, Mr. Albert Adrian",male,31.0,1,0,57.0,S,Mr,2,0,1,B,young_adult,4.060443010546419,Southampton,England,50.9097,-1.4044
+692,1,3,"Karun, Miss. Manca",female,4.0,0,1,13.4167,C,Miss,2,0,0,U,child,2.668387256845834,Cherbourg,France,49.6337,-1.6221
+693,1,3,"Lam, Mr. Ali",male,30.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+694,0,3,"Saad, Mr. Khalil",male,25.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+695,0,1,"Weir, Col. John",male,60.0,0,0,26.55,S,Rare,1,1,0,U,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+696,0,2,"Chapman, Mr. Charles Henry",male,52.0,0,0,13.5,S,Mr,1,1,0,U,adult,2.6741486494265287,Southampton,England,50.9097,-1.4044
+697,0,3,"Kelly, Mr. James",male,44.0,0,0,8.05,S,Mr,1,1,0,U,adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+698,1,3,"Mullens, Miss. Katherine ""Katie""",female,21.0,0,0,7.7333,Q,Miss,1,1,0,U,young_adult,2.167143305297764,Queenstown,Ireland,51.8503,-8.2967
+699,0,1,"Thayer, Mr. John Borland",male,49.0,1,1,110.8833,C,Mr,3,0,1,C,adult,4.717456363787216,Cherbourg,France,49.6337,-1.6221
+700,0,3,"Humblen, Mr. Adolf Mathias Nicolai Olsen",male,42.0,0,0,7.65,S,Mr,1,1,1,F,adult,2.157559320943788,Southampton,England,50.9097,-1.4044
+701,1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",female,18.0,1,0,227.525,C,Mrs,2,0,1,C,teen,5.4316456135398825,Cherbourg,France,49.6337,-1.6221
+702,1,1,"Silverthorne, Mr. Spencer Victor",male,35.0,0,0,26.2875,S,Mr,1,1,1,E,young_adult,3.3064287218760624,Southampton,England,50.9097,-1.4044
+703,0,3,"Barbara, Miss. Saiide",female,18.0,0,1,14.4542,C,Miss,2,0,0,U,teen,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+704,0,3,"Gallagher, Mr. Martin",male,25.0,0,0,7.7417,Q,Mr,1,1,0,U,young_adult,2.1681046787623672,Queenstown,Ireland,51.8503,-8.2967
+705,0,3,"Hansen, Mr. Henrik Juul",male,26.0,1,0,7.8542,S,Mr,2,0,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+706,0,2,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",male,39.0,0,0,26.0,S,Mr,1,1,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+707,1,2,"Kelly, Mrs. Florence ""Fannie""",female,45.0,0,0,13.5,S,Mrs,1,1,0,U,adult,2.6741486494265287,Southampton,England,50.9097,-1.4044
+708,1,1,"Calderhead, Mr. Edward Pennington",male,42.0,0,0,26.2875,S,Mr,1,1,1,E,adult,3.3064287218760624,Southampton,England,50.9097,-1.4044
+709,1,1,"Cleaver, Miss. Alice",female,22.0,0,0,151.55,S,Miss,1,1,0,U,young_adult,5.027492411162679,Southampton,England,50.9097,-1.4044
+710,1,3,"Moubarek, Master. Halim Gonios (""William George"")",male,3.5,1,1,15.2458,C,Master,3,0,0,U,child,2.7878344138303452,Cherbourg,France,49.6337,-1.6221
+711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",female,24.0,0,0,49.5042,C,Miss,1,1,1,C,young_adult,3.922056501139853,Cherbourg,France,49.6337,-1.6221
+712,0,1,"Klaber, Mr. Herman",male,30.0,0,0,26.55,S,Mr,1,1,1,C,young_adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+713,1,1,"Taylor, Mr. Elmer Zebley",male,48.0,1,0,52.0,S,Mr,2,0,1,C,adult,3.970291913552122,Southampton,England,50.9097,-1.4044
+714,0,3,"Larsson, Mr. August Viktor",male,29.0,0,0,9.4833,S,Mr,1,1,0,U,young_adult,2.3497835148230464,Southampton,England,50.9097,-1.4044
+715,0,2,"Greenberg, Mr. Samuel",male,52.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+716,0,3,"Soholt, Mr. Peter Andreas Lauritz Andersen",male,19.0,0,0,7.65,S,Mr,1,1,1,F,young_adult,2.157559320943788,Southampton,England,50.9097,-1.4044
+717,1,1,"Endres, Miss. Caroline Louise",female,38.0,0,0,227.525,C,Miss,1,1,1,C,adult,5.4316456135398825,Cherbourg,France,49.6337,-1.6221
+718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",female,27.0,0,0,10.5,S,Miss,1,1,1,E,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+719,0,3,"McEvoy, Mr. Michael",male,30.0,0,0,15.5,Q,Mr,1,1,0,U,young_adult,2.803360380906535,Queenstown,Ireland,51.8503,-8.2967
+720,0,3,"Johnson, Mr. Malkolm Joackim",male,33.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+721,1,2,"Harper, Miss. Annie Jessie ""Nina""",female,6.0,0,1,33.0,S,Miss,2,0,0,U,child,3.5263605246161616,Southampton,England,50.9097,-1.4044
+722,0,3,"Jensen, Mr. Svend Lauritz",male,17.0,1,0,7.0542,S,Mr,2,0,0,U,teen,2.086193694502369,Southampton,England,50.9097,-1.4044
+723,0,2,"Gillespie, Mr. William Henry",male,34.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+724,0,2,"Hodges, Mr. Henry Price",male,50.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+725,1,1,"Chambers, Mr. Norman Campbell",male,27.0,1,0,53.1,S,Mr,2,0,1,E,young_adult,3.9908341858524357,Southampton,England,50.9097,-1.4044
+726,0,3,"Oreskovic, Mr. Luka",male,20.0,0,0,8.6625,S,Mr,1,1,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+727,1,2,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",female,30.0,3,0,21.0,S,Mrs,4,0,0,U,young_adult,3.091042453358316,Southampton,England,50.9097,-1.4044
+728,1,3,"Mannion, Miss. Margareth",female,21.0,0,0,7.7375,Q,Miss,1,1,0,U,young_adult,2.1676241075599285,Queenstown,Ireland,51.8503,-8.2967
+729,0,2,"Bryhl, Mr. Kurt Arnold Gottfrid",male,25.0,1,0,26.0,S,Mr,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+730,0,3,"Ilmakangas, Miss. Pieta Sofia",female,25.0,1,0,7.925,S,Miss,2,0,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+731,1,1,"Allen, Miss. Elisabeth Walton",female,29.0,0,0,211.3375,S,Miss,1,1,1,B,young_adult,5.35817698994543,Southampton,England,50.9097,-1.4044
+732,0,3,"Hassan, Mr. Houssein G N",male,11.0,0,0,18.7875,C,Mr,1,1,0,U,child,2.9850504252071306,Cherbourg,France,49.6337,-1.6221
+733,0,2,"Knight, Mr. Robert J",male,30.0,0,0,0.0,S,Mr,1,1,0,U,young_adult,0.0,Southampton,England,50.9097,-1.4044
+734,0,2,"Berriman, Mr. William John",male,23.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+735,0,2,"Troupiansky, Mr. Moses Aaron",male,23.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+736,0,3,"Williams, Mr. Leslie",male,28.5,0,0,16.1,S,Mr,1,1,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+737,0,3,"Ford, Mrs. Edward (Margaret Ann Watson)",female,48.0,1,3,34.375,S,Mrs,5,0,0,U,adult,3.5660053559634015,Southampton,England,50.9097,-1.4044
+738,1,1,"Lesurer, Mr. Gustave J",male,35.0,0,0,512.3292,C,Mr,1,1,1,B,young_adult,6.240917354759096,Cherbourg,France,49.6337,-1.6221
+739,0,3,"Ivanoff, Mr. Kanio",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+740,0,3,"Nankoff, Mr. Minko",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+741,1,1,"Hawksford, Mr. Walter James",male,30.0,0,0,30.0,S,Mr,1,1,1,D,young_adult,3.4339872044851463,Southampton,England,50.9097,-1.4044
+742,0,1,"Cavendish, Mr. Tyrell William",male,36.0,1,0,78.85,S,Mr,2,0,1,C,adult,4.380149874661021,Southampton,England,50.9097,-1.4044
+743,1,1,"Ryerson, Miss. Susan Parker ""Suzette""",female,21.0,2,2,262.375,C,Miss,5,0,1,B,young_adult,5.5735788721243535,Cherbourg,France,49.6337,-1.6221
+744,0,3,"McNamee, Mr. Neal",male,24.0,1,0,16.1,S,Mr,2,0,0,U,young_adult,2.8390784635086144,Southampton,England,50.9097,-1.4044
+745,1,3,"Stranden, Mr. Juho",male,31.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+746,0,1,"Crosby, Capt. Edward Gifford",male,70.0,1,1,71.0,S,Rare,3,0,1,B,senior,4.276666119016055,Southampton,England,50.9097,-1.4044
+747,0,3,"Abbott, Mr. Rossmore Edward",male,16.0,1,1,20.25,S,Mr,3,0,0,U,teen,3.056356895370426,Southampton,England,50.9097,-1.4044
+748,1,2,"Sinkkonen, Miss. Anna",female,30.0,0,0,13.0,S,Miss,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+749,0,1,"Marvin, Mr. Daniel Warner",male,19.0,1,0,53.1,S,Mr,2,0,1,D,young_adult,3.9908341858524357,Southampton,England,50.9097,-1.4044
+750,0,3,"Connaghton, Mr. Michael",male,31.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+751,1,2,"Wells, Miss. Joan",female,4.0,1,1,23.0,S,Miss,3,0,0,U,child,3.1780538303479458,Southampton,England,50.9097,-1.4044
+752,1,3,"Moor, Master. Meier",male,6.0,0,1,12.475,S,Master,2,0,1,E,child,2.600836116795061,Southampton,England,50.9097,-1.4044
+753,0,3,"Vande Velde, Mr. Johannes Joseph",male,33.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+754,0,3,"Jonkoff, Mr. Lalio",male,23.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+755,1,2,"Herman, Mrs. Samuel (Jane Laver)",female,48.0,1,2,65.0,S,Mrs,4,0,0,U,adult,4.189654742026425,Southampton,England,50.9097,-1.4044
+756,1,2,"Hamalainen, Master. Viljo",male,0.67,1,1,14.5,S,Master,3,0,0,U,child,2.740840023925201,Southampton,England,50.9097,-1.4044
+757,0,3,"Carlsson, Mr. August Sigfrid",male,28.0,0,0,7.7958,S,Mr,1,1,0,U,young_adult,2.174274334826008,Southampton,England,50.9097,-1.4044
+758,0,2,"Bailey, Mr. Percy Andrew",male,18.0,0,0,11.5,S,Mr,1,1,0,U,teen,2.5257286443082556,Southampton,England,50.9097,-1.4044
+759,0,3,"Theobald, Mr. Thomas Leonard",male,34.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+760,1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",female,33.0,0,0,86.5,S,Rare,1,1,1,B,young_adult,4.471638793363569,Southampton,England,50.9097,-1.4044
+761,0,3,"Garfirth, Mr. John",male,30.0,0,0,14.5,S,Mr,1,1,0,U,young_adult,2.740840023925201,Southampton,England,50.9097,-1.4044
+762,0,3,"Nirva, Mr. Iisakki Antino Aijo",male,41.0,0,0,7.125,S,Mr,1,1,0,U,adult,2.094945728215801,Southampton,England,50.9097,-1.4044
+763,1,3,"Barah, Mr. Hanna Assi",male,20.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+764,1,1,"Carter, Mrs. William Ernest (Lucile Polk)",female,36.0,1,2,120.0,S,Mrs,4,0,1,B,adult,4.795790545596741,Southampton,England,50.9097,-1.4044
+765,0,3,"Eklund, Mr. Hans Linus",male,16.0,0,0,7.775,S,Mr,1,1,0,U,teen,2.1719067693519296,Southampton,England,50.9097,-1.4044
+766,1,1,"Hogeboom, Mrs. John C (Anna Andrews)",female,51.0,1,0,77.9583,S,Mrs,2,0,1,D,adult,4.368919865004903,Southampton,England,50.9097,-1.4044
+767,0,1,"Brewe, Dr. Arthur Jackson",male,48.5,0,0,39.6,C,Rare,1,1,0,U,adult,3.703768066607687,Cherbourg,France,49.6337,-1.6221
+768,0,3,"Mangan, Miss. Mary",female,30.5,0,0,7.75,Q,Miss,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+769,0,3,"Moran, Mr. Daniel J",male,30.0,1,0,24.15,Q,Mr,2,0,0,U,young_adult,3.224857896545748,Queenstown,Ireland,51.8503,-8.2967
+770,0,3,"Gronnestad, Mr. Daniel Danielsen",male,32.0,0,0,8.3625,S,Mr,1,1,0,U,young_adult,2.236712348843338,Southampton,England,50.9097,-1.4044
+771,0,3,"Lievens, Mr. Rene Aime",male,24.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+772,0,3,"Jensen, Mr. Niels Peder",male,48.0,0,0,7.8542,S,Mr,1,1,0,U,adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+773,0,2,"Mack, Mrs. (Mary)",female,57.0,0,0,10.5,S,Mrs,1,1,1,E,adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+774,0,3,"Elias, Mr. Dibo",male,30.0,0,0,7.225,C,Mr,1,1,0,U,young_adult,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+775,1,2,"Hocking, Mrs. Elizabeth (Eliza Needs)",female,54.0,1,3,23.0,S,Mrs,5,0,0,U,adult,3.1780538303479458,Southampton,England,50.9097,-1.4044
+776,0,3,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",male,18.0,0,0,7.75,S,Mr,1,1,0,U,teen,2.169053700369523,Southampton,England,50.9097,-1.4044
+777,0,3,"Tobin, Mr. Roger",male,30.0,0,0,7.75,Q,Mr,1,1,1,F,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+778,1,3,"Emanuel, Miss. Virginia Ethel",female,5.0,0,0,12.475,S,Miss,1,1,0,U,child,2.600836116795061,Southampton,England,50.9097,-1.4044
+779,0,3,"Kilgannon, Mr. Thomas J",male,30.0,0,0,7.7375,Q,Mr,1,1,0,U,young_adult,2.1676241075599285,Queenstown,Ireland,51.8503,-8.2967
+780,1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",female,43.0,0,1,211.3375,S,Mrs,2,0,1,B,adult,5.35817698994543,Southampton,England,50.9097,-1.4044
+781,1,3,"Ayoub, Miss. Banoura",female,13.0,0,0,7.2292,C,Miss,1,1,0,U,teen,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",female,17.0,1,0,57.0,S,Mrs,2,0,1,B,teen,4.060443010546419,Southampton,England,50.9097,-1.4044
+783,0,1,"Long, Mr. Milton Clyde",male,29.0,0,0,30.0,S,Mr,1,1,1,D,young_adult,3.4339872044851463,Southampton,England,50.9097,-1.4044
+784,0,3,"Johnston, Mr. Andrew G",male,30.0,1,2,23.45,S,Mr,4,0,0,U,young_adult,3.196630215920881,Southampton,England,50.9097,-1.4044
+785,0,3,"Ali, Mr. William",male,25.0,0,0,7.05,S,Mr,1,1,0,U,young_adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+786,0,3,"Harmer, Mr. Abraham (David Lishin)",male,25.0,0,0,7.25,S,Mr,1,1,0,U,young_adult,2.1102132003465894,Southampton,England,50.9097,-1.4044
+787,1,3,"Sjoblom, Miss. Anna Sofia",female,18.0,0,0,7.4958,S,Miss,1,1,0,U,teen,2.139571923732859,Southampton,England,50.9097,-1.4044
+788,0,3,"Rice, Master. George Hugh",male,8.0,4,1,29.125,Q,Master,6,0,0,U,child,3.405355391810819,Queenstown,Ireland,51.8503,-8.2967
+789,1,3,"Dean, Master. Bertram Vere",male,1.0,1,2,20.575,S,Master,4,0,0,U,child,3.0715352369694915,Southampton,England,50.9097,-1.4044
+790,0,1,"Guggenheim, Mr. Benjamin",male,46.0,0,0,79.2,C,Mr,1,1,1,B,adult,4.384523514872469,Cherbourg,France,49.6337,-1.6221
+791,0,3,"Keane, Mr. Andrew ""Andy""",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+792,0,2,"Gaskell, Mr. Alfred",male,16.0,0,0,26.0,S,Mr,1,1,0,U,teen,3.295836866004329,Southampton,England,50.9097,-1.4044
+793,0,3,"Sage, Miss. Stella Anna",female,21.0,8,2,69.55,S,Miss,11,0,0,U,young_adult,4.256321678298823,Southampton,England,50.9097,-1.4044
+794,0,1,"Hoyt, Mr. William Fisher",male,30.0,0,0,30.6958,C,Mr,1,1,0,U,young_adult,3.4561841799918147,Cherbourg,France,49.6337,-1.6221
+795,0,3,"Dantcheff, Mr. Ristiu",male,25.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+796,0,2,"Otter, Mr. Richard",male,39.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+797,1,1,"Leader, Dr. Alice (Farnham)",female,49.0,0,0,25.9292,S,Rare,1,1,1,D,adult,3.2932111997353943,Southampton,England,50.9097,-1.4044
+798,1,3,"Osman, Mrs. Mara",female,31.0,0,0,8.6833,S,Mrs,1,1,0,U,young_adult,2.270402752283094,Southampton,England,50.9097,-1.4044
+799,0,3,"Ibrahim Shawah, Mr. Yousseff",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+800,0,3,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",female,30.0,1,1,24.15,S,Mrs,3,0,0,U,young_adult,3.224857896545748,Southampton,England,50.9097,-1.4044
+801,0,2,"Ponesell, Mr. Martin",male,34.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+802,1,2,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",female,31.0,1,1,26.25,S,Mrs,3,0,0,U,young_adult,3.305053521109253,Southampton,England,50.9097,-1.4044
+803,1,1,"Carter, Master. William Thornton II",male,11.0,1,2,120.0,S,Master,4,0,1,B,child,4.795790545596741,Southampton,England,50.9097,-1.4044
+804,1,3,"Thomas, Master. Assad Alexander",male,0.42,0,1,8.5167,C,Master,2,0,0,U,child,2.2530481500547457,Cherbourg,France,49.6337,-1.6221
+805,1,3,"Hedman, Mr. Oskar Arvid",male,27.0,0,0,6.975,S,Mr,1,1,0,U,young_adult,2.076311648670908,Southampton,England,50.9097,-1.4044
+806,0,3,"Johansson, Mr. Karl Johan",male,31.0,0,0,7.775,S,Mr,1,1,0,U,young_adult,2.1719067693519296,Southampton,England,50.9097,-1.4044
+807,0,1,"Andrews, Mr. Thomas Jr",male,39.0,0,0,0.0,S,Mr,1,1,1,A,adult,0.0,Southampton,England,50.9097,-1.4044
+808,0,3,"Pettersson, Miss. Ellen Natalia",female,18.0,0,0,7.775,S,Miss,1,1,0,U,teen,2.1719067693519296,Southampton,England,50.9097,-1.4044
+809,0,2,"Meyer, Mr. August",male,39.0,0,0,13.0,S,Mr,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",female,33.0,1,0,53.1,S,Mrs,2,0,1,E,young_adult,3.9908341858524357,Southampton,England,50.9097,-1.4044
+811,0,3,"Alexander, Mr. William",male,26.0,0,0,7.8875,S,Mr,1,1,0,U,young_adult,2.1846457951293594,Southampton,England,50.9097,-1.4044
+812,0,3,"Lester, Mr. James",male,39.0,0,0,24.15,S,Mr,1,1,0,U,adult,3.224857896545748,Southampton,England,50.9097,-1.4044
+813,0,2,"Slemen, Mr. Richard James",male,35.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+814,0,3,"Andersson, Miss. Ebba Iris Alfrida",female,6.0,4,2,31.275,S,Miss,7,0,0,U,child,3.4742929367327062,Southampton,England,50.9097,-1.4044
+815,0,3,"Tomlin, Mr. Ernest Portage",male,30.5,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+816,0,1,"Fry, Mr. Richard",male,30.0,0,0,0.0,S,Mr,1,1,1,B,young_adult,0.0,Southampton,England,50.9097,-1.4044
+817,0,3,"Heininen, Miss. Wendla Maria",female,23.0,0,0,7.925,S,Miss,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+818,0,2,"Mallet, Mr. Albert",male,31.0,1,1,37.0042,C,Mr,3,0,0,U,young_adult,3.637696679934592,Cherbourg,France,49.6337,-1.6221
+819,0,3,"Holm, Mr. John Fredrik Alexander",male,43.0,0,0,6.45,S,Mr,1,1,0,U,adult,2.0082140323914683,Southampton,England,50.9097,-1.4044
+820,0,3,"Skoog, Master. Karl Thorsten",male,10.0,3,2,27.9,S,Master,6,0,0,U,child,3.3638415951183864,Southampton,England,50.9097,-1.4044
+821,1,1,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",female,52.0,1,1,93.5,S,Mrs,3,0,1,B,adult,4.548599834499697,Southampton,England,50.9097,-1.4044
+822,1,3,"Lulic, Mr. Nikola",male,27.0,0,0,8.6625,S,Mr,1,1,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+823,0,1,"Reuchlin, Jonkheer. John George",male,38.0,0,0,0.0,S,Rare,1,1,0,U,adult,0.0,Southampton,England,50.9097,-1.4044
+824,1,3,"Moor, Mrs. (Beila)",female,27.0,0,1,12.475,S,Mrs,2,0,1,E,young_adult,2.600836116795061,Southampton,England,50.9097,-1.4044
+825,0,3,"Panula, Master. Urho Abraham",male,2.0,4,1,39.6875,S,Master,6,0,0,U,child,3.705920919968788,Southampton,England,50.9097,-1.4044
+826,0,3,"Flynn, Mr. John",male,30.0,0,0,6.95,Q,Mr,1,1,0,U,young_adult,2.0731719286662407,Queenstown,Ireland,51.8503,-8.2967
+827,0,3,"Lam, Mr. Len",male,30.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+828,1,2,"Mallet, Master. Andre",male,1.0,0,2,37.0042,C,Master,3,0,0,U,child,3.637696679934592,Cherbourg,France,49.6337,-1.6221
+829,1,3,"McCormack, Mr. Thomas Joseph",male,30.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967
+830,1,1,"Stone, Mrs. George Nelson (Martha Evelyn)",female,62.0,0,0,80.0,S,Mrs,1,1,1,B,senior,4.394449154672439,Southampton,England,50.9097,-1.4044
+831,1,3,"Yasbeck, Mrs. Antoni (Selini Alexander)",female,15.0,1,0,14.4542,C,Mrs,2,0,0,U,teen,2.737880811060884,Cherbourg,France,49.6337,-1.6221
+832,1,2,"Richards, Master. George Sibley",male,0.83,1,1,18.75,S,Master,3,0,0,U,child,2.9831534913471307,Southampton,England,50.9097,-1.4044
+833,0,3,"Saad, Mr. Amin",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+834,0,3,"Augustsson, Mr. Albert",male,23.0,0,0,7.8542,S,Mr,1,1,0,U,young_adult,2.180891922715322,Southampton,England,50.9097,-1.4044
+835,0,3,"Allum, Mr. Owen George",male,18.0,0,0,8.3,S,Mr,1,1,0,U,teen,2.2300144001592104,Southampton,England,50.9097,-1.4044
+836,1,1,"Compton, Miss. Sara Rebecca",female,39.0,1,1,83.1583,C,Miss,3,0,1,E,adult,4.432699549165613,Cherbourg,France,49.6337,-1.6221
+837,0,3,"Pasic, Mr. Jakob",male,21.0,0,0,8.6625,S,Mr,1,1,0,U,young_adult,2.2682524139135403,Southampton,England,50.9097,-1.4044
+838,0,3,"Sirota, Mr. Maurice",male,30.0,0,0,8.05,S,Mr,1,1,0,U,young_adult,2.2027647577118348,Southampton,England,50.9097,-1.4044
+839,1,3,"Chip, Mr. Chang",male,32.0,0,0,56.4958,S,Mr,1,1,0,U,young_adult,4.05171190165724,Southampton,England,50.9097,-1.4044
+840,1,1,"Marechal, Mr. Pierre",male,30.0,0,0,29.7,C,Mr,1,1,1,C,young_adult,3.4242626545931514,Cherbourg,France,49.6337,-1.6221
+841,0,3,"Alhomaki, Mr. Ilmari Rudolf",male,20.0,0,0,7.925,S,Mr,1,1,0,U,young_adult,2.188856327665703,Southampton,England,50.9097,-1.4044
+842,0,2,"Mudd, Mr. Thomas Charles",male,16.0,0,0,10.5,S,Mr,1,1,0,U,teen,2.4423470353692043,Southampton,England,50.9097,-1.4044
+843,1,1,"Serepeca, Miss. Augusta",female,30.0,0,0,31.0,C,Miss,1,1,0,U,young_adult,3.4657359027997265,Cherbourg,France,49.6337,-1.6221
+844,0,3,"Lemberopolous, Mr. Peter L",male,34.5,0,0,6.4375,C,Mr,1,1,0,U,young_adult,2.006534770871748,Cherbourg,France,49.6337,-1.6221
+845,0,3,"Culumovic, Mr. Jeso",male,17.0,0,0,8.6625,S,Mr,1,1,0,U,teen,2.2682524139135403,Southampton,England,50.9097,-1.4044
+846,0,3,"Abbing, Mr. Anthony",male,42.0,0,0,7.55,S,Mr,1,1,0,U,adult,2.145931282948669,Southampton,England,50.9097,-1.4044
+847,0,3,"Sage, Mr. Douglas Bullen",male,30.0,8,2,69.55,S,Mr,11,0,0,U,young_adult,4.256321678298823,Southampton,England,50.9097,-1.4044
+848,0,3,"Markoff, Mr. Marin",male,35.0,0,0,7.8958,C,Mr,1,1,0,U,young_adult,2.1855792552411137,Cherbourg,France,49.6337,-1.6221
+849,0,2,"Harper, Rev. John",male,28.0,0,1,33.0,S,Rare,2,0,0,U,young_adult,3.5263605246161616,Southampton,England,50.9097,-1.4044
+850,1,1,"Goldenberg, Mrs. Samuel L (Edwiga Grabowska)",female,35.0,1,0,89.1042,C,Mrs,2,0,1,C,young_adult,4.500966778400217,Cherbourg,France,49.6337,-1.6221
+851,0,3,"Andersson, Master. Sigvard Harald Elias",male,4.0,4,2,31.275,S,Master,7,0,0,U,child,3.4742929367327062,Southampton,England,50.9097,-1.4044
+852,0,3,"Svensson, Mr. Johan",male,74.0,0,0,7.775,S,Mr,1,1,0,U,senior,2.1719067693519296,Southampton,England,50.9097,-1.4044
+853,0,3,"Boulos, Miss. Nourelain",female,9.0,1,1,15.2458,C,Miss,3,0,0,U,child,2.7878344138303452,Cherbourg,France,49.6337,-1.6221
+854,1,1,"Lines, Miss. Mary Conover",female,16.0,0,1,39.4,S,Miss,2,0,1,D,teen,3.698829784967104,Southampton,England,50.9097,-1.4044
+855,0,2,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",female,44.0,1,0,26.0,S,Mrs,2,0,0,U,adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+856,1,3,"Aks, Mrs. Sam (Leah Rosen)",female,18.0,0,1,9.35,S,Mrs,2,0,0,U,teen,2.336986519711378,Southampton,England,50.9097,-1.4044
+857,1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",female,45.0,1,1,164.8667,S,Mrs,3,0,0,U,adult,5.11118445372147,Southampton,England,50.9097,-1.4044
+858,1,1,"Daly, Mr. Peter Denis ",male,51.0,0,0,26.55,S,Mr,1,1,1,E,adult,3.3160025355989236,Southampton,England,50.9097,-1.4044
+859,1,3,"Baclini, Mrs. Solomon (Latifa Qurban)",female,24.0,0,3,19.2583,C,Mrs,4,0,0,U,young_adult,3.0085645861193133,Cherbourg,France,49.6337,-1.6221
+860,0,3,"Razi, Mr. Raihed",male,30.0,0,0,7.2292,C,Mr,1,1,0,U,young_adult,2.1076888046179385,Cherbourg,France,49.6337,-1.6221
+861,0,3,"Hansen, Mr. Claus Peter",male,41.0,2,0,14.1083,S,Mr,3,0,0,U,adult,2.7152442616824506,Southampton,England,50.9097,-1.4044
+862,0,2,"Giles, Mr. Frederick Edward",male,21.0,1,0,11.5,S,Mr,2,0,0,U,young_adult,2.5257286443082556,Southampton,England,50.9097,-1.4044
+863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",female,48.0,0,0,25.9292,S,Mrs,1,1,1,D,adult,3.2932111997353943,Southampton,England,50.9097,-1.4044
+864,0,3,"Sage, Miss. Dorothy Edith ""Dolly""",female,21.0,8,2,69.55,S,Miss,11,0,0,U,young_adult,4.256321678298823,Southampton,England,50.9097,-1.4044
+865,0,2,"Gill, Mr. John William",male,24.0,0,0,13.0,S,Mr,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+866,1,2,"Bystrom, Mrs. (Karolina)",female,42.0,0,0,13.0,S,Mrs,1,1,0,U,adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+867,1,2,"Duran y More, Miss. Asuncion",female,27.0,1,0,13.8583,C,Miss,2,0,0,U,young_adult,2.698558631668595,Cherbourg,France,49.6337,-1.6221
+868,0,1,"Roebling, Mr. Washington Augustus II",male,31.0,0,0,50.4958,S,Mr,1,1,1,A,young_adult,3.941500250945973,Southampton,England,50.9097,-1.4044
+869,0,3,"van Melkebeke, Mr. Philemon",male,30.0,0,0,9.5,S,Mr,1,1,0,U,young_adult,2.3513752571634776,Southampton,England,50.9097,-1.4044
+870,1,3,"Johnson, Master. Harold Theodor",male,4.0,1,1,11.1333,S,Master,3,0,0,U,child,2.495953738718064,Southampton,England,50.9097,-1.4044
+871,0,3,"Balkic, Mr. Cerin",male,26.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+872,1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",female,47.0,1,1,52.5542,S,Mrs,3,0,1,D,adult,3.9806942251907276,Southampton,England,50.9097,-1.4044
+873,0,1,"Carlsson, Mr. Frans Olof",male,33.0,0,0,5.0,S,Mr,1,1,1,B,young_adult,1.791759469228055,Southampton,England,50.9097,-1.4044
+874,0,3,"Vander Cruyssen, Mr. Victor",male,47.0,0,0,9.0,S,Mr,1,1,0,U,adult,2.302585092994046,Southampton,England,50.9097,-1.4044
+875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",female,28.0,1,0,24.0,C,Mrs,2,0,0,U,young_adult,3.2188758248682006,Cherbourg,France,49.6337,-1.6221
+876,1,3,"Najib, Miss. Adele Kiamie ""Jane""",female,15.0,0,0,7.225,C,Miss,1,1,0,U,teen,2.1071782966514356,Cherbourg,France,49.6337,-1.6221
+877,0,3,"Gustafsson, Mr. Alfred Ossian",male,20.0,0,0,9.8458,S,Mr,1,1,0,U,young_adult,2.3837779082709782,Southampton,England,50.9097,-1.4044
+878,0,3,"Petroff, Mr. Nedelio",male,19.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+879,0,3,"Laleff, Mr. Kristo",male,30.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+880,1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",female,56.0,0,1,83.1583,C,Mrs,2,0,1,C,adult,4.432699549165613,Cherbourg,France,49.6337,-1.6221
+881,1,2,"Shelley, Mrs. William (Imanita Parrish Hall)",female,25.0,0,1,26.0,S,Mrs,2,0,0,U,young_adult,3.295836866004329,Southampton,England,50.9097,-1.4044
+882,0,3,"Markun, Mr. Johann",male,33.0,0,0,7.8958,S,Mr,1,1,0,U,young_adult,2.1855792552411137,Southampton,England,50.9097,-1.4044
+883,0,3,"Dahlberg, Miss. Gerda Ulrika",female,22.0,0,0,10.5167,S,Miss,1,1,0,U,young_adult,2.4437981558973862,Southampton,England,50.9097,-1.4044
+884,0,2,"Banfield, Mr. Frederick James",male,28.0,0,0,10.5,S,Mr,1,1,0,U,young_adult,2.4423470353692043,Southampton,England,50.9097,-1.4044
+885,0,3,"Sutehall, Mr. Henry Jr",male,25.0,0,0,7.05,S,Mr,1,1,0,U,young_adult,2.085672091430472,Southampton,England,50.9097,-1.4044
+886,0,3,"Rice, Mrs. William (Margaret Norton)",female,39.0,0,5,29.125,Q,Mrs,6,0,0,U,adult,3.405355391810819,Queenstown,Ireland,51.8503,-8.2967
+887,0,2,"Montvila, Rev. Juozas",male,27.0,0,0,13.0,S,Rare,1,1,0,U,young_adult,2.6390573296152584,Southampton,England,50.9097,-1.4044
+888,1,1,"Graham, Miss. Margaret Edith",female,19.0,0,0,30.0,S,Miss,1,1,1,B,young_adult,3.4339872044851463,Southampton,England,50.9097,-1.4044
+889,0,3,"Johnston, Miss. Catherine Helen ""Carrie""",female,21.0,1,2,23.45,S,Miss,4,0,0,U,young_adult,3.196630215920881,Southampton,England,50.9097,-1.4044
+890,1,1,"Behr, Mr. Karl Howell",male,26.0,0,0,30.0,C,Mr,1,1,1,C,young_adult,3.4339872044851463,Cherbourg,France,49.6337,-1.6221
+891,0,3,"Dooley, Mr. Patrick",male,32.0,0,0,7.75,Q,Mr,1,1,0,U,young_adult,2.169053700369523,Queenstown,Ireland,51.8503,-8.2967

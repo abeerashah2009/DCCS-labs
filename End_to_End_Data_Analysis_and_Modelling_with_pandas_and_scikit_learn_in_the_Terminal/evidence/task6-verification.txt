@@ -1,0 +1,11 @@
+Task 6 - Model tuning, persistence and new passenger predictions
+Saved model exists: True
+Model metadata exists: True
+Model type: Pipeline
+Metadata keys: best_params, created_utc, cv_roc_auc, features, permutation_importance, sklearn_version, test_accuracy, test_f1, test_passenger_ids, test_precision, test_recall, test_roc_auc, threshold
+New passenger input rows: 5
+Prediction rows: 5
+Prediction columns: PassengerId, Name, survival_probability, predicted
+Probability columns: survival_probability
+Probability values between 0 and 1: True
+Model file size: 2246843 bytes

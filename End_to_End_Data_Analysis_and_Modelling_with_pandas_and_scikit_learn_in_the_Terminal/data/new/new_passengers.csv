@@ -1,0 +1,6 @@
+PassengerId,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+9001,1,"Hartley, Mrs. Eleanor",female,34,1,0,PC 9001,89.5,C42,C
+9002,3,"Okafor, Mr. Daniel",male,27,0,0,A/5 9002,7.9,,S
+9003,3,"Lindqvist, Master. Erik",male,4,1,1,347090,21.1,,S
+9004,2,"Moreau, Miss. Claire",female,,0,0,SC 9004,13,,
+9005,3,"Brennan, Mr. Patrick",male,45,0,0,370300,,,Q

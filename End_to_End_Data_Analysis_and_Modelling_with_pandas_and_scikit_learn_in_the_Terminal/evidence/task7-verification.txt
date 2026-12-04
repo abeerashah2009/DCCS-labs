@@ -1,0 +1,25 @@
+Task 7 - Regression and Unsupervised Learning
+Date: 2026-12-04
+
+model,cv_r2_mean,cv_r2_std,test_r2,test_rmse,test_mae
+linear,0.4803645434411373,0.0408856948917903,0.4526027629719196,53.85344583676592,42.79409467959994
+ridge_cv,0.47964255552156343,0.04037825370710889,0.45414652070698247,53.77745406534388,42.81199941834889
+random_forest,0.42496230490906567,0.07213114126204372,0.44775322054792555,54.091471048277754,43.83049165919391
+
+{
+  "explained_variance": [
+    0.362,
+    0.1921
+  ],
+  "silhouette": {
+    "2": 0.2593,
+    "3": 0.2849,
+    "4": 0.2602,
+    "5": 0.2016,
+    "6": 0.2372
+  },
+  "best_k": 3,
+  "ari": 0.8975
+}
+reports/figures/diabetes_pred_vs_actual.png: PNG image data, 720 x 720, 8-bit/color RGBA, non-interlaced
+reports/figures/wine_pca_kmeans.png:         PNG image data, 1440 x 600, 8-bit/color RGBA, non-interlaced

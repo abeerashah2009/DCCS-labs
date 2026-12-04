@@ -1,0 +1,5 @@
+loop mean : 32.2042
+numpy mean: 32.2042
+Timing on 891,000 values:
+103 ms ± 4.08 ms per loop (mean ± std. dev. of 3 runs, 3 loops each)
+339 μs ± 28.8 μs per loop (mean ± std. dev. of 3 runs, 20 loops each)

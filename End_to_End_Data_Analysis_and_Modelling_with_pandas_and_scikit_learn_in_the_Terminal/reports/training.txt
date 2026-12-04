@@ -1,0 +1,10 @@
+Train: (712, 12)  Test: (179, 12)
+Train survival rate: 0.383  Test survival rate: 0.385
+
+              model  accuracy  accuracy_std    f1  roc_auc
+logistic_regression     0.823         0.029 0.767    0.875
+      random_forest     0.810         0.017 0.750    0.869
+             knn_15     0.813         0.020 0.738    0.866
+dummy_most_frequent     0.617         0.003 0.000    0.500
+
+Wrote reports/cv_results.csv

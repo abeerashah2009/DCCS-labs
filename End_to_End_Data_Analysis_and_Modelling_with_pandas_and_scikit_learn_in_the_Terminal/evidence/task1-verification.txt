@@ -1,0 +1,89 @@
+Task 1 - Raw Data Profiling and Integrity
+
+Pandas profiling evidence:
+Shape: (891, 12)
+
+Data types:
+PassengerId      int64
+Survived         int64
+Pclass           int64
+Name               str
+Sex                str
+Age            float64
+SibSp            int64
+Parch            int64
+Ticket             str
+Fare           float64
+Cabin              str
+Embarked           str
+
+Missing values (count and %):
+          missing   pct
+Cabin         687  77.1
+Age           177  19.9
+Embarked        2   0.2
+
+Duplicate PassengerId values: 0
+Target balance (Survived):
+Survived
+0    0.616
+1    0.384
+
+csvkit profiling evidence:
+CSVKIT COLUMN NAMES
+  1: PassengerId
+  2: Survived
+  3: Pclass
+  4: Name
+  5: Sex
+  6: Age
+  7: SibSp
+  8: Parch
+  9: Ticket
+ 10: Fare
+ 11: Cabin
+ 12: Embarked
+
+PASSENGER COUNT
+891
+
+AGE STATISTICS
+  6. "Age"
+
+	Type of data:          Number
+	Contains null values:  True (excluded from calculations)
+	Non-null values:       714
+	Unique values:         89
+	Smallest value:        0.42
+	Largest value:         80
+	Sum:                   21205.17
+	Mean:                  29.699
+	Median:                28
+	StDev:                 14.526
+	Most decimal places:   2
+	Most common values:    None (177x)
+	                       24 (30x)
+	                       22 (27x)
+	                       18 (26x)
+	                       28 (25x)
+
+Row count: 891
+
+SURVIVAL RATE BY CLASS
+| Pclass |   n | survival_rate |
+| ------ | --- | ------------- |
+|      1 | 216 |         0.630 |
+|      2 | 184 |         0.473 |
+|      3 | 491 |         0.242 |
+
+MISSING EMBARKATION PORTS
+| PassengerId | Name                                      | Embarked |
+| ----------- | ----------------------------------------- | -------- |
+|          62 | Icard, Miss. Amelie                       |          |
+|         830 | Stone, Mrs. George Nelson (Martha Evelyn) |          |
+
+Dataset checksum:
+4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7  data/raw/titanic.csv
+
+Checksum verification:
+data/raw/titanic.csv: OK

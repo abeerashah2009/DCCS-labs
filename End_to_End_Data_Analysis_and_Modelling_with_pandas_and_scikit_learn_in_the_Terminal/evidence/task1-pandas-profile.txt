@@ -1,0 +1,27 @@
+Shape: (891, 12)
+
+Data types:
+PassengerId      int64
+Survived         int64
+Pclass           int64
+Name               str
+Sex                str
+Age            float64
+SibSp            int64
+Parch            int64
+Ticket             str
+Fare           float64
+Cabin              str
+Embarked           str
+
+Missing values (count and %):
+          missing   pct
+Cabin         687  77.1
+Age           177  19.9
+Embarked        2   0.2
+
+Duplicate PassengerId values: 0
+Target balance (Survived):
+Survived
+0    0.616
+1    0.384

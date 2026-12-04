@@ -1,0 +1,16 @@
+Task 4 - Headless Visualisation Verification
+Date: 2026-12-04
+
+Matplotlib: 3.11.2
+Seaborn: 0.13.2
+
+reports/figures/01_survival_by_class_sex.png:   PNG image data, 960 x 600, 8-bit/color RGBA, non-interlaced
+reports/figures/02_age_distribution.png:        PNG image data, 960 x 600, 8-bit/color RGBA, non-interlaced
+reports/figures/03_correlation_heatmap.png:     PNG image data, 1080 x 840, 8-bit/color RGBA, non-interlaced
+reports/figures/04_fare_and_title.png:          PNG image data, 1440 x 600, 8-bit/color RGBA, non-interlaced
+reports/figures/05_survival_by_family_size.png: PNG image data, 960 x 600, 8-bit/color RGBA, non-interlaced
+
+Figure count:
+5
+
+Figure 1 non-blank: True

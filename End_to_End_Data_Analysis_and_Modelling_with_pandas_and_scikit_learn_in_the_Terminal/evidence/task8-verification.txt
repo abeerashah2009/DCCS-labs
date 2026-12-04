@@ -1,0 +1,30 @@
+Task 8 - Automated Parameterised Reporting
+Fri Dec  4 11:47:46 UTC 2026
+
+Default metrics:
+{
+  "run_label": "default",
+  "threshold": 0.5,
+  "accuracy": 0.799,
+  "precision": 0.8,
+  "recall": 0.638,
+  "f1": 0.71,
+  "roc_auc": 0.848
+}
+Threshold 0.35 metrics:
+{
+  "run_label": "thr035",
+  "threshold": 0.35,
+  "accuracy": 0.81,
+  "precision": 0.733,
+  "recall": 0.797,
+  "f1": 0.764,
+  "roc_auc": 0.848
+}
+1
+
+2
+-rw-rw-r-- 1 ubuntu ubuntu 326K Dec  4 11:47 reports/titanic_report.html
+-rw-rw-r-- 1 ubuntu ubuntu 2.1K Dec  4 11:47 reports/titanic_report.md
+
+Pipeline executable: PASS

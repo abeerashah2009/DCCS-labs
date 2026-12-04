@@ -1,0 +1,47 @@
+=== Descriptive statistics ===
+          Age    Fare  FamilySize
+count  891.00  891.00      891.00
+mean    29.39   32.20        1.90
+std     13.27   49.69        1.61
+min      0.42    0.00        1.00
+25%     21.00    7.91        1.00
+50%     30.00   14.45        1.00
+75%     35.00   31.00        2.00
+max     80.00  512.33       11.00
+
+=== Survival by sex ===
+        count   mean
+Sex
+female    314  0.742
+male      577  0.189
+
+=== Survival rate: Sex x Pclass (pivot table) ===
+Pclass      1      2      3
+Sex
+female  0.968  0.921  0.500
+male    0.369  0.157  0.135
+
+=== Outcome share by Title (row-normalised crosstab) ===
+Survived      0      1
+Title
+Master    0.425  0.575
+Miss      0.297  0.703
+Mr        0.843  0.157
+Mrs       0.206  0.794
+Rare      0.652  0.348
+
+=== NumPy summaries ===
+Overall survival rate: 0.384
+Fare percentiles 25/50/75/99: [  7.91  14.45  31.   249.01]
+Fares with |z| > 3: 20
+Pearson r(Fare, Survived): 0.257
+
+=== Hypothesis tests (alpha = 0.05) ===
+Chi-square Sex vs Survived:    chi2=260.717 dof=1 p=1.197e-58 Cramer's V=0.541
+Chi-square Pclass vs Survived: chi2=102.889 dof=2 p=4.549e-23
+Mann-Whitney Fare (survived vs died): U=129951.5 p=4.553e-22
+Welch t-test Age (raw ages):   t=-2.046 p=0.041
+Point-biserial r(LogFare, Survived): r=0.330 p=4.647e-24
+Chi-square Embarked vs Survived: chi2=25.964 dof=2 p=2.301e-06
+
+Wrote reports/stats.json

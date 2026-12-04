@@ -1,0 +1,6 @@
+PassengerId,Name,survival_probability,predicted
+9001,"Hartley, Mrs. Eleanor",0.995,1
+9002,"Okafor, Mr. Daniel",0.042,0
+9003,"Lindqvist, Master. Erik",0.494,0
+9004,"Moreau, Miss. Claire",0.943,1
+9005,"Brennan, Mr. Patrick",0.153,0

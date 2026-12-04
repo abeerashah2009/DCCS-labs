@@ -1,0 +1,18 @@
+import numpy as np
+import pandas as pd
+
+df = pd.read_csv("data/processed/titanic_clean.csv")
+fares = df["Fare"].to_numpy()
+big = np.tile(fares, 1000)
+
+def loop_mean(values):
+    total = 0.0
+    for v in values:
+        total += v
+    return total / len(values)
+
+print("loop mean :", round(loop_mean(fares), 4))
+print("numpy mean:", round(float(fares.mean()), 4))
+print("Timing on 891,000 values:")
+%timeit -n 3 -r 3 loop_mean(big)
+%timeit -n 20 -r 3 big.mean()
