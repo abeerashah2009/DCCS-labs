@@ -1,0 +1,5 @@
+200  /rest/products/search
+200  /rest/user/whoami
+401  /api/Users
+200  /api/Products
+200  /ftp

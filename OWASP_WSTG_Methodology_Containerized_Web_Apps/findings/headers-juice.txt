@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Feature-Policy: payment 'self'
+X-Recruiting: /#/jobs
+Accept-Ranges: bytes
+Cache-Control: public, max-age=0
+Last-Modified: Sat, 05 Dec 2026 14:04:51 GMT
+ETag: W/"7c3-1a246859ee2"
+Content-Type: text/html; charset=UTF-8
+Content-Length: 10395
+Vary: Accept-Encoding
+Date: Sat, 05 Dec 2026 14:08:39 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5

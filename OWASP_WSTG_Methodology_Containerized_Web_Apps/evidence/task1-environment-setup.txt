@@ -1,0 +1,7 @@
+Sat Dec  5 14:04:53 UTC 2026
+Client 29.9.0 / Server 29.9.0
+NAME        IMAGE                           COMMAND                  SERVICE     CREATED          STATUS          PORTS
+dvwa        ghcr.io/digininja/dvwa:latest   "docker-php-entrypoi…"   dvwa        13 seconds ago   Up 10 seconds   127.0.0.1:8080->80/tcp
+juiceshop   bkimminich/juice-shop:v15.0.0   "/nodejs/bin/node /j…"   juiceshop   13 seconds ago   Up 12 seconds   127.0.0.1:3000->3000/tcp
+Juice Shop HTTP: 200
+DVWA HTTP: 302

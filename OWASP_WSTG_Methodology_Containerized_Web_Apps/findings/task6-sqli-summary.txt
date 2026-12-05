@@ -1,0 +1,10 @@
+Task 6 - SQL Injection (WSTG-INPV-05)
+
+- Baseline product search returned 2 results.
+- Manual malformed input caused SQLite syntax error (HTTP 500).
+- sqlmap confirmed q parameter SQL injection.
+- Confirmed techniques: boolean-based blind and time-based blind.
+- Back-end DBMS: SQLite.
+- Database table enumeration returned Users and Products among other tables.
+- Users dump returned one row, but email was corrupted and password was blank.
+- Admin password hash extraction was not successfully verified.

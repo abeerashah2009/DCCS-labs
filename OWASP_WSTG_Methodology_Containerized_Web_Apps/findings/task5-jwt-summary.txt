@@ -1,0 +1,11 @@
+Task 5 - Session and JWT Testing (WSTG-SESS)
+
+- Juice Shop registration: HTTP 201.
+- Login successful; JWT extracted (747 characters).
+- JWT algorithm: RS256.
+- Payload contains user data, including a password field.
+- jwt_tool 2.3.0 decoded the token successfully.
+- alg:none tampered token variants generated.
+- Forged token tested against /rest/user/whoami.
+- Server response: {"user":{}}
+- Result: Forged token rejected; admin access not obtained.

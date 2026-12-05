@@ -1,0 +1,5 @@
+WSTG Web Application Security Assessment
+Sat Dec  5 14:00:59 UTC 2026
+/home/ubuntu/DCCS-labs/OWASP_WSTG_Methodology_Containerized_Web_Apps
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+VERSION_ID="24.04"

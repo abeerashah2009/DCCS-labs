@@ -1,0 +1,16 @@
+[2K/.htaccess            (Status: 403) [Size: 316]
+[2K/.htpasswd            (Status: 403) [Size: 316]
+[2K/.hta                 (Status: 403) [Size: 316]
+[2K/config               (Status: 301) [Size: 354] [--> http://127.0.0.1:8080/config/]
+[2K/.gitattributes       (Status: 200) [Size: 474]
+[2K/database             (Status: 301) [Size: 356] [--> http://127.0.0.1:8080/database/]
+[2K/docs                 (Status: 301) [Size: 352] [--> http://127.0.0.1:8080/docs/]
+[2K/external             (Status: 301) [Size: 356] [--> http://127.0.0.1:8080/external/]
+[2K/favicon.ico          (Status: 200) [Size: 1406]
+[2K/index.php            (Status: 302) [Size: 0] [--> login.php]
+[2K/php.ini              (Status: 200) [Size: 154]
+[2K/phpinfo.php          (Status: 302) [Size: 0] [--> login.php]
+[2K/robots.txt           (Status: 200) [Size: 25]
+[2K/security.txt         (Status: 200) [Size: 151]
+[2K/server-status        (Status: 403) [Size: 316]
+[2K/tests                (Status: 301) [Size: 353] [--> http://127.0.0.1:8080/tests/]

@@ -1,0 +1,18 @@
+Task 4 - Authentication Testing (WSTG-ATHN-03)
+
+DVWA database:
+- MariaDB service configured and running.
+- Database initialized successfully.
+- Tables confirmed: access_log, guestbook, security_log, users.
+
+Manual authentication:
+- Username: admin
+- Password: password
+- HTTP response: 302
+- Redirect: /index.php
+- Result: Default credentials accepted.
+
+Hydra:
+- Automated brute-force test not completed.
+- DVWA uses a per-request CSRF token; the supplied Hydra form did not reliably handle token refresh.
+- No account-lockout or rate-limiting conclusion is claimed.

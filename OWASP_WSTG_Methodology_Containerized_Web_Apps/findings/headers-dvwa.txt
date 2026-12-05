@@ -1,0 +1,13 @@
+HTTP/1.1 302 Found
+Date: Sat, 05 Dec 2026 14:08:39 GMT
+Server: Apache/2.4.69 (Debian)
+X-Powered-By: PHP/8.5.12
+Set-Cookie: security=impossible; path=/; HttpOnly
+Set-Cookie: PHPSESSID=8bdd7b5e2cddd7704f8de009a820d118; expires=Sun, 06 Dec 2026 14:08:39 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Strict
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=9f277a480a6031ca54e7497d5a7ff8d6; expires=Sun, 06 Dec 2026 14:08:39 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Strict
+Location: login.php
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8

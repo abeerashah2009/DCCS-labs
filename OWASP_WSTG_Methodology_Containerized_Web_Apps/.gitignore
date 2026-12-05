@@ -1,0 +1,27 @@
+
+/findings/dvwa.cookies
+/findings/pass.txt
+/findings/user.txt
+/docker-compose.yml.bak
+
+# Local environments and downloaded tools
+.venv/
+SecLists/
+testssl.sh/
+
+# Secrets, credentials and generated sensitive evidence
+/tls/server.key
+/.env
+/findings/pass.txt
+/findings/user.txt
+/findings/dvwa.cookies
+/findings/juice.jwt
+/findings/jwt-none.txt
+/findings/jwt-analysis.txt
+/findings/auth-automated.txt
+/findings/sqlmap-output/
+/findings/sqlmap-users.txt
+/docker-compose.yml.bak
+/tools/jwt_tool/
+/scripts/dvwa-auth-test.py
+/docker-compose.yml
