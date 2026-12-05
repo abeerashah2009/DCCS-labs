@@ -1,0 +1,432 @@
+# Nmap 7.94SVN scan initiated Sat Dec  5 12:10:20 2026 as: nmap -Pn -sV --script vuln,default -p 21,139,445,3306 -oN evidence/nse_vuln_targetA.txt 172.28.0.10
+Nmap scan report for ip-172-28-0-10.ec2.internal (172.28.0.10)
+Host is up (0.000025s latency).
+
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 2.3.4
+| ftp-syst:
+|   STAT:
+| FTP server status:
+|      Connected to 172.28.0.1
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      vsFTPd 2.3.4 - secure, fast, stable
+|_End of status
+| vulners:
+|   vsftpd 2.3.4:
+|     	PACKETSTORM:162145	10.0	https://vulners.com/packetstorm/PACKETSTORM:162145	*EXPLOIT*
+|     	MSF:EXPLOIT-UNIX-FTP-VSFTPD_234_BACKDOOR-	10.0	https://vulners.com/metasploit/MSF:EXPLOIT-UNIX-FTP-VSFTPD_234_BACKDOOR-	*EXPLOIT*
+|     	KS:SCANNER-TCP-CVE_2011_2523_DETECT	10.0	https://vulners.com/kittysploit/KS:SCANNER-TCP-CVE_2011_2523_DETECT	*EXPLOIT*
+|     	KS:EXPLOITS-LINUX-MISC-VSFTPD_CVE_2011_2523_RCE	10.0	https://vulners.com/kittysploit/KS:EXPLOITS-LINUX-MISC-VSFTPD_CVE_2011_2523_RCE	*EXPLOIT*
+|     	FEA24DDE-72FF-5445-B198-9E2D5322DC86	10.0	https://vulners.com/githubexploit/FEA24DDE-72FF-5445-B198-9E2D5322DC86	*EXPLOIT*
+|     	EDB-ID:49757	10.0	https://vulners.com/exploitdb/EDB-ID:49757	*EXPLOIT*
+|     	EDB-ID:17491	10.0	https://vulners.com/exploitdb/EDB-ID:17491	*EXPLOIT*
+|     	ED5791E3-8935-5632-A403-CB7E7FA26CB0	10.0	https://vulners.com/githubexploit/ED5791E3-8935-5632-A403-CB7E7FA26CB0	*EXPLOIT*
+|     	EC73033B-7726-59C3-828B-D82BBB955DB9	10.0	https://vulners.com/githubexploit/EC73033B-7726-59C3-828B-D82BBB955DB9	*EXPLOIT*
+|     	E9B0AEBB-5138-50BF-8922-2D87E3C046DD	10.0	https://vulners.com/githubexploit/E9B0AEBB-5138-50BF-8922-2D87E3C046DD	*EXPLOIT*
+|     	E4CD28CF-8CC0-5141-8D60-957478E09F3E	10.0	https://vulners.com/githubexploit/E4CD28CF-8CC0-5141-8D60-957478E09F3E	*EXPLOIT*
+|     	E356CCEC-7C81-5A77-8CE4-87DF4DB21897	10.0	https://vulners.com/githubexploit/E356CCEC-7C81-5A77-8CE4-87DF4DB21897	*EXPLOIT*
+|     	E18DC52F-BD41-565D-A6B8-F138B53B52BB	10.0	https://vulners.com/githubexploit/E18DC52F-BD41-565D-A6B8-F138B53B52BB	*EXPLOIT*
+|     	E0B0D234-BCD0-55A6-BF06-75F268F792F8	10.0	https://vulners.com/githubexploit/E0B0D234-BCD0-55A6-BF06-75F268F792F8	*EXPLOIT*
+|     	DFC7EA5F-6E41-5134-8114-6BC1BFDE26E1	10.0	https://vulners.com/githubexploit/DFC7EA5F-6E41-5134-8114-6BC1BFDE26E1	*EXPLOIT*
+|     	DC8CF54B-5E0D-55F4-B5C1-920406A0FF9F	10.0	https://vulners.com/githubexploit/DC8CF54B-5E0D-55F4-B5C1-920406A0FF9F	*EXPLOIT*
+|     	D0DBA05F-750F-5F9B-9C69-65E8FA6977D5	10.0	https://vulners.com/githubexploit/D0DBA05F-750F-5F9B-9C69-65E8FA6977D5	*EXPLOIT*
+|     	CVE-2011-2523	10.0	https://vulners.com/cve/CVE-2011-2523
+|     	CNVD-2020-46837	10.0	https://vulners.com/cnvd/CNVD-2020-46837
+|     	CC3F6C15-182F-53F6-A5CC-812D37F1F047	10.0	https://vulners.com/githubexploit/CC3F6C15-182F-53F6-A5CC-812D37F1F047	*EXPLOIT*
+|     	BEE67BEA-45C2-50C0-88F3-9A2E7CC2DECE	10.0	https://vulners.com/githubexploit/BEE67BEA-45C2-50C0-88F3-9A2E7CC2DECE	*EXPLOIT*
+|     	BE7242B8-8532-5C72-858F-8F11F2C17769	10.0	https://vulners.com/githubexploit/BE7242B8-8532-5C72-858F-8F11F2C17769	*EXPLOIT*
+|     	BB67F3D7-C496-547F-8396-3F2F10003287	10.0	https://vulners.com/githubexploit/BB67F3D7-C496-547F-8396-3F2F10003287	*EXPLOIT*
+|     	AA77CB7E-5411-5787-AC3A-610877EAEADA	10.0	https://vulners.com/githubexploit/AA77CB7E-5411-5787-AC3A-610877EAEADA	*EXPLOIT*
+|     	A7A90EE8-8AB4-5A6C-B232-E81EB21F6397	10.0	https://vulners.com/githubexploit/A7A90EE8-8AB4-5A6C-B232-E81EB21F6397	*EXPLOIT*
+|     	A41BDBAB-C86F-56F2-B9E8-709503C4D553	10.0	https://vulners.com/githubexploit/A41BDBAB-C86F-56F2-B9E8-709503C4D553	*EXPLOIT*
+|     	A41B5EAD-1A4C-56A6-97C6-1C58A1CF1E3B	10.0	https://vulners.com/githubexploit/A41B5EAD-1A4C-56A6-97C6-1C58A1CF1E3B	*EXPLOIT*
+|     	A1C19C13-24E6-5B1A-8A0E-51ED671BE70B	10.0	https://vulners.com/githubexploit/A1C19C13-24E6-5B1A-8A0E-51ED671BE70B	*EXPLOIT*
+|     	9B4BA341-1CBF-59D6-AA40-33596997F23B	10.0	https://vulners.com/githubexploit/9B4BA341-1CBF-59D6-AA40-33596997F23B	*EXPLOIT*
+|     	956CFB3C-6A3C-5E2A-8DE5-EAF8D3433350	10.0	https://vulners.com/githubexploit/956CFB3C-6A3C-5E2A-8DE5-EAF8D3433350	*EXPLOIT*
+|     	9150DFCF-4BDD-5D2E-B527-5E5AC292A4A9	10.0	https://vulners.com/githubexploit/9150DFCF-4BDD-5D2E-B527-5E5AC292A4A9	*EXPLOIT*
+|     	885D9854-A37F-5A73-9F90-EE3F205DE5B0	10.0	https://vulners.com/githubexploit/885D9854-A37F-5A73-9F90-EE3F205DE5B0	*EXPLOIT*
+|     	88054789-E1E3-5DA3-86E4-387A3D4ACCA8	10.0	https://vulners.com/githubexploit/88054789-E1E3-5DA3-86E4-387A3D4ACCA8	*EXPLOIT*
+|     	857338C3-877C-59EE-8B4C-3B4770624860	10.0	https://vulners.com/githubexploit/857338C3-877C-59EE-8B4C-3B4770624860	*EXPLOIT*
+|     	817CD8FE-87C4-5FE8-B9B2-8CC64333A3F3	10.0	https://vulners.com/githubexploit/817CD8FE-87C4-5FE8-B9B2-8CC64333A3F3	*EXPLOIT*
+|     	7A4C1693-6850-5FA3-8BA5-EC3B7027B822	10.0	https://vulners.com/githubexploit/7A4C1693-6850-5FA3-8BA5-EC3B7027B822	*EXPLOIT*
+|     	7636430D-767B-5364-B279-7EADCD28DD58	10.0	https://vulners.com/sploithound/7636430D-767B-5364-B279-7EADCD28DD58	*EXPLOIT*
+|     	71E104C4-8A9B-556B-AB36-EBC205678DEF	10.0	https://vulners.com/githubexploit/71E104C4-8A9B-556B-AB36-EBC205678DEF	*EXPLOIT*
+|     	640E6781-DC00-5CC2-88A5-C12AFFCA478B	10.0	https://vulners.com/githubexploit/640E6781-DC00-5CC2-88A5-C12AFFCA478B	*EXPLOIT*
+|     	63A5C9A7-C241-5E83-9EE6-ABAB44BDD270	10.0	https://vulners.com/githubexploit/63A5C9A7-C241-5E83-9EE6-ABAB44BDD270	*EXPLOIT*
+|     	5F4BCEDE-77DF-5D54-851A-0AE8B76458D9	10.0	https://vulners.com/githubexploit/5F4BCEDE-77DF-5D54-851A-0AE8B76458D9	*EXPLOIT*
+|     	5F0CAFAF-8FE6-54B0-9162-3EEB8D090060	10.0	https://vulners.com/githubexploit/5F0CAFAF-8FE6-54B0-9162-3EEB8D090060	*EXPLOIT*
+|     	59BAFDCD-5027-5C82-BC59-FC7625DD81DB	10.0	https://vulners.com/githubexploit/59BAFDCD-5027-5C82-BC59-FC7625DD81DB	*EXPLOIT*
+|     	578A4185-29DB-5E4B-9A4B-3C01D25EB897	10.0	https://vulners.com/githubexploit/578A4185-29DB-5E4B-9A4B-3C01D25EB897	*EXPLOIT*
+|     	50C3B4DA-43FD-5156-819F-AAD27A9A686C	10.0	https://vulners.com/githubexploit/50C3B4DA-43FD-5156-819F-AAD27A9A686C	*EXPLOIT*
+|     	50580586-73C4-5097-81CA-546D6591DF44	10.0	https://vulners.com/githubexploit/50580586-73C4-5097-81CA-546D6591DF44	*EXPLOIT*
+|     	500C71C1-81B3-56F4-B19B-1525F11832F1	10.0	https://vulners.com/githubexploit/500C71C1-81B3-56F4-B19B-1525F11832F1	*EXPLOIT*
+|     	4D01A3A1-75C7-5730-8C5D-B2EC1F56532F	10.0	https://vulners.com/githubexploit/4D01A3A1-75C7-5730-8C5D-B2EC1F56532F	*EXPLOIT*
+|     	3F9AE9C9-79C5-5137-94CB-7BC8310E5EF6	10.0	https://vulners.com/githubexploit/3F9AE9C9-79C5-5137-94CB-7BC8310E5EF6	*EXPLOIT*
+|     	3DBFA43E-90E2-55C3-9E1E-B8AE8D229048	10.0	https://vulners.com/githubexploit/3DBFA43E-90E2-55C3-9E1E-B8AE8D229048	*EXPLOIT*
+|     	3DAD42F4-FE5A-5370-94A9-1E1E44531257	10.0	https://vulners.com/githubexploit/3DAD42F4-FE5A-5370-94A9-1E1E44531257	*EXPLOIT*
+|     	344AF37C-35F5-5A70-83E4-B89507233DC0	10.0	https://vulners.com/githubexploit/344AF37C-35F5-5A70-83E4-B89507233DC0	*EXPLOIT*
+|     	331E4D06-8B3F-5948-8893-E2C1B7E29137	10.0	https://vulners.com/githubexploit/331E4D06-8B3F-5948-8893-E2C1B7E29137	*EXPLOIT*
+|     	322DD1ED-D331-573E-9AAC-5B6BEC2095F9	10.0	https://vulners.com/githubexploit/322DD1ED-D331-573E-9AAC-5B6BEC2095F9	*EXPLOIT*
+|     	2BCEB7A1-C5BC-5E9A-9B74-866B897EE5E9	10.0	https://vulners.com/githubexploit/2BCEB7A1-C5BC-5E9A-9B74-866B897EE5E9	*EXPLOIT*
+|     	260BB20D-7E01-5A22-AD21-20F63E8EC7CE	10.0	https://vulners.com/githubexploit/260BB20D-7E01-5A22-AD21-20F63E8EC7CE	*EXPLOIT*
+|     	23DBF7D8-DD32-5D15-8D18-0CF069745409	10.0	https://vulners.com/githubexploit/23DBF7D8-DD32-5D15-8D18-0CF069745409	*EXPLOIT*
+|     	23662399-ED52-555A-8E58-815FA4B5C0E5	10.0	https://vulners.com/githubexploit/23662399-ED52-555A-8E58-815FA4B5C0E5	*EXPLOIT*
+|     	21CCA299-B7FE-5227-973A-048FF9CD446B	10.0	https://vulners.com/githubexploit/21CCA299-B7FE-5227-973A-048FF9CD446B	*EXPLOIT*
+|     	1FA24C6E-2C84-566E-81D6-2C3643042BFB	10.0	https://vulners.com/githubexploit/1FA24C6E-2C84-566E-81D6-2C3643042BFB	*EXPLOIT*
+|     	1EDC679F-7AC2-5009-9226-88E54CEAC39E	10.0	https://vulners.com/githubexploit/1EDC679F-7AC2-5009-9226-88E54CEAC39E	*EXPLOIT*
+|     	1D2F15C4-7EC3-59CA-ACD1-FDBFEFE00A2D	10.0	https://vulners.com/githubexploit/1D2F15C4-7EC3-59CA-ACD1-FDBFEFE00A2D	*EXPLOIT*
+|     	188EC5B5-E2B3-587B-AD7C-4B0D2ECE55B0	10.0	https://vulners.com/githubexploit/188EC5B5-E2B3-587B-AD7C-4B0D2ECE55B0	*EXPLOIT*
+|     	1091C34A-3EF3-5ADA-8F1A-FD4F36D96A99	10.0	https://vulners.com/githubexploit/1091C34A-3EF3-5ADA-8F1A-FD4F36D96A99	*EXPLOIT*
+|     	0CC261B6-9B5B-5867-A6D9-7DADD3BDE9C7	10.0	https://vulners.com/githubexploit/0CC261B6-9B5B-5867-A6D9-7DADD3BDE9C7	*EXPLOIT*
+|     	09B89183-FE26-5690-A12C-7BEC34B1AAE4	10.0	https://vulners.com/githubexploit/09B89183-FE26-5690-A12C-7BEC34B1AAE4	*EXPLOIT*
+|     	06A631DB-ED13-5F15-9C5E-74187856CD84	10.0	https://vulners.com/githubexploit/06A631DB-ED13-5F15-9C5E-74187856CD84	*EXPLOIT*
+|     	01330BA9-9AFB-5AA8-A3E2-3AB2FE216993	10.0	https://vulners.com/githubexploit/01330BA9-9AFB-5AA8-A3E2-3AB2FE216993	*EXPLOIT*
+|     	1337DAY-ID-36095	9.8	https://vulners.com/zdt/1337DAY-ID-36095	*EXPLOIT*
+|_    	ABFFFF50-94F9-57BB-ABC9-A67B0B7CB91E	0.0	https://vulners.com/githubexploit/ABFFFF50-94F9-57BB-ABC9-A67B0B7CB91E	*EXPLOIT*
+| ftp-vsftpd-backdoor:
+|   VULNERABLE:
+|   vsFTPd version 2.3.4 backdoor
+|     State: VULNERABLE (Exploitable)
+|     IDs:  CVE:CVE-2011-2523  BID:48539
+|       vsFTPd version 2.3.4 backdoor, this was reported on 2011-07-04.
+|     Disclosure date: 2011-07-03
+|     Exploit results:
+|       Shell command: id
+|       Results: uid=0(root) gid=0(root)
+|     References:
+|       https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/ftp/vsftpd_234_backdoor.rb
+|       https://www.securityfocus.com/bid/48539
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-2523
+|_      http://scarybeastsecurity.blogspot.com/2011/07/alert-vsftpd-download-backdoored.html
+|_ftp-anon: Anonymous FTP login allowed (FTP code 230)
+139/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp  open  netbios-ssn Samba smbd 3.0.20-Debian (workgroup: WORKGROUP)
+3306/tcp open  mysql       MySQL 5.0.51a-3ubuntu5
+|_ssl-ccs-injection: No reply from server (TIMEOUT)
+|_mysql-vuln-cve2012-2122: ERROR: Script execution failed (use -d to debug)
+| mysql-info:
+|   Protocol: 10
+|   Version: 5.0.51a-3ubuntu5
+|   Thread ID: 12
+|   Capabilities flags: 43564
+|   Some Capabilities: SupportsTransactions, SwitchToSSLAfterHandshake, ConnectWithDatabase, Support41Auth, LongColumnFlag, Speaks41ProtocolNew, SupportsCompression
+|   Status: Autocommit
+|_  Salt: =J:&M4W=j|Rc}jzI:)Zj
+| vulners:
+|   cpe:/a:mysql:mysql:5.0.51a-3ubuntu5:
+|     	SSV:92513	10.0	https://vulners.com/seebug/SSV:92513	*EXPLOIT*
+|     	SSV:92510	10.0	https://vulners.com/seebug/SSV:92510	*EXPLOIT*
+|     	SSV:92405	10.0	https://vulners.com/seebug/SSV:92405	*EXPLOIT*
+|     	PACKETSTORM:139491	10.0	https://vulners.com/packetstorm/PACKETSTORM:139491	*EXPLOIT*
+|     	PACKETSTORM:139476	10.0	https://vulners.com/packetstorm/PACKETSTORM:139476	*EXPLOIT*
+|     	PACKETSTORM:138678	10.0	https://vulners.com/packetstorm/PACKETSTORM:138678	*EXPLOIT*
+|     	EXPLOITPACK:BD83B747C6C6A417D97824A1D81FAA5D	10.0	https://vulners.com/exploitpack/EXPLOITPACK:BD83B747C6C6A417D97824A1D81FAA5D	*EXPLOIT*
+|     	EXPLOITPACK:55F22FE44A0D6F3F9005C334804B2317	10.0	https://vulners.com/exploitpack/EXPLOITPACK:55F22FE44A0D6F3F9005C334804B2317	*EXPLOIT*
+|     	EXPLOITPACK:3D8D46697DAADEA8249E37B2A2F09AE3	10.0	https://vulners.com/exploitpack/EXPLOITPACK:3D8D46697DAADEA8249E37B2A2F09AE3	*EXPLOIT*
+|     	EDB-ID:40360	10.0	https://vulners.com/exploitdb/EDB-ID:40360	*EXPLOIT*
+|     	CNVD-2016-07456	10.0	https://vulners.com/cnvd/CNVD-2016-07456
+|     	A3202777-98A6-5FDC-B62C-4983992F5B48	10.0	https://vulners.com/githubexploit/A3202777-98A6-5FDC-B62C-4983992F5B48	*EXPLOIT*
+|     	5A25C808-6680-5F3B-ADC7-9224E68BAA08	10.0	https://vulners.com/githubexploit/5A25C808-6680-5F3B-ADC7-9224E68BAA08	*EXPLOIT*
+|     	1337DAY-ID-24786	10.0	https://vulners.com/zdt/1337DAY-ID-24786	*EXPLOIT*
+|     	FF5FDC41-A333-5EAB-9A5C-05C88F66687E	9.8	https://vulners.com/gitee/FF5FDC41-A333-5EAB-9A5C-05C88F66687E	*EXPLOIT*
+|     	SSV:19118	8.5	https://vulners.com/seebug/SSV:19118	*EXPLOIT*
+|     	EDB-ID:33077	8.5	https://vulners.com/exploitdb/EDB-ID:33077	*EXPLOIT*
+|     	CVE-2009-2446	8.5	https://vulners.com/cve/CVE-2009-2446
+|     	CVE-2016-3440	7.7	https://vulners.com/cve/CVE-2016-3440
+|     	SAINT:D505D53863BE216621FDAECA22896071	7.5	https://vulners.com/saint/SAINT:D505D53863BE216621FDAECA22896071	*EXPLOIT*
+|     	SAINT:A9E0BE0CEF71F1F98D3CB3E95173B3D0	7.5	https://vulners.com/saint/SAINT:A9E0BE0CEF71F1F98D3CB3E95173B3D0	*EXPLOIT*
+|     	SAINT:79BA92A57C28E796ADD04A6A8AE158CE	7.5	https://vulners.com/saint/SAINT:79BA92A57C28E796ADD04A6A8AE158CE	*EXPLOIT*
+|     	SAINT:3101D21E4D8017EA5B14AF668DC39CAD	7.5	https://vulners.com/saint/SAINT:3101D21E4D8017EA5B14AF668DC39CAD	*EXPLOIT*
+|     	PACKETSTORM:85678	7.5	https://vulners.com/packetstorm/PACKETSTORM:85678	*EXPLOIT*
+|     	PACKETSTORM:82247	7.5	https://vulners.com/packetstorm/PACKETSTORM:82247	*EXPLOIT*
+|     	MSF:EXPLOIT-WINDOWS-MYSQL-MYSQL_YASSL_HELLO-	7.5	https://vulners.com/metasploit/MSF:EXPLOIT-WINDOWS-MYSQL-MYSQL_YASSL_HELLO-	*EXPLOIT*
+|     	MSF:EXPLOIT-LINUX-MYSQL-MYSQL_YASSL_HELLO-	7.5	https://vulners.com/metasploit/MSF:EXPLOIT-LINUX-MYSQL-MYSQL_YASSL_HELLO-	*EXPLOIT*
+|     	MSF:EXPLOIT-LINUX-MYSQL-MYSQL_YASSL_GETNAME-	7.5	https://vulners.com/metasploit/MSF:EXPLOIT-LINUX-MYSQL-MYSQL_YASSL_GETNAME-	*EXPLOIT*
+|     	EDB-ID:9953	7.5	https://vulners.com/exploitdb/EDB-ID:9953	*EXPLOIT*
+|     	EDB-ID:16850	7.5	https://vulners.com/exploitdb/EDB-ID:16850	*EXPLOIT*
+|     	EDB-ID:16849	7.5	https://vulners.com/exploitdb/EDB-ID:16849	*EXPLOIT*
+|     	EDB-ID:16701	7.5	https://vulners.com/exploitdb/EDB-ID:16701	*EXPLOIT*
+|     	CVE-2020-1967	7.5	https://vulners.com/cve/CVE-2020-1967
+|     	CVE-2020-14760	7.5	https://vulners.com/cve/CVE-2020-14760
+|     	CVE-2009-4484	7.5	https://vulners.com/cve/CVE-2009-4484
+|     	CVE-2008-0226	7.5	https://vulners.com/cve/CVE-2008-0226
+|     	CNVD-2017-01694	7.5	https://vulners.com/cnvd/CNVD-2017-01694
+|     	9D1AE9EC-AAED-5991-9F41-9458ABC7EFC3	7.5	https://vulners.com/githubexploit/9D1AE9EC-AAED-5991-9F41-9458ABC7EFC3	*EXPLOIT*
+|     	CNVD-2016-00484	7.2	https://vulners.com/cnvd/CNVD-2016-00484
+|     	CVE-2023-21980	7.1	https://vulners.com/cve/CVE-2023-21980
+|     	EDB-ID:40679	7.0	https://vulners.com/exploitdb/EDB-ID:40679	*EXPLOIT*
+|     	EDB-ID:40678	7.0	https://vulners.com/exploitdb/EDB-ID:40678	*EXPLOIT*
+|     	CNVD-2016-10748	7.0	https://vulners.com/cnvd/CNVD-2016-10748
+|     	CNVD-2016-07549	7.0	https://vulners.com/cnvd/CNVD-2016-07549
+|     	2FBAC8D5-61BD-5149-8322-1B84C003EC41	7.0	https://vulners.com/githubexploit/2FBAC8D5-61BD-5149-8322-1B84C003EC41	*EXPLOIT*
+|     	1337DAY-ID-26205	6.9	https://vulners.com/zdt/1337DAY-ID-26205	*EXPLOIT*
+|     	SSV:15006	6.8	https://vulners.com/seebug/SSV:15006	*EXPLOIT*
+|     	EDB-ID:34796	6.8	https://vulners.com/exploitdb/EDB-ID:34796	*EXPLOIT*
+|     	CVE-2016-3518	6.8	https://vulners.com/cve/CVE-2016-3518
+|     	CVE-2016-0504	6.8	https://vulners.com/cve/CVE-2016-0504
+|     	CVE-2013-5882	6.8	https://vulners.com/cve/CVE-2013-5882
+|     	CVE-2013-5860	6.8	https://vulners.com/cve/CVE-2013-5860
+|     	CVE-2013-2395	6.8	https://vulners.com/cve/CVE-2013-2395
+|     	CVE-2009-5026	6.8	https://vulners.com/cve/CVE-2009-5026
+|     	CVE-2009-4028	6.8	https://vulners.com/cve/CVE-2009-4028
+|     	CNVD-2016-00477	6.8	https://vulners.com/cnvd/CNVD-2016-00477
+|     	CNVD-2016-00474	6.8	https://vulners.com/cnvd/CNVD-2016-00474
+|     	SSV:19606	6.5	https://vulners.com/seebug/SSV:19606	*EXPLOIT*
+|     	CVE-2017-3452	6.5	https://vulners.com/cve/CVE-2017-3452
+|     	CVE-2017-3256	6.5	https://vulners.com/cve/CVE-2017-3256
+|     	CVE-2017-10167	6.5	https://vulners.com/cve/CVE-2017-10167
+|     	CVE-2015-2617	6.5	https://vulners.com/cve/CVE-2015-2617
+|     	CVE-2014-2484	6.5	https://vulners.com/cve/CVE-2014-2484
+|     	CVE-2014-2444	6.5	https://vulners.com/cve/CVE-2014-2444
+|     	CVE-2012-4414	6.5	https://vulners.com/cve/CVE-2012-4414
+|     	CVE-2010-1848	6.5	https://vulners.com/cve/CVE-2010-1848
+|     	CNVD-2016-00466	6.5	https://vulners.com/cnvd/CNVD-2016-00466
+|     	CVE-2012-3147	6.4	https://vulners.com/cve/CVE-2012-3147
+|     	SSV:19608	6.0	https://vulners.com/seebug/SSV:19608	*EXPLOIT*
+|     	SSV:15004	6.0	https://vulners.com/seebug/SSV:15004	*EXPLOIT*
+|     	CVE-2010-1850	6.0	https://vulners.com/cve/CVE-2010-1850
+|     	CVE-2008-7247	6.0	https://vulners.com/cve/CVE-2008-7247
+|     	CVE-2021-2356	5.9	https://vulners.com/cve/CVE-2021-2356
+|     	CVE-2018-0735	5.9	https://vulners.com/cve/CVE-2018-0735
+|     	CVE-2016-3588	5.9	https://vulners.com/cve/CVE-2016-3588
+|     	CVE-2015-3152	5.9	https://vulners.com/cve/CVE-2015-3152
+|     	CNVD-2020-17129	5.9	https://vulners.com/cnvd/CNVD-2020-17129
+|     	CNVD-2020-17128	5.9	https://vulners.com/cnvd/CNVD-2020-17128
+|     	CNVD-2016-00489	5.9	https://vulners.com/cnvd/CNVD-2016-00489
+|     	CVE-2013-3798	5.8	https://vulners.com/cve/CVE-2013-3798
+|     	CVE-2019-2731	5.5	https://vulners.com/cve/CVE-2019-2731
+|     	CVE-2017-3455	5.5	https://vulners.com/cve/CVE-2017-3455
+|     	CVE-2017-3454	5.5	https://vulners.com/cve/CVE-2017-3454
+|     	CVE-2016-0662	5.5	https://vulners.com/cve/CVE-2016-0662
+|     	CVE-2016-0659	5.5	https://vulners.com/cve/CVE-2016-0659
+|     	CVE-2016-0658	5.5	https://vulners.com/cve/CVE-2016-0658
+|     	CVE-2016-0657	5.5	https://vulners.com/cve/CVE-2016-0657
+|     	CVE-2016-0656	5.5	https://vulners.com/cve/CVE-2016-0656
+|     	CVE-2016-0654	5.5	https://vulners.com/cve/CVE-2016-0654
+|     	CVE-2016-0653	5.5	https://vulners.com/cve/CVE-2016-0653
+|     	CVE-2016-0652	5.5	https://vulners.com/cve/CVE-2016-0652
+|     	CVE-2019-2741	5.3	https://vulners.com/cve/CVE-2019-2741
+|     	CVE-2017-3637	5.3	https://vulners.com/cve/CVE-2017-3637
+|     	CVE-2017-3529	5.3	https://vulners.com/cve/CVE-2017-3529
+|     	CNVD-2019-07349	5.3	https://vulners.com/cnvd/CNVD-2019-07349
+|     	SSV:19607	5.0	https://vulners.com/seebug/SSV:19607	*EXPLOIT*
+|     	CVE-2013-1570	5.0	https://vulners.com/cve/CVE-2013-1570
+|     	CVE-2010-3833	5.0	https://vulners.com/cve/CVE-2010-3833
+|     	CVE-2010-1849	5.0	https://vulners.com/cve/CVE-2010-1849
+|     	CVE-2010-1621	5.0	https://vulners.com/cve/CVE-2010-1621
+|     	CVE-2023-22028	4.9	https://vulners.com/cve/CVE-2023-22028
+|     	CVE-2023-22026	4.9	https://vulners.com/cve/CVE-2023-22026
+|     	CVE-2023-22015	4.9	https://vulners.com/cve/CVE-2023-22015
+|     	CVE-2023-22007	4.9	https://vulners.com/cve/CVE-2023-22007
+|     	CVE-2022-21417	4.9	https://vulners.com/cve/CVE-2022-21417
+|     	CVE-2019-2757	4.9	https://vulners.com/cve/CVE-2019-2757
+|     	CVE-2019-2755	4.9	https://vulners.com/cve/CVE-2019-2755
+|     	CVE-2018-3071	4.9	https://vulners.com/cve/CVE-2018-3071
+|     	CVE-2018-3061	4.9	https://vulners.com/cve/CVE-2018-3061
+|     	CVE-2017-3646	4.9	https://vulners.com/cve/CVE-2017-3646
+|     	CVE-2017-3645	4.9	https://vulners.com/cve/CVE-2017-3645
+|     	CVE-2017-3644	4.9	https://vulners.com/cve/CVE-2017-3644
+|     	CVE-2017-3643	4.9	https://vulners.com/cve/CVE-2017-3643
+|     	CVE-2017-3642	4.9	https://vulners.com/cve/CVE-2017-3642
+|     	CVE-2017-3640	4.9	https://vulners.com/cve/CVE-2017-3640
+|     	CVE-2017-3639	4.9	https://vulners.com/cve/CVE-2017-3639
+|     	CVE-2017-3638	4.9	https://vulners.com/cve/CVE-2017-3638
+|     	CVE-2017-3460	4.9	https://vulners.com/cve/CVE-2017-3460
+|     	CVE-2017-3459	4.9	https://vulners.com/cve/CVE-2017-3459
+|     	CVE-2017-3458	4.9	https://vulners.com/cve/CVE-2017-3458
+|     	CVE-2017-3457	4.9	https://vulners.com/cve/CVE-2017-3457
+|     	CVE-2017-3251	4.9	https://vulners.com/cve/CVE-2017-3251
+|     	CVE-2017-10313	4.9	https://vulners.com/cve/CVE-2017-10313
+|     	CVE-2017-10311	4.9	https://vulners.com/cve/CVE-2017-10311
+|     	CVE-2017-10296	4.9	https://vulners.com/cve/CVE-2017-10296
+|     	CVE-2017-10284	4.9	https://vulners.com/cve/CVE-2017-10284
+|     	CVE-2017-10165	4.9	https://vulners.com/cve/CVE-2017-10165
+|     	CVE-2016-5635	4.9	https://vulners.com/cve/CVE-2016-5635
+|     	CVE-2016-5634	4.9	https://vulners.com/cve/CVE-2016-5634
+|     	CVE-2016-5633	4.9	https://vulners.com/cve/CVE-2016-5633
+|     	CVE-2016-5632	4.9	https://vulners.com/cve/CVE-2016-5632
+|     	CVE-2016-5631	4.9	https://vulners.com/cve/CVE-2016-5631
+|     	CVE-2016-5628	4.9	https://vulners.com/cve/CVE-2016-5628
+|     	CVE-2016-5442	4.9	https://vulners.com/cve/CVE-2016-5442
+|     	CVE-2016-5441	4.9	https://vulners.com/cve/CVE-2016-5441
+|     	CVE-2016-5437	4.9	https://vulners.com/cve/CVE-2016-5437
+|     	CVE-2016-5436	4.9	https://vulners.com/cve/CVE-2016-5436
+|     	CVE-2016-3424	4.9	https://vulners.com/cve/CVE-2016-3424
+|     	CVE-2015-2575	4.9	https://vulners.com/cve/CVE-2015-2575
+|     	CNVD-2022-33787	4.9	https://vulners.com/cnvd/CNVD-2022-33787
+|     	CNVD-2019-07347	4.9	https://vulners.com/cnvd/CNVD-2019-07347
+|     	A587394F-B887-593E-BA5E-58B1B71E13AB	4.9	https://vulners.com/gitee/A587394F-B887-593E-BA5E-58B1B71E13AB	*EXPLOIT*
+|     	CVE-2016-8289	4.7	https://vulners.com/cve/CVE-2016-8289
+|     	CVE-2016-5443	4.7	https://vulners.com/cve/CVE-2016-5443
+|     	CVE-2016-0663	4.7	https://vulners.com/cve/CVE-2016-0663
+|     	SSV:3280	4.6	https://vulners.com/seebug/SSV:3280	*EXPLOIT*
+|     	CVE-2008-4098	4.6	https://vulners.com/cve/CVE-2008-4098
+|     	CVE-2008-2079	4.6	https://vulners.com/cve/CVE-2008-2079
+|     	CVE-2016-8287	4.5	https://vulners.com/cve/CVE-2016-8287
+|     	CVE-2022-21444	4.4	https://vulners.com/cve/CVE-2022-21444
+|     	CVE-2016-8290	4.4	https://vulners.com/cve/CVE-2016-8290
+|     	CVE-2016-0667	4.4	https://vulners.com/cve/CVE-2016-0667
+|     	CNVD-2022-33988	4.4	https://vulners.com/cnvd/CNVD-2022-33988
+|     	CNVD-2022-33785	4.4	https://vulners.com/cnvd/CNVD-2022-33785
+|     	CNVD-2017-00898	4.4	https://vulners.com/cnvd/CNVD-2017-00898
+|     	1337DAY-ID-26204	4.4	https://vulners.com/zdt/1337DAY-ID-26204	*EXPLOIT*
+|     	CVE-2017-3650	4.3	https://vulners.com/cve/CVE-2017-3650
+|     	CVE-2017-3467	4.3	https://vulners.com/cve/CVE-2017-3467
+|     	CVE-2017-3465	4.3	https://vulners.com/cve/CVE-2017-3465
+|     	CVE-2016-0594	4.3	https://vulners.com/cve/CVE-2016-0594
+|     	CVE-2014-0433	4.3	https://vulners.com/cve/CVE-2014-0433
+|     	CNVD-2016-00471	4.3	https://vulners.com/cnvd/CNVD-2016-00471
+|     	SSV:4042	4.0	https://vulners.com/seebug/SSV:4042	*EXPLOIT*
+|     	SSV:15090	4.0	https://vulners.com/seebug/SSV:15090	*EXPLOIT*
+|     	SSV:15005	4.0	https://vulners.com/seebug/SSV:15005	*EXPLOIT*
+|     	EDB-ID:34506	4.0	https://vulners.com/exploitdb/EDB-ID:34506	*EXPLOIT*
+|     	EDB-ID:33398	4.0	https://vulners.com/exploitdb/EDB-ID:33398	*EXPLOIT*
+|     	EDB-ID:33397	4.0	https://vulners.com/exploitdb/EDB-ID:33397	*EXPLOIT*
+|     	EDB-ID:32838	4.0	https://vulners.com/exploitdb/EDB-ID:32838	*EXPLOIT*
+|     	EDB-ID:32348	4.0	https://vulners.com/exploitdb/EDB-ID:32348	*EXPLOIT*
+|     	EDB-ID:30744	4.0	https://vulners.com/exploitdb/EDB-ID:30744	*EXPLOIT*
+|     	CVE-2016-0616	4.0	https://vulners.com/cve/CVE-2016-0616
+|     	CVE-2016-0611	4.0	https://vulners.com/cve/CVE-2016-0611
+|     	CVE-2016-0595	4.0	https://vulners.com/cve/CVE-2016-0595
+|     	CVE-2016-0503	4.0	https://vulners.com/cve/CVE-2016-0503
+|     	CVE-2015-4905	4.0	https://vulners.com/cve/CVE-2015-4905
+|     	CVE-2015-4904	4.0	https://vulners.com/cve/CVE-2015-4904
+|     	CVE-2015-4862	4.0	https://vulners.com/cve/CVE-2015-4862
+|     	CVE-2015-4833	4.0	https://vulners.com/cve/CVE-2015-4833
+|     	CVE-2015-4800	4.0	https://vulners.com/cve/CVE-2015-4800
+|     	CVE-2015-4772	4.0	https://vulners.com/cve/CVE-2015-4772
+|     	CVE-2015-4756	4.0	https://vulners.com/cve/CVE-2015-4756
+|     	CVE-2015-4730	4.0	https://vulners.com/cve/CVE-2015-4730
+|     	CVE-2015-2611	4.0	https://vulners.com/cve/CVE-2015-2611
+|     	CVE-2015-0508	4.0	https://vulners.com/cve/CVE-2015-0508
+|     	CVE-2015-0503	4.0	https://vulners.com/cve/CVE-2015-0503
+|     	CVE-2015-0500	4.0	https://vulners.com/cve/CVE-2015-0500
+|     	CVE-2015-0439	4.0	https://vulners.com/cve/CVE-2015-0439
+|     	CVE-2015-0438	4.0	https://vulners.com/cve/CVE-2015-0438
+|     	CVE-2015-0423	4.0	https://vulners.com/cve/CVE-2015-0423
+|     	CVE-2015-0409	4.0	https://vulners.com/cve/CVE-2015-0409
+|     	CVE-2015-0405	4.0	https://vulners.com/cve/CVE-2015-0405
+|     	CVE-2014-4238	4.0	https://vulners.com/cve/CVE-2014-4238
+|     	CVE-2014-4233	4.0	https://vulners.com/cve/CVE-2014-4233
+|     	CVE-2014-2450	4.0	https://vulners.com/cve/CVE-2014-2450
+|     	CVE-2014-2442	4.0	https://vulners.com/cve/CVE-2014-2442
+|     	CVE-2014-2435	4.0	https://vulners.com/cve/CVE-2014-2435
+|     	CVE-2014-2434	4.0	https://vulners.com/cve/CVE-2014-2434
+|     	CVE-2013-5894	4.0	https://vulners.com/cve/CVE-2013-5894
+|     	CVE-2013-5881	4.0	https://vulners.com/cve/CVE-2013-5881
+|     	CVE-2013-5786	4.0	https://vulners.com/cve/CVE-2013-5786
+|     	CVE-2013-5767	4.0	https://vulners.com/cve/CVE-2013-5767
+|     	CVE-2013-3807	4.0	https://vulners.com/cve/CVE-2013-3807
+|     	CVE-2013-3806	4.0	https://vulners.com/cve/CVE-2013-3806
+|     	CVE-2013-3796	4.0	https://vulners.com/cve/CVE-2013-3796
+|     	CVE-2013-3795	4.0	https://vulners.com/cve/CVE-2013-3795
+|     	CVE-2012-3144	4.0	https://vulners.com/cve/CVE-2012-3144
+|     	CVE-2012-1696	4.0	https://vulners.com/cve/CVE-2012-1696
+|     	CVE-2012-0583	4.0	https://vulners.com/cve/CVE-2012-0583
+|     	CVE-2012-0490	4.0	https://vulners.com/cve/CVE-2012-0490
+|     	CVE-2012-0484	4.0	https://vulners.com/cve/CVE-2012-0484
+|     	CVE-2012-0102	4.0	https://vulners.com/cve/CVE-2012-0102
+|     	CVE-2012-0101	4.0	https://vulners.com/cve/CVE-2012-0101
+|     	CVE-2012-0087	4.0	https://vulners.com/cve/CVE-2012-0087
+|     	CVE-2010-3838	4.0	https://vulners.com/cve/CVE-2010-3838
+|     	CVE-2010-3837	4.0	https://vulners.com/cve/CVE-2010-3837
+|     	CVE-2010-3836	4.0	https://vulners.com/cve/CVE-2010-3836
+|     	CVE-2010-3834	4.0	https://vulners.com/cve/CVE-2010-3834
+|     	CVE-2010-3682	4.0	https://vulners.com/cve/CVE-2010-3682
+|     	CVE-2010-3677	4.0	https://vulners.com/cve/CVE-2010-3677
+|     	CVE-2009-4019	4.0	https://vulners.com/cve/CVE-2009-4019
+|     	CVE-2009-0819	4.0	https://vulners.com/cve/CVE-2009-0819
+|     	CVE-2008-3963	4.0	https://vulners.com/cve/CVE-2008-3963
+|     	CVE-2007-5925	4.0	https://vulners.com/cve/CVE-2007-5925
+|     	CNVD-2016-00472	4.0	https://vulners.com/cnvd/CNVD-2016-00472
+|     	CNVD-2016-00470	4.0	https://vulners.com/cnvd/CNVD-2016-00470
+|     	CNVD-2016-00469	4.0	https://vulners.com/cnvd/CNVD-2016-00469
+|     	CNVD-2016-00468	4.0	https://vulners.com/cnvd/CNVD-2016-00468
+|     	CNVD-2016-00467	4.0	https://vulners.com/cnvd/CNVD-2016-00467
+|     	CNVD-2016-00465	4.0	https://vulners.com/cnvd/CNVD-2016-00465
+|     	CVE-2014-4240	3.6	https://vulners.com/cve/CVE-2014-4240
+|     	CVE-2010-1626	3.6	https://vulners.com/cve/CVE-2010-1626
+|     	EDB-ID:14537	3.5	https://vulners.com/exploitdb/EDB-ID:14537	*EXPLOIT*
+|     	CVE-2017-3468	3.5	https://vulners.com/cve/CVE-2017-3468
+|     	CVE-2017-3320	3.5	https://vulners.com/cve/CVE-2017-3320
+|     	CVE-2017-3319	3.5	https://vulners.com/cve/CVE-2017-3319
+|     	CVE-2016-8286	3.5	https://vulners.com/cve/CVE-2016-8286
+|     	CVE-2016-0610	3.5	https://vulners.com/cve/CVE-2016-0610
+|     	CVE-2015-4890	3.5	https://vulners.com/cve/CVE-2015-4890
+|     	CVE-2015-4791	3.5	https://vulners.com/cve/CVE-2015-4791
+|     	CVE-2015-4771	3.5	https://vulners.com/cve/CVE-2015-4771
+|     	CVE-2015-4769	3.5	https://vulners.com/cve/CVE-2015-4769
+|     	CVE-2015-4761	3.5	https://vulners.com/cve/CVE-2015-4761
+|     	CVE-2015-2641	3.5	https://vulners.com/cve/CVE-2015-2641
+|     	CVE-2015-2639	3.5	https://vulners.com/cve/CVE-2015-2639
+|     	CVE-2015-2567	3.5	https://vulners.com/cve/CVE-2015-2567
+|     	CVE-2015-0507	3.5	https://vulners.com/cve/CVE-2015-0507
+|     	CVE-2015-0506	3.5	https://vulners.com/cve/CVE-2015-0506
+|     	CVE-2015-0385	3.5	https://vulners.com/cve/CVE-2015-0385
+|     	CVE-2014-2451	3.5	https://vulners.com/cve/CVE-2014-2451
+|     	CVE-2014-0431	3.5	https://vulners.com/cve/CVE-2014-0431
+|     	CVE-2014-0427	3.5	https://vulners.com/cve/CVE-2014-0427
+|     	CVE-2013-5793	3.5	https://vulners.com/cve/CVE-2013-5793
+|     	CVE-2013-3811	3.5	https://vulners.com/cve/CVE-2013-3811
+|     	CVE-2013-3810	3.5	https://vulners.com/cve/CVE-2013-3810
+|     	CVE-2013-2381	3.5	https://vulners.com/cve/CVE-2013-2381
+|     	CVE-2013-1567	3.5	https://vulners.com/cve/CVE-2013-1567
+|     	CVE-2013-1566	3.5	https://vulners.com/cve/CVE-2013-1566
+|     	CVE-2012-3156	3.5	https://vulners.com/cve/CVE-2012-3156
+|     	CVE-2012-3149	3.5	https://vulners.com/cve/CVE-2012-3149
+|     	CVE-2010-2008	3.5	https://vulners.com/cve/CVE-2010-2008
+|     	CNVD-2016-00483	3.5	https://vulners.com/cnvd/CNVD-2016-00483
+|     	CNVD-2016-00482	3.5	https://vulners.com/cnvd/CNVD-2016-00482
+|     	CNVD-2016-00480	3.5	https://vulners.com/cnvd/CNVD-2016-00480
+|     	CNVD-2016-00479	3.5	https://vulners.com/cnvd/CNVD-2016-00479
+|     	CNVD-2016-00473	3.5	https://vulners.com/cnvd/CNVD-2016-00473
+|     	CVE-2014-4214	3.3	https://vulners.com/cve/CVE-2014-4214
+|     	CVE-2012-0114	3.0	https://vulners.com/cve/CVE-2012-0114
+|     	CVE-2016-0607	2.8	https://vulners.com/cve/CVE-2016-0607
+|     	CVE-2015-2566	2.8	https://vulners.com/cve/CVE-2015-2566
+|     	CVE-2015-0511	2.8	https://vulners.com/cve/CVE-2015-0511
+|     	CVE-2014-0430	2.8	https://vulners.com/cve/CVE-2014-0430
+|     	CNVD-2016-00478	2.8	https://vulners.com/cnvd/CNVD-2016-00478
+|     	SSV:60413	2.1	https://vulners.com/seebug/SSV:60413	*EXPLOIT*
+|     	CVE-2015-4910	2.1	https://vulners.com/cve/CVE-2015-4910
+|     	CVE-2015-2661	2.1	https://vulners.com/cve/CVE-2015-2661
+|     	CVE-2013-5770	2.1	https://vulners.com/cve/CVE-2013-5770
+|     	CVE-2012-4452	2.1	https://vulners.com/cve/CVE-2012-4452
+|     	CNVD-2016-00476	2.1	https://vulners.com/cnvd/CNVD-2016-00476
+|     	CVE-2015-4766	1.9	https://vulners.com/cve/CVE-2015-4766
+|     	CVE-2015-4767	1.7	https://vulners.com/cve/CVE-2015-4767
+|     	CVE-2015-0498	1.7	https://vulners.com/cve/CVE-2015-0498
+|     	CVE-2012-0075	1.7	https://vulners.com/cve/CVE-2012-0075
+|     	CNVD-2016-00475	1.7	https://vulners.com/cnvd/CNVD-2016-00475
+|     	SSV:18043	0.0	https://vulners.com/seebug/SSV:18043	*EXPLOIT*
+|_    	EXPLOITPACK:0D3D74CC01921B5AD815A1E1A2E1B6D9	0.0	https://vulners.com/exploitpack/EXPLOITPACK:0D3D74CC01921B5AD815A1E1A2E1B6D9	*EXPLOIT*
+MAC Address: 9E:68:92:67:C5:40 (Unknown)
+Service Info: OS: Unix
+
+Host script results:
+| smb-os-discovery:
+|   OS: Unix (Samba 3.0.20-Debian)
+|   Computer name: 10c9bd262597
+|   NetBIOS computer name:
+|   Domain name:
+|   FQDN: 10c9bd262597
+|_  System time: 2026-12-05T07:10:42-05:00
+|_smb-vuln-ms10-054: false
+|_smb2-time: Protocol negotiation failed (SMB2)
+|_nbstat: NetBIOS name: 10C9BD262597, NetBIOS user: <unknown>, NetBIOS MAC: <unknown> (unknown)
+|_smb-vuln-ms10-061: false
+| smb-security-mode:
+|   account_used: <blank>
+|   authentication_level: user
+|   challenge_response: supported
+|_  message_signing: disabled (dangerous, but default)
+|_smb-vuln-regsvc-dos: ERROR: Script execution failed (use -d to debug)
+|_clock-skew: mean: 2h30m00s, deviation: 3h32m08s, median: 0s
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  5 12:10:49 2026 -- 1 IP address (1 host up) scanned in 28.98 seconds

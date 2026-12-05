@@ -1,0 +1,11 @@
+Task 4 - Web Application Testing
+
+Nikto scan completed. Report: nikto_targetB.txt
+DVWA database initialized.
+Admin authentication successful.
+DVWA security level: low.
+SQLi page reachable.
+sqlmap confirmed GET parameter id is injectable.
+Backend DBMS: MySQL.
+Databases identified: dvwa, information_schema.
+Users table dump attempted; see sqli_dump.txt.

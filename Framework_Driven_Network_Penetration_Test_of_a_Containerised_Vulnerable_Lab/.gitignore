@@ -1,0 +1,6 @@
+sqli_dump.txt
+*.pcap
+*.pcapng
+cookies.txt
+.venv/
+__pycache__/

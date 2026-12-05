@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Tester: ubuntu" />
+  <meta name="dcterms.date" content="2026-12-05" />
+  <title>Internal Network Penetration Test - Lab Report</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Internal Network Penetration Test - Lab Report</h1>
+<p class="author">Tester: ubuntu</p>
+<p class="date">2026-12-05</p>
+</header>
+<h1 id="executive-summary">1. Executive Summary</h1>
+<p>The assessment identified critical security weaknesses in the
+isolated lab network. The vsftpd 2.3.4 backdoor allowed root-level
+compromise of 172.28.0.10. SQL injection in DVWA exposed database
+contents, while weak SSH credentials and anonymous SMB access created
+additional risks.</p>
+<h1 id="scope-and-methodology">2. Scope and Methodology</h1>
+<p>This assessment followed PTES phases and the NIST SP 800-115
+four-phase model: Planning, Discovery, Attack and Reporting. Findings
+are mapped to MITRE ATT&amp;CK techniques.</p>
+<p>Authorised scope: 172.28.0.0/24.</p>
+<h1 id="discovery-results">3. Discovery Results</h1>
+<p>Target A: 172.28.0.10 - 25 open TCP ports identified. Target B:
+172.28.0.20 - HTTP port 80 identified. Services included FTP, SSH, SMB,
+HTTP, MySQL and other legacy services.</p>
+<h1 id="findings">4. Findings</h1>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Finding</th>
+<th>Severity</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>F1</td>
+<td>vsftpd 2.3.4 backdoor</td>
+<td>Critical</td>
+<td>Root Meterpreter session confirmed</td>
+</tr>
+<tr class="even">
+<td>F2</td>
+<td>DVWA SQL injection</td>
+<td>High</td>
+<td>sqlmap confirmed injectable parameter and database access</td>
+</tr>
+<tr class="odd">
+<td>F3</td>
+<td>Weak SSH credential</td>
+<td>High</td>
+<td>msfadmin credential independently verified</td>
+</tr>
+<tr class="even">
+<td>F4</td>
+<td>Anonymous SMB share access</td>
+<td>Medium</td>
+<td>Anonymous access to tmp share confirmed</td>
+</tr>
+<tr class="odd">
+<td>F5</td>
+<td>Outdated Samba 3.0.20</td>
+<td>High</td>
+<td>Service version identified</td>
+</tr>
+</tbody>
+</table>
+<h1 id="proof-of-exploitation">5. Proof of Exploitation</h1>
+<h2 id="vsftpd-backdoor---attck-t1210">5.1 vsftpd Backdoor - ATT&amp;CK
+T1210</h2>
+<p>Metasploit successfully triggered the vsftpd 2.3.4 backdoor on
+172.28.0.10. Meterpreter getuid returned root, and the shell confirmed
+uid=0(root).</p>
+<h2 id="sql-injection---attck-t1190">5.2 SQL Injection - ATT&amp;CK
+T1190</h2>
+<p>sqlmap confirmed SQL injection in the DVWA id parameter. Database
+enumeration and users table extraction were successful.</p>
+<h2 id="weak-ssh-credential---attck-t1110">5.3 Weak SSH Credential -
+ATT&amp;CK T1110</h2>
+<p>The msfadmin username and password were independently verified using
+sshpass. Hydra itself could not negotiate the legacy SSH algorithms, so
+its SSH attack result is not claimed as successful.</p>
+<h2 id="smb-enumeration---attck-t1135">5.4 SMB Enumeration - ATT&amp;CK
+T1135</h2>
+<p>Anonymous SMB enumeration identified WORKGROUP and shares including
+tmp, opt, IPC$ and ADMIN$. Anonymous listing of tmp was successful.</p>
+<h1 id="recommendations">6. Recommendations</h1>
+<ol type="1">
+<li>Immediately replace vsftpd 2.3.4 with a supported, patched FTP
+service or disable FTP.</li>
+<li>Upgrade Samba and disable SMB1 and anonymous share access.</li>
+<li>Use parameterised SQL queries and validate all user input.</li>
+<li>Replace weak and default passwords with unique strong credentials;
+enforce SSH key authentication.</li>
+<li>Restrict MySQL access to trusted application hosts and firewall
+unnecessary ports.</li>
+<li>Segment internal services and monitor authentication and network
+activity.</li>
+</ol>
+<h1 id="conclusion">7. Conclusion</h1>
+<p>The assessment demonstrated that legacy services and weak application
+controls can result in serious compromise, including root access and
+database exposure. Residual risk remains until the identified issues are
+remediated. A retest should be performed after remediation, ideally
+within 2-4 weeks, to confirm that vulnerabilities have been
+resolved.</p>
+</body>
+</html>

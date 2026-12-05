@@ -1,0 +1,38 @@
+Task 2 - Intelligence Gathering / Discovery
+
+Framework: PTES Intelligence Gathering
+NIST SP 800-115: Discovery
+MITRE ATT&CK: T1595 Active Scanning
+
+Authorised scope: 172.28.0.0/24
+
+Masscan:
+Target range: 172.28.0.0/24
+Ports: 1-1024
+Rate: 2000
+Result: No output captured.
+
+Target A - Metasploitable2
+IP: 172.28.0.10
+Nmap: Full TCP port scan with service/version detection
+Open TCP ports: 25
+Services detected include:
+FTP vsftpd 2.3.4
+SSH OpenSSH 4.7p1
+Telnet
+SMTP Postfix
+HTTP Apache 2.2.8
+Samba
+MySQL 5.0.51a
+PostgreSQL
+VNC
+UnrealIRCd
+Tomcat
+
+Target B - DVWA
+IP: 172.28.0.20
+Nmap: Full TCP port scan with service/version detection
+Open TCP ports: 1
+HTTP Apache 2.4.25 (Debian)
+
+Result: Both targets successfully enumerated.

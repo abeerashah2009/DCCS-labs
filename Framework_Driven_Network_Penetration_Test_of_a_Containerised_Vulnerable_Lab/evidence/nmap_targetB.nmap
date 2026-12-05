@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Sat Dec  5 12:08:56 2026 as: nmap -Pn -sS -sV -p- -oA evidence/nmap_targetB 172.28.0.20
+Nmap scan report for ip-172-28-0-20.ec2.internal (172.28.0.20)
+Host is up (0.0000060s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Apache httpd 2.4.25 ((Debian))
+MAC Address: CA:49:9C:DE:17:F1 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  5 12:09:03 2026 -- 1 IP address (1 host up) scanned in 7.24 seconds

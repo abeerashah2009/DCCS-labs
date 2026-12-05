@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Sat Dec  5 12:08:17 2026 as: nmap -Pn -sS -sV -O -&#45;version-light -p- -oA evidence/nmap_targetA 172.28.0.10 -->
+<nmaprun scanner="nmap" args="nmap -Pn -sS -sV -O -&#45;version-light -p- -oA evidence/nmap_targetA 172.28.0.10" start="1796472497" startstr="Sat Dec  5 12:08:17 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.28.0.10" addrtype="ipv4"/>
+<address addr="9E:68:92:67:C5:40" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796472497" endtime="1796472536"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="172.28.0.10" addrtype="ipv4"/>
+<address addr="9E:68:92:67:C5:40" addrtype="mac"/>
+<hostnames>
+<hostname name="ip-172-28-0-10.ec2.internal" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="65510">
+<extrareasons reason="reset" count="65510" proto="tcp" ports="1-20,24,26-79,81-110,112-138,140-444,446-511,515-1098,1100-1523,1525-2120,2122-3305,3307-3631,3633-5431,5433-5899,5901-5999,6001-6666,6668-6696,6698-8008,8010-8179,8181-8786,8788-43560,43562-65535"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" product="vsftpd" version="2.3.4" ostype="Unix" method="probed" conf="10"><cpe>cpe:/a:vsftpd:vsftpd:2.3.4</cpe></service></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="4.7p1 Debian 8ubuntu1" extrainfo="protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:4.7p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="23"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="telnet" product="Linux telnetd" ostype="Linux" method="probed" conf="10"><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="25"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="smtp" product="Postfix smtpd" hostname=" metasploitable.localdomain" method="probed" conf="10"><cpe>cpe:/a:postfix:postfix</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" version="2.2.8" extrainfo="(Ubuntu) DAV/2" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.2.8</cpe></service></port>
+<port protocol="tcp" portid="111"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="rpcbind" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="netbios-ssn" product="Samba smbd" version="3.X - 4.X" extrainfo="workgroup: WORKGROUP" method="probed" conf="10"><cpe>cpe:/a:samba:samba</cpe></service></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="netbios-ssn" product="Samba smbd" version="3.X - 4.X" extrainfo="workgroup: WORKGROUP" method="probed" conf="10"><cpe>cpe:/a:samba:samba</cpe></service></port>
+<port protocol="tcp" portid="512"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="exec" method="table" conf="3"/></port>
+<port protocol="tcp" portid="513"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="login" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="514"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+<port protocol="tcp" portid="1099"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="java-rmi" product="GNU Classpath grmiregistry" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="1524"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ingreslock" servicefp="SF-Port1524-TCP:V=7.94SVN%I=2%D=12/5%Time=6B13FEB8%P=x86_64-pc-linux-gnu%r(NULL,15,&quot;root@10c9bd262597:/#\x20&quot;)%r(GenericLines,6D,&quot;root@10c9bd262597:/#\x20\nroot@10c9bd262597:/#\x20\nroot@10c9bd262597:/#\x20\nroot@10c9bd262597:/#\x20\nroot@10c9bd262597:/#\x20&quot;)%r(GetRequest,49E,&quot;root@10c9bd262597:/#\x20GET\x20/\x20HTTP/1\.0\n&lt;HTML&gt;\n&lt;HEAD&gt;\n&lt;TITLE&gt;Directory\x20/&lt;/TITLE&gt;\n&lt;BASE\x20HREF=\&quot;file:/\&quot;&gt;\n&lt;/HEAD&gt;\n&lt;BODY&gt;\n&lt;H1&gt;Directory\x20listing\x20of\x20/&lt;/H1&gt;\n&lt;UL&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;\./\&quot;&gt;\./&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;\.\./\&quot;&gt;\.\./&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;\.dockerenv\&quot;&gt;\.dockerenv&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;bin/\&quot;&gt;bin/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;boot/\&quot;&gt;boot/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;cdrom/\&quot;&gt;cdrom/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;core\&quot;&gt;core&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;dev/\&quot;&gt;dev/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;etc/\&quot;&gt;etc/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;home/\&quot;&gt;home/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;initrd/\&quot;&gt;initrd/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;initrd\.img\&quot;&gt;initrd\.img&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;lib/\&quot;&gt;lib/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;lost%2Bfound/\&quot;&gt;lost\+found/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;media/\&quot;&gt;media/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;mnt/\&quot;&gt;mnt/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;nohup\.out\&quot;&gt;nohup\.out&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;opt/\&quot;&gt;opt/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;proc/\&quot;&gt;proc/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;root/\&quot;&gt;root/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;sbin/\&quot;&gt;sbin/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;srv/\&quot;&gt;srv/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;sys/\&quot;&gt;sys/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HREF=\&quot;tmp/\&quot;&gt;tmp/&lt;/A&gt;\n&lt;LI&gt;&lt;A\x20HRE&quot;)%r(SSLSessionReq,1C3,&quot;root@10c9bd262597:/#\x20\^CS\x08\x08\x08O\^CS\x08\x08\x08\x07\?\^CS\x08\x08\x08G\^CS\x08\x08\x08\x07\x07\x07,\^CS\x08\x08\x08\x08\x08\x08\x08:\x20\x20\x20\x20\x20\x20\x08\x08\x08\x08\x08\x08\xea\xb2`~\xf3\x08\x08\x08\x08\x08\x08O\?G,\^CS\x07\x08\x08\x08\x08\x08\x08\x08\x07\x07{O\?G,\^CS\x08\x08\x08\x08\x08\x08\x08\r\(arg:\x201\)\x20{O\?G,\^CS\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\r\(arg:\x201\)\x20{\x08\x08\x08\x089\)\x20{O\?G,\^CS\x08\x08\x08\x08\x08\x08\x08\rroot@10c9bd262597:/#\x20{O\?G,\^CS\x08\x08\x08\x08\x08\x08\x08O\?G,\^CS\x07\x07w\x07\x07=\x07\x07\x07n\(\r\(i-search\)`&apos;:\x20{O\?G,\^CSw=n\(\x20\x20\x20\x20\x20\x20\x20\x08\x08\x08\x08\x08\x08\x08\rroot@10c9bd262597:/#\x20{O\?G,\^CSw=\^@\(\nbash:\x20{O\?G,\x03Sw=:\x20command\x20not\x20found\nroot@10c9bd262597:/#\x20f\x07edcba`\x08\x08\x08\x08\x08\x08\x08\x20\x20\x20\x20\x20\x20\x20\x08\x08\x08\x08\x08\x08\x08\r\(reverse-i-search\)`&apos;:\x20\rroot@10c9bd262597:/#\x20\x20\x08\x07\x07\x07\x07\x07&quot;);" method="table" conf="3"/></port>
+<port protocol="tcp" portid="2121"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" product="ProFTPD" version="1.3.1" ostype="Unix" method="probed" conf="10"><cpe>cpe:/a:proftpd:proftpd:1.3.1</cpe></service></port>
+<port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="mysql" product="MySQL" version="5.0.51a-3ubuntu5" method="probed" conf="10"><cpe>cpe:/a:mysql:mysql:5.0.51a-3ubuntu5</cpe></service></port>
+<port protocol="tcp" portid="3632"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="distccd" product="distccd" version="v1" extrainfo="(GNU) 4.2.4 (Ubuntu 4.2.4-1ubuntu4)" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="5432"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="postgresql" product="PostgreSQL DB" version="8.3.0 - 8.3.7" method="probed" conf="10"><cpe>cpe:/a:postgresql:postgresql:8.3</cpe></service></port>
+<port protocol="tcp" portid="5900"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="vnc" product="VNC" extrainfo="protocol 3.3" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="6000"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="X11" extrainfo="access denied" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="6667"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="irc" product="UnrealIRCd" hostname="irc.Metasploitable.LAN" method="probed" conf="10"><cpe>cpe:/a:unrealircd:unrealircd</cpe></service></port>
+<port protocol="tcp" portid="6697"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="irc" product="UnrealIRCd" hostname="irc.Metasploitable.LAN" method="probed" conf="10"><cpe>cpe:/a:unrealircd:unrealircd</cpe></service></port>
+<port protocol="tcp" portid="8009"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ajp13" product="Apache Jserv" extrainfo="Protocol v1.3" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="8180"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache Tomcat/Coyote JSP engine" version="1.1" method="probed" conf="10"><cpe>cpe:/a:apache:coyote_http_connector:1.1</cpe></service></port>
+<port protocol="tcp" portid="8787"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="drb" product="Ruby DRb RMI" extrainfo="Ruby 1.8; path /usr/lib/ruby/1.8/drb" method="probed" conf="10"><cpe>cpe:/a:ruby-lang:ruby:1.8</cpe></service></port>
+<port protocol="tcp" portid="43561"><state state="open" reason="syn-ack" reason_ttl="64"/></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="21"/>
+<portused state="closed" proto="tcp" portid="1"/>
+<portused state="closed" proto="udp" portid="40845"/>
+<osmatch name="Linux 3.1" accuracy="95" line="62926">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="95"><cpe>cpe:/o:linux:linux_kernel:3.1</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 3.2" accuracy="95" line="64673">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="95"><cpe>cpe:/o:linux:linux_kernel:3.2</cpe></osclass>
+</osmatch>
+<osmatch name="AXIS 210A or 211 Network Camera (Linux 2.6.17)" accuracy="95" line="61824">
+<osclass type="webcam" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="95"><cpe>cpe:/o:linux:linux_kernel:2.6.17</cpe></osclass>
+<osclass type="webcam" vendor="AXIS" osfamily="embedded" accuracy="95"><cpe>cpe:/h:axis:210a_network_camera</cpe><cpe>cpe:/h:axis:211_network_camera</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 2.6.32" accuracy="94" line="55372">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="94"><cpe>cpe:/o:linux:linux_kernel:2.6.32</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 3.2 - 4.9" accuracy="94" line="65323">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="94"><cpe>cpe:/o:linux:linux_kernel:3</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="94"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 3.16" accuracy="94" line="64180">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="94"><cpe>cpe:/o:linux:linux_kernel:3.16</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 2.6.32 - 3.10" accuracy="93" line="56580">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:2.6</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:3</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 4.15 - 5.8" accuracy="93" line="67250">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 5.4" accuracy="93" line="68194">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5.4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 5.3 - 5.4" accuracy="93" line="68158">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osfingerprint fingerprint="OS:SCAN(V=7.94SVN%E=4%D=12/5%OT=21%CT=1%CU=40845%PV=Y%DS=1%DC=D%G=Y%M=9E689&#xa;OS:2%TM=6B13FED8%P=x86_64-pc-linux-gnu)SEQ(SP=FF%GCD=1%ISR=10E%TI=Z%CI=Z%TS&#xa;OS:=21)SEQ(SP=FF%GCD=1%ISR=10E%TI=Z%CI=Z%II=I%TS=21)OPS(O1=M5B4ST11NW9%O2=M&#xa;OS:5B4ST11NW9%O3=M5B4NNT11NW9%O4=M5B4ST11NW9%O5=M5B4ST11NW9%O6=M5B4ST11)WIN&#xa;OS:(W1=FE88%W2=FE88%W3=FE88%W4=FE88%W5=FE88%W6=FE88)ECN(R=Y%DF=Y%T=40%W=FAF&#xa;OS:0%O=M5B4NNSNW9%CC=Y%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(&#xa;OS:R=N)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z&#xa;OS:%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=Y&#xa;OS:%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%T=40%IPL=164%UN=0%RI&#xa;OS:PL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD=S)&#xa;"/>
+</os>
+<uptime seconds="4" lastboot="Sat Dec  5 12:08:52 2026"/>
+<distance value="1"/>
+<tcpsequence index="255" difficulty="Good luck!" values="37759B73,986660EF,EC77D16D,2433DD16,AC921645,F6197CF4"/>
+<ipidsequence class="All zeros" values="0,0,0,0,0,0"/>
+<tcptssequence class="other" values="9201B3CD,C729EC3C,8B8E9007,182F499C,12EC8E80,474792EB"/>
+<times srtt="76" rttvar="12" to="100000"/>
+</host>
+<runstats><finished time="1796472536" timestr="Sat Dec  5 12:08:56 2026" summary="Nmap done at Sat Dec  5 12:08:56 2026; 1 IP address (1 host up) scanned in 38.60 seconds" elapsed="38.60" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
