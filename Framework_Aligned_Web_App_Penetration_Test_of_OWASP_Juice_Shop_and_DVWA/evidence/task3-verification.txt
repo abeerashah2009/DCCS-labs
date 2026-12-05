@@ -1,0 +1,21 @@
+Task 3 - SQL Injection Exploitation (WSTG-INPV-05)
+
+DVWA:
+- Authenticated session established.
+- Security level: low.
+- Manual GET-based SQL injection returned multiple user records.
+- SQLmap identified MySQL/MariaDB backend.
+- Database: dvwa.
+- Tables discovered: guestbook, users.
+- Users table dump attempted; see exploit/sqlmap_users.txt.
+
+OWASP Juice Shop:
+- REST login SQL injection test returned an authentication token.
+- Returned account: admin@juice-sh.op.
+- JSON response saved in exploit/juice_login.json.
+
+Evidence:
+- exploit/dvwa-sqli-manual.html
+- exploit/sqlmap_tables.txt
+- exploit/sqlmap_users.txt
+- exploit/juice_login.json

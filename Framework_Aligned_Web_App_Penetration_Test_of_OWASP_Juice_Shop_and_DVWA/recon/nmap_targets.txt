@@ -1,0 +1,41 @@
+# Nmap 7.94SVN scan initiated Sat Dec  5 05:01:53 2026 as: nmap -sT -sV -p 3000,8080 -oN recon/nmap_targets.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00016s latency).
+
+PORT     STATE SERVICE VERSION
+3000/tcp open  ppp?
+8080/tcp open  http    Apache httpd 2.4.25 ((Debian))
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port3000-TCP:V=7.94SVN%I=7%D=12/5%Time=6B139ACC%P=x86_64-pc-linux-gnu%r
+SF:(GetRequest,105A,"HTTP/1\.1\x20200\x20OK\r\nAccess-Control-Allow-Origin
+SF::\x20\*\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20SA
+SF:MEORIGIN\r\nFeature-Policy:\x20payment\x20'self'\r\nX-Recruiting:\x20/#
+SF:/jobs\r\nAccept-Ranges:\x20bytes\r\nCache-Control:\x20public,\x20max-ag
+SF:e=0\r\nLast-Modified:\x20Sat,\x2005\x20Dec\x202026\x2004:59:05\x20GMT\r
+SF:\nETag:\x20W/\"ea4-1a24491f2ae\"\r\nContent-Type:\x20text/html;\x20char
+SF:set=UTF-8\r\nContent-Length:\x203748\r\nVary:\x20Accept-Encoding\r\nDat
+SF:e:\x20Sat,\x2005\x20Dec\x202026\x2005:02:04\x20GMT\r\nConnection:\x20cl
+SF:ose\r\n\r\n<!--\n\x20\x20~\x20Copyright\x20\(c\)\x202014-2024\x20Bjoern
+SF:\x20Kimminich\x20&\x20the\x20OWASP\x20Juice\x20Shop\x20contributors\.\n
+SF:\x20\x20~\x20SPDX-License-Identifier:\x20MIT\n\x20\x20--><!DOCTYPE\x20h
+SF:tml><html\x20lang=\"en\"><head>\n\x20\x20<meta\x20charset=\"utf-8\">\n\
+SF:x20\x20<title>OWASP\x20Juice\x20Shop</title>\n\x20\x20<meta\x20name=\"d
+SF:escription\"\x20content=\"Probably\x20the\x20most\x20modern\x20and\x20s
+SF:ophisticated\x20insecure\x20web\x20application\">\n\x20\x20<meta\x20nam
+SF:e=\"viewport\"\x20content=\"width=device-width,\x20initial-scale=1\">\n
+SF:\x20\x20<link\x20id=\"favicon\"\x20rel=\"icon\"\x20type=\"image/x-icon\
+SF:"\x20href=\"asset")%r(Help,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCo
+SF:nnection:\x20close\r\n\r\n")%r(NCP,2F,"HTTP/1\.1\x20400\x20Bad\x20Reque
+SF:st\r\nConnection:\x20close\r\n\r\n")%r(HTTPOptions,EA,"HTTP/1\.1\x20204
+SF:\x20No\x20Content\r\nAccess-Control-Allow-Origin:\x20\*\r\nAccess-Contr
+SF:ol-Allow-Methods:\x20GET,HEAD,PUT,PATCH,POST,DELETE\r\nVary:\x20Access-
+SF:Control-Request-Headers\r\nContent-Length:\x200\r\nDate:\x20Sat,\x2005\
+SF:x20Dec\x202026\x2005:02:04\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(R
+SF:TSPRequest,EA,"HTTP/1\.1\x20204\x20No\x20Content\r\nAccess-Control-Allo
+SF:w-Origin:\x20\*\r\nAccess-Control-Allow-Methods:\x20GET,HEAD,PUT,PATCH,
+SF:POST,DELETE\r\nVary:\x20Access-Control-Request-Headers\r\nContent-Lengt
+SF:h:\x200\r\nDate:\x20Sat,\x2005\x20Dec\x202026\x2005:02:04\x20GMT\r\nCon
+SF:nection:\x20close\r\n\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  5 05:02:04 2026 -- 1 IP address (1 host up) scanned in 11.61 seconds

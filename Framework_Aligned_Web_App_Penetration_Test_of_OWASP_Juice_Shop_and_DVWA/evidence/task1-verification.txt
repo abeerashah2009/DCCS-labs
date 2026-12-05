@@ -1,0 +1,17 @@
+Task 1 - Scoping and Reconnaissance (PTES)
+
+Scope documented:
+- Juice Shop: http://127.0.0.1:3000
+- DVWA: http://127.0.0.1:8080
+
+Nmap:
+- 127.0.0.1:3000/tcp open; service fingerprint was not identified (ppp?)
+- 127.0.0.1:8080/tcp open; Apache httpd 2.4.25 (Debian)
+
+WhatWeb:
+- Juice Shop returned HTTP 200; OWASP Juice Shop title, HTML5 and JavaScript module detected.
+- DVWA returned HTTP 302 redirect to login.php; Apache 2.4.25, PHP session/security cookies and DVWA title detected.
+
+Note:
+- Juice Shop Express identification was not confirmed by WhatWeb.
+- Both target ports were confirmed open.

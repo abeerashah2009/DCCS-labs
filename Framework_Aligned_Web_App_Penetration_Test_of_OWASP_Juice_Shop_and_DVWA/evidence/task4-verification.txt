@@ -1,0 +1,21 @@
+Task 4 - OS Command Injection (WSTG-INPV-12)
+
+Target: Local DVWA command injection module
+Security level: Low
+
+Manual proof:
+- Input: 127.0.0.1; id
+- Observed identity: uid=33(www-data) gid=33(www-data)
+- whoami returned: www-data
+
+Result: Manual OS command injection confirmed.
+
+Commix automated verification:
+- Injection point identified: Yes
+- Technique: Results-based
+- Type: Classic command injection
+- Additional techniques identified: Boolean-based, time-based and file-based blind injection
+- Target technology: Apache 2.4.25
+- Shell: POSIX
+
+Final result: Manual and automated command injection detection confirmed.

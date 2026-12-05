@@ -1,0 +1,10 @@
+.venv/
+.output/
+exploit/hydra_brute.txt
+exploit/juice_login.json
+exploit/sqlmap_users.txt
+exploit/passwords.txt
+exploit/users.txt
+*.cookie
+*.cookies
+evidence/dvwa/cookies.txt

@@ -1,0 +1,14 @@
+Task 5 - Authentication Testing (WSTG-ATHN-03)
+
+DVWA Hydra test:
+- Target: Local DVWA brute-force module
+- Failure string: Username and/or password incorrect
+- Hydra identified a valid admin login pair.
+- Result recorded in exploit/hydra_brute.txt
+
+Juice Shop headless browser:
+- Browser: Playwright Chromium
+- Page title: OWASP Juice Shop
+- Products REST API HTTP status: 200
+
+Result: Hydra authentication test and headless SPA/API test completed.

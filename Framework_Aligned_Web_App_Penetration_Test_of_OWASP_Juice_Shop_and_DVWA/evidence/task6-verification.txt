@@ -1,0 +1,19 @@
+Task 6 - Automated DAST with ZAP Baseline and Nuclei
+
+ZAP:
+Target: Juice Shop
+URLs scanned: 94
+PASS: 57
+WARN: 10
+FAIL: 0
+JSON: scan/zap_juice.json
+HTML: scan/zap_juice_report.html
+
+Nuclei:
+Version: v3.11.1
+Results: scan/nuclei_results.jsonl
+Findings: 2
+Critical: DVWA Default Login
+Medium: Prometheus Metrics - Detect
+
+Note: Nuclei scan was interrupted after partial results were saved.

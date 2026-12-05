@@ -1,0 +1,4 @@
+DVWA database setup request submitted.
+Target: http://127.0.0.1:8080/setup.php
+HTTP response: 200
+Database setup response saved: evidence/dvwa/database-setup-result.html

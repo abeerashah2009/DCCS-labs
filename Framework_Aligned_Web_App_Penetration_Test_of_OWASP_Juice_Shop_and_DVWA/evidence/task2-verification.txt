@@ -1,0 +1,25 @@
+Task 2 - Content Discovery and Mapping
+
+Nikto:
+- Report saved in recon/nikto_dvwa.txt
+- Apache 2.4.25 identified.
+- Missing HttpOnly cookie flags observed.
+- Missing X-Frame-Options header observed.
+- Directory indexing observed on /config/ and /docs/.
+- Admin login page identified.
+- Scan reported 11 items.
+
+Gobuster:
+- Initial expected wordlist path was unavailable.
+- Scan completed using /usr/share/dirb/wordlists/common.txt. Discovered /config, /docs, /external, /php.ini and /robots.txt, among others.
+
+FFUF:
+- /api/Users: HTTP 401
+- /api/BasketItems: HTTP 401
+- /api/Feedbacks: HTTP 200
+- /api/Quantitys: HTTP 200
+- /api/Products: HTTP 200
+- /api/products: HTTP 200
+- /api/Challenges: HTTP 200
+- /rest/languages: HTTP 200
+- /rest/captcha: HTTP 200

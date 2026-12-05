@@ -1,0 +1,10 @@
+Task 7 - CVSS Scoring and Framework-Aligned Finding
+
+CVSS Version: 3.1
+Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
+Base Score: 8.1
+Severity: High
+WSTG Reference: WSTG-INPV-05
+Finding: report/finding-sqli-dvwa.md
+Scoring Script: report/cvss_score.py
+Verification: PASS

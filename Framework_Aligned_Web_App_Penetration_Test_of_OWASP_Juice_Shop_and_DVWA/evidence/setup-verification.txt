@@ -1,0 +1,8 @@
+System: Ubuntu 24.04.5 LTS
+Docker: 29.9.0
+Docker Compose: 5.6.0
+CLI tools: nmap, whatweb, nikto, gobuster, ffuf, hydra, sqlmap, jq
+Python: Python 3.12.3
+Python virtual environment: created
+Python libraries: requests 2.32.3, cvss 3.3, playwright 1.47.0
+Docker service: active
